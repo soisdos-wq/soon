@@ -11,7 +11,7 @@
   "net": -35000,
   "projects": 5,
   "schedules": 6,
-  "running": 2
+  "running": 3
  },
  "projects": [
   {
@@ -404,6 +404,13 @@
    "finished": ""
   },
   {
+   "title": "📸 인스타그램 '인생어울림' 통합 계정 개설",
+   "dir": "📸-인스타그램-인생어울림-통합-계정-개설",
+   "state": "running",
+   "created": "2026-12-16T19:17:37.702895Z",
+   "finished": ""
+  },
+  {
    "title": "🔧 네온 서바이버 실행 불가 버그 원인 진단 및 v1.0.1 재빌드",
    "dir": "🔧-네온-서바이버-실행-불가-버그-원인-진단-및-v1-0-1-재빌드",
    "state": "done",
@@ -430,13 +437,6 @@
    "state": "done",
    "created": "2026-12-16T10:54:11.438585Z",
    "finished": "2026-12-16T11:07:25.374483Z"
-  },
-  {
-   "title": "💳 녹턴 Pro 수익화 정책 반영 및 v1.2.0 빌드",
-   "dir": "💳-녹턴-pro-수익화-정책-반영-및-v1-2-0-빌드",
-   "state": "done",
-   "created": "2026-12-16T10:38:49.984047Z",
-   "finished": "2026-12-16T10:53:16.763031Z"
   }
  ],
  "projects_meta": {
@@ -472,8 +472,8 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-17 04:16",
-  "generated_at_iso": "2026-12-17T04:16:24+09:00",
+  "generated_at": "2026-12-17 04:17",
+  "generated_at_iso": "2026-12-17T04:17:39+09:00",
   "next_update": "12-17 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "source_data_dir": "/workspace/.mini-apps/e967da06-610f-4f0b-a26e-b03b7c5e5b7a",
