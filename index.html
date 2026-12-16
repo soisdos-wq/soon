@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="1호 업무·수익 관제 대시보드 (정적 스냅샷)">
+<title>1호 업무 관제 대시보드</title>
+<style>
+  :root{
+    --sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    --bg:#EDF1F5;
+    --bg2:#E4EAF0;
+    --panel:#FFFFFF;
+    --panel2:#F5F8FA;
+    --line:#D5DEE7;
+    --line-soft:#E6ECF2;
+    --ink:#0B141D;
+    --ink2:#33465A;
+    --muted:#5F7385;
+    --sig:#0A8E7E;
+    --sig2:#3FCBB4;
+    --wait:#A96A00;
+    --run:#B4560A;
+    --up:#0F7A51;
+    --down:#B6392A;
+    --shadow:0 1px 2px rgba(11,20,29,.04), 0 8px 24px -18px rgba(11,20,29,.35);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#070B10;
+      --bg2:#0A1017;
+      --panel:#0F1822;
+      --panel2:#0C141C;
+      --line:#20303E;
+      --line-soft:#18242F;
+      --ink:#E9F1F8;
+      --ink2:#B7C6D3;
+      --muted:#7C90A3;
+      --sig:#3FD8C2;
+      --sig2:#1D9E8C;
+      --wait:#FFBE5C;
+      --run:#FF9A57;
+      --up:#4BD693;
+      --down:#FF7C6B;
+      --shadow:0 1px 0 rgba(255,255,255,.03), 0 18px 40px -30px #000;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  img,svg{max-width:100%}
+  body{
+    background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);
+    color:var(--ink);
+    font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;
+    font-size:14px;
+    line-height:1.45;
+    min-height:100vh;
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:
+      linear-gradient(to right, color-mix(in srgb, var(--ink) 5%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in srgb, var(--ink) 5%, transparent) 1px, transparent 1px);
+    background-size:48px 48px;
+    -webkit-mask-image:radial-gradient(circle at 50% 0%, #000 0%, transparent 78%);
+    mask-image:radial-gradient(circle at 50% 0%, #000 0%, transparent 78%);
+    opacity:.55;
+  }
+  .wrap{
+    position:relative;z-index:1;
+    max-width:1140px;margin:0 auto;
+    padding:20px 16px calc(30px + env(safe-area-inset-bottom));
+  }
+  .mono{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+
+  /* ---------- header ---------- */
+  header.top{
+    display:flex;align-items:flex-start;justify-content:space-between;gap:14px;
+    padding-bottom:14px;
+    border-bottom:1px solid var(--line);
+    position:relative;
+  }
+  header.top::after{
+    content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;
+    background:linear-gradient(90deg,transparent,var(--sig),transparent);
+    opacity:.55;
+  }
+  @media (prefers-reduced-motion:no-preference){
+    header.top.scan::after{animation:scan 5.5s linear infinite}
+  }
+  @keyframes scan{
+    0%{transform:translateX(-40%) scaleX(.35);opacity:0}
+    20%{opacity:.7}
+    80%{opacity:.7}
+    100%{transform:translateX(40%) scaleX(.35);opacity:0}
+  }
+  .kicker{
+    font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--sig);font-weight:600;display:block;margin-bottom:4px;
+  }
+  h1{margin:0;font-size:23px;line-height:1.15;letter-spacing:-.03em;font-weight:800}
+  .sub{margin:6px 0 0;font-size:11.5px;color:var(--muted);letter-spacing:-.01em}
+  .brand{min-width:0}
+  .hud{display:flex;flex-direction:column;align-items:flex-end;gap:6px;flex:0 0 auto}
+  .badge{
+    display:inline-flex;align-items:center;gap:6px;
+    font-family:var(--mono);font-size:10.5px;letter-spacing:.02em;
+    padding:4px 9px;border-radius:999px;
+    border:1px solid color-mix(in srgb, var(--run) 45%, transparent);
+    background:color-mix(in srgb, var(--run) 12%, transparent);
+    color:var(--run);white-space:nowrap;
+  }
+  .badge.idle{border-color:var(--line);background:transparent;color:var(--muted)}
+  .badge .led{width:6px;height:6px;border-radius:50%;background:currentColor}
+  .stampbar{
+    margin-top:10px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    padding:9px 12px;border-radius:11px;
+    background:var(--panel);border:1px solid var(--line);
+    box-shadow:var(--shadow);
+  }
+  .stampbar .lbl{
+    font-family:var(--mono);font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+  }
+  .stampbar .val{
+    display:block;font-family:var(--mono);font-size:15px;font-weight:700;letter-spacing:-.01em;
+    margin-top:2px;color:var(--ink);
+  }
+  .stampbar .rt{font-family:var(--mono);font-size:10px;color:var(--muted);text-align:right;line-height:1.6}
+  .stampbar .rt b{color:var(--sig);font-weight:700}
+
+  /* ---------- kpi ---------- */
+  .kpis{
+    display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:16px 0 4px;
+  }
+  .kpi{
+    background:var(--panel);border:1px solid var(--line);border-radius:12px;
+    padding:10px 12px 11px;box-shadow:var(--shadow);position:relative;overflow:hidden;
+  }
+  .kpi::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--acc,var(--line));
+    opacity:.85;
+  }
+  .kpi--up{--acc:var(--up)}
+  .kpi--down{--acc:var(--down)}
+  .kpi--live{--acc:var(--sig)}
+  .kpi--sched{--acc:var(--wait)}
+  .k-label{
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--muted);display:block;
+  }
+  .k-value{
+    display:block;font-family:var(--mono);font-size:21px;font-weight:700;letter-spacing:-.04em;
+    margin-top:3px;line-height:1.1;
+  }
+  .k-value.up{color:var(--up)}
+  .k-value.down{color:var(--down)}
+  .k-note{display:block;font-size:10.5px;color:var(--muted);margin-top:3px}
+
+  /* ---------- section ---------- */
+  .sec{margin-top:26px}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:11px}
+  .sec-head h2{
+    margin:0;font-size:13px;letter-spacing:.02em;font-weight:800;
+    display:flex;align-items:center;gap:8px;
+  }
+  .sec-head h2::before{
+    content:"";width:5px;height:5px;background:var(--sig);border-radius:1px;transform:rotate(45deg);
+  }
+  .sec-head .meta{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:.04em;white-space:nowrap}
+
+  /* ---------- project cards ---------- */
+  .cards{display:grid;grid-template-columns:1fr;gap:11px}
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:13px 14px 11px;box-shadow:var(--shadow);position:relative;
+  }
+  .card::before{
+    content:"";position:absolute;left:0;top:14px;bottom:14px;width:2px;border-radius:2px;
+    background:var(--tone,var(--line));opacity:.9;
+  }
+  .card.t-live{--tone:var(--sig)}
+  .card.t-waiting{--tone:var(--wait)}
+  .card.t-run{--tone:var(--run)}
+  .card.t-done{--tone:var(--up)}
+  .card.t-idle{--tone:var(--line)}
+  .chead{display:flex;align-items:center;gap:10px}
+  .glyph{
+    width:34px;height:34px;flex:0 0 auto;border-radius:10px;
+    display:flex;align-items:center;justify-content:center;font-size:18px;
+    background:var(--panel2);border:1px solid var(--line-soft);
+  }
+  .ttl{min-width:0;flex:1}
+  .ttl h3{margin:0;font-size:14.5px;letter-spacing:-.02em;font-weight:750}
+  .ttl p{margin:1px 0 0;font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pill{
+    display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;
+    font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:999px;
+    border:1px solid currentColor;
+    color:var(--pt,var(--muted));
+    background:color-mix(in srgb, var(--pt,var(--muted)) 10%, transparent);
+    white-space:nowrap;opacity:.95;
+  }
+  .pill i{width:5px;height:5px;border-radius:50%;background:currentColor}
+  .pill.p-live{--pt:var(--sig)}
+  .pill.p-waiting{--pt:var(--wait)}
+  .pill.p-run{--pt:var(--run)}
+  .pill.p-done{--pt:var(--up)}
+  .pill.p-idle{--pt:var(--muted)}
+
+  .meter{margin:11px 0 10px}
+  .track{position:relative;height:7px;border-radius:2px;background:var(--line-soft);overflow:hidden}
+  .track::after{
+    content:"";position:absolute;inset:0;
+    background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 1px),var(--panel) calc(10% - 1px) 10%);
+    opacity:.85;
+  }
+  .fill{display:block;height:100%;border-radius:2px;background:linear-gradient(90deg,var(--sig2),var(--sig))}
+  .card.t-waiting .fill{background:linear-gradient(90deg,color-mix(in srgb,var(--wait) 55%,var(--panel)),var(--wait))}
+  .card.t-run .fill{background:linear-gradient(90deg,color-mix(in srgb,var(--run) 55%,var(--panel)),var(--run))}
+  .card.t-idle .fill{background:var(--muted)}
+  .mlbl{display:flex;justify-content:space-between;align-items:baseline;margin-top:5px;font-size:10px;color:var(--muted)}
+  .mlbl b{color:var(--ink2);font-weight:700;font-size:11px}
+
+  .metrics{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
+  }
+  .metrics div{padding:7px 0 6px;min-width:0}
+  .metrics div+div{border-left:1px solid var(--line-soft);padding-left:9px}
+  .metrics span{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .metrics b{display:block;font-size:12.5px;font-weight:700;letter-spacing:-.02em;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+  .lines{margin-top:9px;display:flex;flex-direction:column;gap:5px}
+  .row{display:flex;gap:7px;margin:0;font-size:11.5px;color:var(--ink2);line-height:1.4}
+  .tag{
+    flex:0 0 auto;font-family:var(--mono);font-size:9px;letter-spacing:.06em;
+    color:var(--muted);border:1px solid var(--line);border-radius:3px;
+    padding:1px 4px;height:15px;line-height:12px;margin-top:1px;
+  }
+  .tag.next{color:var(--sig);border-color:color-mix(in srgb,var(--sig) 40%,transparent)}
+  .row span:last-child{min-width:0}
+  details.steps{margin-top:7px}
+  details.steps summary{
+    list-style:none;cursor:pointer;font-family:var(--mono);font-size:9px;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--muted);display:inline-flex;align-items:center;gap:4px;
+  }
+  details.steps summary::-webkit-details-marker{display:none}
+  details.steps summary::before{content:"▸";transition:transform .15s}
+  details.steps[open] summary::before{transform:rotate(90deg)}
+  details.steps ul{margin:6px 0 0;padding:0}
+  .src{
+    margin-top:9px;font-family:var(--mono);font-size:8.5px;color:var(--muted);opacity:.75;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+
+  /* ---------- money ---------- */
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:14px}
+  .money-top{display:grid;grid-template-columns:1fr;gap:14px;align-items:center}
+  .donutbox{position:relative;display:flex;align-items:center;justify-content:center;padding:2px 0}
+  .donut{width:158px;height:158px;display:block}
+  .donut-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
+  .donut-center small{font-family:var(--mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .donut-center strong{font-family:var(--mono);font-size:17px;font-weight:700;letter-spacing:-.03em;margin-top:2px}
+  .legend{display:flex;gap:14px;justify-content:center;margin-top:2px}
+  .legend span{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;color:var(--muted)}
+  .legend i{width:7px;height:7px;border-radius:2px;display:inline-block}
+
+  .bars{display:flex;flex-direction:column;gap:9px;min-width:0}
+  .bars h4{
+    margin:0 0 2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--muted);font-weight:600;
+  }
+  .bar{display:grid;grid-template-columns:1fr auto;gap:2px 8px;min-width:0}
+  .bar .bn{font-size:11.5px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bar .ba{font-family:var(--mono);font-size:10.5px;color:var(--muted)}
+  .bar .bt{grid-column:1/-1;height:5px;border-radius:2px;background:var(--line-soft);overflow:hidden;position:relative;display:flex}
+  .bar .bi{height:100%;background:var(--up);border-radius:2px}
+  .bar .be{height:100%;background:var(--down);border-radius:2px}
+  .empty{font-size:11.5px;color:var(--muted);padding:10px 0}
+
+  .tablewrap{margin-top:14px;border-top:1px solid var(--line-soft);padding-top:10px;overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:11.5px;table-layout:fixed}
+  th{
+    font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;text-align:left;padding:0 0 5px;
+  }
+  th.r,td.r{text-align:right}
+  td{padding:6px 0;border-top:1px solid var(--line-soft);vertical-align:top;color:var(--ink2)}
+  td.dt{font-family:var(--mono);font-size:10px;color:var(--muted);width:44px}
+  td.pj{width:78px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  td.mm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  td.am{font-family:var(--mono);font-weight:600;white-space:nowrap;width:78px}
+  td.am.inc{color:var(--up)}
+  td.am.exp{color:var(--down)}
+
+  /* ---------- lists ---------- */
+  .rows{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden;box-shadow:var(--shadow)}
+  .r1{display:flex;align-items:center;gap:10px;padding:9px 12px;min-width:0}
+  .r1+.r1{border-top:1px solid var(--line-soft)}
+  .r1 .em{flex:0 0 auto;font-size:14px;width:18px;text-align:center}
+  .r1 .mid{flex:1;min-width:0}
+  .r1 .mid b{display:block;font-size:12.5px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .r1 .mid span{display:block;font-family:var(--mono);font-size:9.5px;color:var(--muted);letter-spacing:.02em;margin-top:1px}
+  .r1 .end{flex:0 0 auto;text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+  .r1 .end .t{font-family:var(--mono);font-size:10px;color:var(--ink2)}
+  .dotrow{display:flex;align-items:center;gap:4px;font-family:var(--mono);font-size:9px;letter-spacing:.06em;color:var(--muted)}
+  .dot{width:5px;height:5px;border-radius:50%;background:var(--muted)}
+  .dot.on{background:var(--run);box-shadow:0 0 6px color-mix(in srgb,var(--run) 70%,transparent)}
+  .dot.ok{background:var(--up)}
+
+  footer{
+    margin-top:22px;padding-top:12px;border-top:1px solid var(--line);
+    font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:.03em;line-height:1.7;
+  }
+  footer a{color:var(--sig);text-decoration:none}
+
+  @media (min-width:640px){
+    .wrap{padding:26px 24px calc(40px + env(safe-area-inset-bottom))}
+    h1{font-size:27px}
+    .kpis{grid-template-columns:repeat(4,1fr);gap:11px}
+    .k-value{font-size:24px}
+    .cards{grid-template-columns:1fr 1fr;gap:12px}
+    .money-top{grid-template-columns:200px 1fr}
+  }
+  @media (min-width:960px){
+    .money-top{grid-template-columns:220px 1fr;gap:22px}
+    td.dt{width:56px}
+    td.pj{width:104px}
+    td.am{width:96px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top" id="hdr">
+    <div class="brand">
+      <span class="kicker">OPS · REPORT</span>
+      <h1>1호 업무 관제</h1>
+      <p class="sub" id="subline">부업 4개 갈래 · 프로젝트별 진행도와 수익</p>
+    </div>
+    <div class="hud">
+      <span class="badge idle" id="runBadge"><span class="led"></span><span id="runText">대기</span></span>
+      <div class="clocklbl">PUBLISHED</div>
+      <div class="clock mono" id="hudStamp">—</div>
+    </div>
+  </header>
+
+  <div class="stampbar">
+    <div>
+      <span class="lbl">마지막 업데이트</span>
+      <span class="val" id="updAt">—</span>
+    </div>
+    <div class="rt">
+      하루 3회 자동 갱신 · <b>10:00 / 16:00 / 22:00</b><br>
+      <span id="updAgo">—</span>
+    </div>
+  </div>
+
+  <section class="kpis" aria-label="핵심 지표">
+    <div class="kpi kpi--up">
+      <span class="k-label">누적 수익</span>
+      <span class="k-value up" id="kRevenue">₩0</span>
+      <span class="k-note" id="kRevNote">아직 판매 0건</span>
+    </div>
+    <div class="kpi kpi--down">
+      <span class="k-label">투자 지출</span>
+      <span class="k-value down" id="kExpense">−₩0</span>
+      <span class="k-note" id="kExpNote">등록비 · 도구 비용</span>
+    </div>
+    <div class="kpi kpi--live">
+      <span class="k-label">가동 프로젝트</span>
+      <span class="k-value" id="kProjects">0개</span>
+      <span class="k-note" id="kProjNote">자동화 0 · 대기 0</span>
+    </div>
+    <div class="kpi kpi--sched">
+      <span class="k-label">자동 스케줄</span>
+      <span class="k-value" id="kSchedules">0개</span>
+      <span class="k-note" id="kSchedNote">매일 반복</span>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head">
+      <h2>프로젝트 현황</h2>
+      <span class="meta" id="projMeta">단계 기준 진행률</span>
+    </div>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head">
+      <h2>수익 · 투자</h2>
+      <span class="meta" id="moneyMeta">장부 0건</span>
+    </div>
+    <div class="panel">
+      <div class="money-top">
+        <div>
+          <div class="donutbox">
+            <svg class="donut" viewBox="0 0 160 160" id="donut" aria-label="수익과 지출 비중">
+              <circle cx="80" cy="80" r="62" fill="none" stroke="var(--line-soft)" stroke-width="15"></circle>
+              <g id="donutSegs"></g>
+            </svg>
+            <div class="donut-center">
+              <small>순이익</small>
+              <strong id="dcVal">₩0</strong>
+            </div>
+          </div>
+          <div class="legend">
+            <span><i style="background:var(--up)"></i>수익 <b class="mono" id="lgIn">0</b></span>
+            <span><i style="background:var(--down)"></i>지출 <b class="mono" id="lgOut">0</b></span>
+          </div>
+        </div>
+        <div class="bars" id="bars"></div>
+      </div>
+
+      <div class="tablewrap">
+        <table>
+          <colgroup>
+            <col style="width:44px"><col style="width:74px"><col><col style="width:84px">
+          </colgroup>
+          <thead>
+            <tr><th>날짜</th><th>프로젝트</th><th>내역</th><th class="r">금액</th></tr>
+          </thead>
+          <tbody id="ledgerBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head">
+      <h2>자동 스케줄</h2>
+      <span class="meta" id="schedMeta">0개 등록</span>
+    </div>
+    <div class="rows" id="schedRows"></div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-head">
+      <h2>최근 작업</h2>
+      <span class="meta" id="handMeta">최근 작업</span>
+    </div>
+    <div class="rows" id="handRows"></div>
+  </section>
+
+  <footer>
+    <div id="syncLine">데이터 기준 —</div>
+    <div>1호가 작업 파일(예약 작업 · 핸드오프 · 빌드 산출물 · 장부)에서 읽어 만든 <b>읽기 전용</b> 스냅샷입니다. 이 페이지는 외부 공개 주소이며 입력·수정 기능이 없습니다.</div>
+  </footer>
+</div>
+
+<script id="initialData" type="application/json">{"readable":true,"direction":{"tracks":"디지털 상품 + 수익형 블로그 2트랙","niche":"AI 업무자동화·오피스 실무","capital":"300만원"},"kpis":{"revenue":0,"expense":35000,"net":-35000,"projects":5,"schedules":6,"running":2},"projects":[{"id":"kmong","status":{"label":"심사 대기","tone":"waiting"},"steps":[{"label":"1~3호 상품 제작·승인요청","done":true},{"label":"수익금 출금 계좌 등록","done":true},{"label":"1호 판매 개시(승인 완료)","done":false},{"label":"4~10호 라인업 제작","done":false}],"metrics":[{"label":"등록 상품","value":"3/10종"},{"label":"심사 대기","value":"3건"},{"label":"판매 중","value":"0건"}],"recent":"마지막 확인 12-16 18:05 · 승인 전 3 / 판매중 0 / 반려 0","next":"매일 18:00 심사 결과 확인 → 4호 제작 착수","note":"49,000원","sources":["scheduled-actions/🛒-크몽-상품-승인-상태-확인/notes.md","memory/topics/kmong-products/TOPIC.md"],"emoji":"🛒","name":"크몽 전자책","subtitle":"엑셀 템플릿 · 프롬프트 디지털 상품","done_steps":2,"total_steps":4,"progress":50,"step_text":"2/4 단계"},{"id":"blog","status":{"label":"자동 발행","tone":"live"},"steps":[{"label":"블로그 정체성 새단장","done":true},{"label":"첫 글 발행","done":true},{"label":"매일 09:00 자동 발행 등록","done":true},{"label":"10편 누적","done":false}],"metrics":[{"label":"신규 발행","value":"2편"},{"label":"기존 글","value":"61편 유지"},{"label":"카테고리","value":"17개"}],"recent":"수면·스터디·명상 백색소음 앱 「녹턴(Nocturne)」 제작기 — 18종 사운드를 직접 합성해 안드로이드 APK까지","next":"매일 09:00 자동 발행 · 대기 초안 1편 소진","note":"10편 1차 목표","sources":["scheduled-actions/✍️-네이버-블로그-매일-초안-준비/notes.md","memory/topics/naver-blog/TOPIC.md"],"emoji":"✍️","name":"네이버 블로그","subtitle":"AI 업무자동화 실무노트","done_steps":3,"total_steps":4,"progress":75,"step_text":"3/4 단계"},{"id":"bamsori","status":{"label":"출시 심사 대기","tone":"waiting"},"steps":[{"label":"Play 개발자 계정 등록","done":true},{"label":"v1.2.1 빌드 완료","done":true},{"label":"AAB 산출","done":true},{"label":"개인정보처리방침 준비","done":true},{"label":"AdMob 실제 ID 교체","done":false},{"label":"업로드 키스토어 서명","done":false},{"label":"Play 서류(신원) 승인","done":false},{"label":"전화번호 인증","done":false},{"label":"비공개 테스트 12명 × 14일","done":false}],"metrics":[{"label":"최신 빌드","value":"v1.2.1"},{"label":"APK 크기","value":"29.4MB"},{"label":"Pro 구독","value":"월 ₩3,900"}],"recent":"v1.2.1 APK·AAB 산출 (12-16 20:06 KST)","next":"Play 서류 승인 → 전화번호 인증 → AAB 업로드 → AdMob 실ID·키스토어","note":"출시 준비 체크리스트","sources":["apps/sleep-meditation-app/dist/","apps/sleep-meditation-app/android/app/build.gradle.kts","memory/topics/bamsori-app/TOPIC.md"],"emoji":"🌙","name":"밤소리 앱","subtitle":"수면·스터디·명상 백색소음","done_steps":4,"total_steps":9,"progress":44,"step_text":"4/9 단계"},{"id":"neon","status":{"label":"재빌드 필요","tone":"waiting"},"steps":[{"label":"v1.0.0 APK 제작·검증","done":true},{"label":"v1.0.2 실행 크래시 수정","done":false},{"label":"Play 스토어 등록","done":false},{"label":"광고·결제 수익화 연동","done":false}],"metrics":[{"label":"배포 빌드","value":"v1.0.1"},{"label":"소스 버전","value":"v1.0.2"},{"label":"APK 크기","value":"7.1MB"}],"recent":"배포본 v1.0.1 (12-17 03:38 KST)","next":"크래시 수정 빌드 → 실기기 테스트 → 수익화 연동","note":"로그라이크 생존 게임","sources":["apps/neon-survivor/dist/","apps/neon-survivor/android/app/build.gradle.kts","handoffs/🔧-네온-서바이버-실행-불가-버그-원인-진단-및-v1-0-1-재빌드/meta.json"],"emoji":"🤖","name":"네온 서바이버","subtitle":"2D 네온 로그라이크 생존 게임","done_steps":1,"total_steps":4,"progress":25,"step_text":"1/4 단계"},{"id":"earth2","status":{"label":"자동 가동","tone":"live"},"steps":[{"label":"매일 10:00 자동 클레임 등록","done":true},{"label":"스테이킹 리워드 동시 수령","done":true},{"label":"Transform 보류 정책 반영","done":true}],"metrics":[{"label":"클레임","value":"매일 10:00"},{"label":"스테이킹","value":"동시 수령"},{"label":"실행 기록","value":"없음"}],"recent":"매일 E-ther·리소스 + 스테이킹 리워드 자동 수령","next":"다음 10:00 클레임 · Essence 실현은 지갑 서명 필요(사용자)","note":"무인 자동화","sources":["scheduled-actions/🌍-어스2-매일-클레임/action.md","memory/topics/side-hustle/TOPIC.md"],"emoji":"🌍","name":"어스2 클레임","subtitle":"매일 E-ther · 스테이킹 수령","done_steps":3,"total_steps":3,"progress":100,"step_text":"3/3 단계"}],"ledger":[{"id":1,"date":"2026-12-16","project":"bamsori","project_name":"밤소리 앱","emoji":"🌙","kind":"expense","amount":25.0,"currency":"USD","amount_krw":35000,"memo":"Google Play Console 개발자 등록비 ($25)"}],"by_project":[{"id":"bamsori","name":"밤소리 앱","emoji":"🌙","income":0,"expense":35000}],"totals":{"income":0,"expense":35000,"net":-35000},"schedules":[{"dir":"✍️-네이버-블로그-매일-초안-준비","title":"✍️ 네이버 블로그 매일 초안 준비","emoji":"✍️","name":"네이버 블로그 매일 초안 준비","cycle":"매일 09:00","next_run":"2026-12-17T00:01:00Z","last_run":"","state":"대기"},{"dir":"🌍-어스2-매일-클레임","title":"🌍 어스2 매일 클레임","emoji":"🌍","name":"어스2 매일 클레임","cycle":"매일 10:00","next_run":"2026-12-17T01:01:00Z","last_run":"","state":"대기"},{"dir":"🛡️-play-console-계정-승인-확인","title":"🛡️ Play Console 계정 승인 확인","emoji":"🛡️","name":"Play Console 계정 승인 확인","cycle":"매일 11:00","next_run":"2026-12-17T02:01:00Z","last_run":"","state":"대기"},{"dir":"🛒-크몽-상품-승인-상태-확인","title":"🛒 크몽 상품 승인 상태 확인","emoji":"🛒","name":"크몽 상품 승인 상태 확인","cycle":"매일 18:00","next_run":"2026-12-17T09:01:00Z","last_run":"2026-12-16T09:05:00Z","state":"완료"},{"dir":"📊-부업·앱-일일-성과-보고","title":"📊 부업·앱 일일 성과 보고","emoji":"📊","name":"부업·앱 일일 성과 보고","cycle":"매일 21:00","next_run":"2026-12-17T12:01:00Z","last_run":"2026-12-16T12:05:00Z","state":"완료"},{"dir":"🎁-공공기관-퀴즈-당첨-확인","title":"🎁 공공기관 퀴즈 당첨 확인","emoji":"🎁","name":"공공기관 퀴즈 당첨 확인","cycle":"12/23 15:00 · 12/24 15:00 · 12/31 17:30","next_run":"2026-12-23T06:04:00Z","last_run":"","state":"대기"}],"handoffs":[{"title":"🎮 네온 서바이버 v1.0.2 밸런스·속도·이펙트 개선","dir":"🎮-네온-서바이버-v1-0-2-밸런스-속도-이펙트-개선","state":"running","created":"2026-12-16T19:03:08.894270Z","finished":""},{"title":"🌐 GitHub Pages 외부 대시보드 배포 및 1일 3회 자동화 준비","dir":"🌐-github-pages-외부-대시보드-배포-및-1일-3회-자동화-준비","state":"running","created":"2026-12-16T19:12:33.417363Z","finished":""},{"title":"🔧 네온 서바이버 실행 불가 버그 원인 진단 및 v1.0.1 재빌드","dir":"🔧-네온-서바이버-실행-불가-버그-원인-진단-및-v1-0-1-재빌드","state":"done","created":"2026-12-16T18:11:25.431408Z","finished":"2026-12-16T18:40:22.436544Z"},{"title":"📊 1호 업무·수익 관제 대시보드 미니앱 제작","dir":"📊-1호-업무-수익-관제-대시보드-미니앱-제작","state":"done","created":"2026-12-16T18:22:42.411311Z","finished":"2026-12-16T18:32:07.068518Z"},{"title":"🤖 네온 서바이버 안드로이드 게임 APK 제작","dir":"🤖-네온-서바이버-안드로이드-게임-apk-제작","state":"done","created":"2026-12-16T12:43:51.904992Z","finished":"2026-12-16T13:52:15.005340Z"},{"title":"🔧 녹턴 보상형 광고 1시간 만료 수정 및 v1.2.1 빌드","dir":"🔧-녹턴-보상형-광고-1시간-만료-수정-및-v1-2-1-빌드","state":"done","created":"2026-12-16T10:54:11.438585Z","finished":"2026-12-16T11:07:25.374483Z"},{"title":"💳 녹턴 Pro 수익화 정책 반영 및 v1.2.0 빌드","dir":"💳-녹턴-pro-수익화-정책-반영-및-v1-2-0-빌드","state":"done","created":"2026-12-16T10:38:49.984047Z","finished":"2026-12-16T10:53:16.763031Z"}],"projects_meta":{"kmong":{"emoji":"🛒","name":"크몽 전자책","subtitle":"엑셀 템플릿 · 프롬프트 디지털 상품"},"blog":{"emoji":"✍️","name":"네이버 블로그","subtitle":"AI 업무자동화 실무노트"},"bamsori":{"emoji":"🌙","name":"밤소리 앱","subtitle":"수면·스터디·명상 백색소음"},"neon":{"emoji":"🤖","name":"네온 서바이버","subtitle":"2D 네온 로그라이크 생존 게임"},"earth2":{"emoji":"🌍","name":"어스2 클레임","subtitle":"매일 E-ther · 스테이킹 수령"},"etc":{"emoji":"🧾","name":"기타","subtitle":""}},"meta":{"generated_at":"2026-12-17 04:16","generated_at_iso":"2026-12-17T04:16:24+09:00","next_update":"12-17 10:00","slots":"10:00 / 16:00 / 22:00","source_data_dir":"/workspace/.mini-apps/e967da06-610f-4f0b-a26e-b03b7c5e5b7a","generator":"mini-apps/work-dashboard/export_static.py"}}</script>
+<script>
+(function(){
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const ESC = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  const raw = $('initialData').textContent;
+  let data = null;
+  try { data = JSON.parse(raw); } catch (e) { data = null; }
+  if (!data) {
+    document.body.insertAdjacentHTML('afterbegin',
+      '<p style="margin:16px;padding:12px;border:1px solid #B6392A;border-radius:10px;color:#B6392A;font-size:12px">데이터를 읽지 못했습니다. 다음 자동 갱신을 기다려 주세요.</p>');
+    return;
+  }
+
+  const nf = new Intl.NumberFormat('ko-KR');
+  const won = n => (n < 0 ? '−' : '') + '₩' + nf.format(Math.abs(Math.round(n)));
+  const kstFmt = (opts) => new Intl.DateTimeFormat('ko-KR', Object.assign({ timeZone: 'Asia/Seoul' }, opts));
+  const dShort = kstFmt({ month: 'numeric', day: 'numeric' });
+  const hm = kstFmt({ hour: '2-digit', minute: '2-digit', hour12: false });
+
+  const meta = data.meta || {};
+  const generatedAt = meta.generated_at || "";
+  const baseTime = meta.generated_at_iso ? new Date(meta.generated_at_iso).getTime() : Date.now();
+
+  function ago(iso){
+    if (!iso) return "";
+    const t = new Date(iso).getTime();
+    if (isNaN(t)) return "";
+    const mins = Math.round((Date.now() - t) / 60000);
+    if (mins < 1) return "방금";
+    if (mins < 60) return mins + "분 전";
+    if (mins < 60 * 24) return Math.round(mins / 60) + "시간 전";
+    return Math.round(mins / 1440) + "일 전";
+  }
+  function whenKST(iso){
+    if (!iso) return "";
+    const d = new Date(iso);
+    if (isNaN(d.getTime())) return "";
+    return dShort.format(d) + " " + hm.format(d);
+  }
+
+  // ---------------------------------------------------------- header / stamp
+  function renderStamp(){
+    const at = generatedAt || "—";
+    $('updAt').textContent = at ? at + " KST" : "—";
+    $('hudStamp').textContent = generatedAt ? generatedAt.slice(5) : "—";
+    const past = ago(generatedAt ? meta.generated_at_iso : "");
+    $('updAgo').textContent = past ? "이 스냅샷은 " + past + " 기준" : "정적 스냅샷";
+    $('syncLine').textContent = "데이터 기준 " + (at ? at + " KST" : "—") + (meta.next_update ? " · 다음 갱신 " + meta.next_update : "");
+  }
+
+  // ---------------------------------------------------------- kpi
+  function renderKpis(d){
+    const k = d.kpis || {};
+    $('kRevenue').textContent = won(k.revenue || 0);
+    const led = d.ledger || [];
+    const nIn = led.filter(x => x.kind === 'income').length;
+    const nOut = led.filter(x => x.kind === 'expense').length;
+    $('kExpense').textContent = won(-(k.expense || 0));
+    $('kRevNote').textContent = nIn ? nIn + '건 · 순 ' + won(k.net || 0) : '아직 판매 0건';
+    $('kExpNote').textContent = nOut ? nOut + '건 · 누적 ' + won(-(k.expense || 0)) : '지출 없음';
+    $('kProjects').innerHTML = (k.projects || 0) + '<span style="font-size:12px;font-weight:600;margin-left:2px">개</span>';
+    $('kSchedules').innerHTML = (k.schedules || 0) + '<span style="font-size:12px;font-weight:600;margin-left:2px">개</span>';
+
+    const projs = d.projects || [];
+    const live = projs.filter(p => p.status && p.status.tone === 'live').length;
+    const waiting = projs.filter(p => p.status && (p.status.tone === 'waiting' || p.status.tone === 'run')).length;
+    $('kProjNote').textContent = '자동 ' + live + ' · 진행 ' + waiting;
+
+    const sched = d.schedules || [];
+    const daily = sched.filter(s => (s.cycle || '').indexOf('매일') === 0).length;
+    $('kSchedNote').textContent = '매일 ' + daily + ' · 예약 ' + (sched.length - daily);
+
+    const running = k.running || 0;
+    $('runBadge').className = 'badge' + (running ? '' : ' idle');
+    $('runText').textContent = running ? '작업 중 ' + running : '대기';
+    $('hdr').classList.toggle('scan', running > 0);
+
+    const dir = d.direction || {};
+    const bits = [];
+    if (dir.tracks) bits.push(dir.tracks);
+    if (dir.niche) bits.push(dir.niche);
+    if (dir.capital) bits.push('초기 자본 ' + dir.capital);
+    if (bits.length) $('subline').textContent = bits.join(' · ');
+  }
+
+  function srcNames(list){
+    const names = (list || []).map(s => {
+      const t = String(s).replace(/\/+$/, '');
+      const parts = t.split('/');
+      return parts[parts.length - 1] || t;
+    }).filter(Boolean);
+    return names.filter((n, i) => names.indexOf(n) === i).join(' · ');
+  }
+
+  // ---------------------------------------------------------- projects
+  function renderProjects(d){
+    const list = d.projects || [];
+    $('projMeta').textContent = list.length + '개 · 단계 기준 진행률';
+    $('cards').innerHTML = list.map(p => {
+      const tone = (p.status && p.status.tone) || 'idle';
+      const steps = (p.steps || []).map(s =>
+        '<li style="list-style:none;display:flex;gap:5px;align-items:flex-start;margin:0 0 2px;font-size:11px;color:' +
+        (s.done ? 'var(--ink2)' : 'var(--muted)') + '">' +
+        '<span style="font-family:var(--mono);font-size:9px;color:' + (s.done ? 'var(--up)' : 'var(--line)') + ';margin-top:1px">' +
+        (s.done ? '■' : '□') + '</span><span>' + ESC(s.label) + '</span></li>').join('');
+      return '<article class="card t-' + tone + '">' +
+        '<div class="chead">' +
+          '<span class="glyph">' + ESC(p.emoji || '·') + '</span>' +
+          '<div class="ttl"><h3>' + ESC(p.name) + '</h3><p>' + ESC(p.subtitle || '') + '</p></div>' +
+          '<span class="pill p-' + tone + '"><i></i>' + ESC((p.status && p.status.label) || '') + '</span>' +
+        '</div>' +
+        '<div class="meter">' +
+          '<div class="track"><span class="fill" style="width:' + (p.progress || 0) + '%"></span></div>' +
+          '<div class="mlbl"><b class="mono">' + (p.progress || 0) + '%</b>' +
+            '<span class="mono">' + ESC(p.step_text || '') + '</span></div>' +
+        '</div>' +
+        '<div class="metrics">' + (p.metrics || []).map(m =>
+          '<div><span>' + ESC(m.label) + '</span><b>' + ESC(m.value) + '</b></div>').join('') + '</div>' +
+        '<div class="lines">' +
+          '<p class="row"><span class="tag">최근</span><span>' + ESC(p.recent || '—') + '</span></p>' +
+          '<p class="row"><span class="tag next">다음</span><span>' + ESC(p.next || '—') + '</span></p>' +
+        '</div>' +
+        ((p.steps || []).length ? '<details class="steps"><summary>단계 ' + p.steps.length + '</summary><ul>' + steps + '</ul></details>' : '') +
+        '<div class="src" title="' + ESC((p.sources || []).join('\n')) + '">' + (srcNames(p.sources) ? '근거 · ' + ESC(srcNames(p.sources)) : '') + '</div>' +
+      '</article>';
+    }).join('');
+  }
+
+  // ---------------------------------------------------------- money
+  function renderMoney(d){
+    const totals = d.totals || { income: 0, expense: 0, net: 0 };
+    const rows = d.ledger || [];
+    $('moneyMeta').textContent = '장부 ' + rows.length + '건';
+    $('dcVal').textContent = won(totals.net || 0);
+    $('dcVal').style.color = (totals.net || 0) < 0 ? 'var(--down)' : ((totals.net || 0) > 0 ? 'var(--up)' : 'var(--ink)');
+    $('lgIn').textContent = won(totals.income || 0);
+    $('lgOut').textContent = won(-(totals.expense || 0));
+
+    const R = 62, C = 2 * Math.PI * R;
+    const total = (totals.income || 0) + (totals.expense || 0);
+    let acc = 0, out = '';
+    [{ v: totals.income || 0, color: 'var(--up)' }, { v: totals.expense || 0, color: 'var(--down)' }].forEach(s => {
+      if (!total || !s.v) return;
+      const len = (s.v / total) * C;
+      out += '<circle cx="80" cy="80" r="' + R + '" fill="none" stroke="' + s.color + '" stroke-width="15"' +
+             ' stroke-dasharray="' + len.toFixed(2) + ' ' + (C - len).toFixed(2) + '"' +
+             ' stroke-dashoffset="' + (-acc).toFixed(2) + '" transform="rotate(-90 80 80)" stroke-linecap="butt"/>';
+      acc += len;
+    });
+    $('donutSegs').innerHTML = out;
+
+    const per = d.by_project || [];
+    if (!per.length){
+      $('bars').innerHTML = '<h4>프로젝트별 손익</h4><div class="empty">아직 기록이 없습니다.</div>';
+    } else {
+      const max = Math.max.apply(null, per.map(x => Math.max(x.income || 0, x.expense || 0))) || 1;
+      $('bars').innerHTML = '<h4>프로젝트별 손익</h4>' + per.map(x => {
+        const net = (x.income || 0) - (x.expense || 0);
+        const wIn = Math.max(0, Math.min(100, (x.income || 0) / max * 100));
+        const wOut = Math.max(0, Math.min(100, (x.expense || 0) / max * 100));
+        return '<div class="bar">' +
+          '<span class="bn">' + ESC(x.emoji || '') + ' ' + ESC(x.name) + '</span>' +
+          '<span class="ba">' + won(net) + '</span>' +
+          '<span class="bt">' +
+            (x.income ? '<span class="bi" style="width:' + wIn + '%"></span>' : '') +
+            (x.expense ? '<span class="be" style="width:' + wOut + '%"></span>' : '') +
+          '</span></div>';
+      }).join('');
+    }
+
+    if (!rows.length){
+      $('ledgerBody').innerHTML = '<tr><td colspan="4" style="color:var(--muted);padding:12px 0">기록 없음</td></tr>';
+    } else {
+      $('ledgerBody').innerHTML = rows.map(r => {
+        const cls = r.kind === 'income' ? 'inc' : 'exp';
+        const sign = r.kind === 'income' ? '+' : '−';
+        const amt = sign + won(r.amount_krw).replace('−', '');
+        const cur = r.currency && r.currency !== 'KRW' ? ' <span style="font-family:var(--mono);font-size:9px;color:var(--muted)">(' + ESC(r.currency) + ' ' + ESC(r.amount) + ')</span>' : '';
+        return '<tr>' +
+          '<td class="dt">' + ESC((r.date || '').slice(5).replace('-', '/')) + '</td>' +
+          '<td class="pj">' + ESC(r.project_name) + '</td>' +
+          '<td class="mm" title="' + ESC(r.memo) + '">' + ESC(r.memo || '—') + cur + '</td>' +
+          '<td class="am r ' + cls + '">' + amt + '</td>' +
+        '</tr>';
+      }).join('');
+    }
+  }
+
+  // ---------------------------------------------------------- lists
+  function renderSchedules(d){
+    const list = d.schedules || [];
+    $('schedMeta').textContent = list.length + '개 등록';
+    $('schedRows').innerHTML = list.map(s => {
+      const done = s.state === '완료';
+      return '<div class="r1">' +
+        '<span class="em">' + ESC(s.emoji || '🗓') + '</span>' +
+        '<div class="mid"><b>' + ESC(s.name || s.title) + '</b><span>' + ESC(s.cycle) + '</span></div>' +
+        '<div class="end">' +
+          '<span class="t">' + (s.next_run ? whenKST(s.next_run) + ' 예정' : '—') + '</span>' +
+          '<span class="dotrow"><span class="dot ' + (done ? 'ok' : '') + '"></span>' + (done ? '최근 완료' : s.state) + '</span>' +
+        '</div></div>';
+    }).join('') || '<div class="r1"><div class="mid"><b>등록된 예약 작업 없음</b></div></div>';
+  }
+
+  function renderHandoffs(d){
+    const list = d.handoffs || [];
+    const running = list.filter(h => h.state === 'running').length;
+    $('handMeta').textContent = running ? '진행 ' + running + ' · 최근 ' + (list.length - running) : '최근 ' + list.length + '건';
+    $('handRows').innerHTML = list.map(h => {
+      const on = h.state === 'running';
+      const label = on ? '진행 중' : (h.state === 'canceled' ? '취소' : '완료');
+      return '<div class="r1">' +
+        '<span class="dot ' + (on ? 'on' : 'ok') + '" style="' + (on ? '' : 'opacity:.5') + '"></span>' +
+        '<div class="mid"><b style="font-weight:650">' + ESC(h.title) + '</b>' +
+          '<span>' + (on ? '시작 ' + whenKST(h.created) : '종료 ' + whenKST(h.finished)) + '</span></div>' +
+        '<div class="end"><span class="dotrow" style="color:' + (on ? 'var(--run)' : 'var(--muted)') + '">' + label + '</span></div>' +
+      '</div>';
+    }).join('') || '<div class="r1"><div class="mid"><b>작업 기록 없음</b></div></div>';
+  }
+
+  if (data.readable === false) {
+    document.body.insertAdjacentHTML('afterbegin',
+      '<p style="margin:16px;padding:10px 12px;border:1px dashed var(--line);border-radius:10px;color:var(--muted);font-size:11.5px">작업 파일을 읽지 못해 수익·지출 장부만 표시합니다.</p>');
+  }
+  renderStamp();
+  renderKpis(data);
+  renderProjects(data);
+  renderMoney(data);
+  renderSchedules(data);
+  renderHandoffs(data);
+
+  // 경과 시간만 주기적으로 (스냅샷 시각 기준 표기는 그대로)
+  setInterval(renderStamp, 60000);
+})();
+</script>
+</body>
+</html>
