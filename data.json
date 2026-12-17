@@ -472,8 +472,8 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-18 06:35",
-  "generated_at_iso": "2026-12-18T06:35:41+09:00",
+  "generated_at": "2026-12-18 06:36",
+  "generated_at_iso": "2026-12-18T06:36:02+09:00",
   "next_update": "12-18 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
