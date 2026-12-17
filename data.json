@@ -9,9 +9,9 @@
   "revenue": 0,
   "expense": 35000,
   "net": -35000,
-  "projects": 5,
+  "projects": 9,
   "schedules": 6,
-  "running": 0
+  "running": 4
  },
  "projects": [
   {
@@ -62,6 +62,7 @@
    "emoji": "🛒",
    "name": "크몽 전자책",
    "subtitle": "엑셀 템플릿 · 프롬프트 디지털 상품",
+   "category": "디지털 상품",
    "done_steps": 2,
    "total_steps": 4,
    "progress": 50,
@@ -105,8 +106,8 @@
      "value": "17개"
     }
    ],
-   "recent": "수면·스터디·명상 백색소음 앱 「녹턴(Nocturne)」 제작기 — 18종 사운드를 직접 합성해 안드로이드 APK까지",
-   "next": "매일 09:00 자동 발행 · 대기 초안 1편 소진",
+   "recent": "12-17 「노트북 거치대 하나로 끝내는 재택근무 자세 교…」 발행 · 누적 4편",
+   "next": "매일 09:00 자동 발행 · 키워드표에서 다음 소재 선택",
    "note": "10편 1차 목표",
    "sources": [
     "scheduled-actions/✍️-네이버-블로그-매일-초안-준비/notes.md",
@@ -115,15 +116,66 @@
    "emoji": "✍️",
    "name": "네이버 블로그",
    "subtitle": "AI 업무자동화 실무노트",
+   "category": "콘텐츠",
    "done_steps": 3,
    "total_steps": 4,
    "progress": 75,
    "step_text": "3/4 단계"
   },
   {
+   "id": "earth2",
+   "status": {
+    "label": "자동 가동",
+    "tone": "live"
+   },
+   "steps": [
+    {
+     "label": "매일 10:00 자동 클레임 등록",
+     "done": true
+    },
+    {
+     "label": "스테이킹 리워드 동시 수령",
+     "done": true
+    },
+    {
+     "label": "Transform 보류 정책 반영",
+     "done": true
+    }
+   ],
+   "metrics": [
+    {
+     "label": "클레임",
+     "value": "매일 10:00"
+    },
+    {
+     "label": "스테이킹",
+     "value": "동시 수령"
+    },
+    {
+     "label": "실행 기록",
+     "value": "있음"
+    }
+   ],
+   "recent": "마지막 자동 클레임 12-17 10:01 실행",
+   "next": "다음 클레임 12-18 10:01 · Essence 실현은 지갑 서명 필요(사용자)",
+   "note": "무인 자동화",
+   "sources": [
+    "scheduled-actions/🌍-어스2-매일-클레임/action.md",
+    "memory/topics/side-hustle/TOPIC.md"
+   ],
+   "emoji": "🌍",
+   "name": "어스2 클레임",
+   "subtitle": "매일 E-ther · 스테이킹 수령",
+   "category": "자동화",
+   "done_steps": 3,
+   "total_steps": 3,
+   "progress": 100,
+   "step_text": "3/3 단계"
+  },
+  {
    "id": "bamsori",
    "status": {
-    "label": "출시 심사 대기",
+    "label": "Play 서류 재제출 대기",
     "tone": "waiting"
    },
    "steps": [
@@ -179,16 +231,18 @@
     }
    ],
    "recent": "v1.2.1 APK·AAB 산출 (12-16 20:06 KST)",
-   "next": "Play 서류 승인 → 전화번호 인증 → AAB 업로드 → AdMob 실ID·키스토어",
+   "next": "Play 주소지 증빙 재제출(결제 프로필과 이름 일치) → 본인 확인 → 전화번호 인증 → AAB 업로드",
    "note": "출시 준비 체크리스트",
    "sources": [
     "apps/sleep-meditation-app/dist/",
     "apps/sleep-meditation-app/android/app/build.gradle.kts",
-    "memory/topics/bamsori-app/TOPIC.md"
+    "memory/topics/bamsori-app/TOPIC.md",
+    "memory/topics/play-console/TOPIC.md"
    ],
    "emoji": "🌙",
    "name": "밤소리 앱",
    "subtitle": "수면·스터디·명상 백색소음",
+   "category": "앱·게임",
    "done_steps": 4,
    "total_steps": 9,
    "progress": 44,
@@ -197,8 +251,8 @@
   {
    "id": "neon",
    "status": {
-    "label": "출시 대기",
-    "tone": "waiting"
+    "label": "v1.1.2 조정 중",
+    "tone": "run"
    },
    "steps": [
     {
@@ -206,8 +260,8 @@
      "done": true
     },
     {
-     "label": "v1.1.1 실행 크래시 수정",
-     "done": true
+     "label": "v1.1.2 개선 빌드",
+     "done": false
     },
     {
      "label": "Play 스토어 등록",
@@ -225,77 +279,271 @@
     },
     {
      "label": "소스 버전",
-     "value": "v1.1.1"
+     "value": "v1.1.2"
     },
     {
      "label": "APK 크기",
      "value": "7.6MB"
     }
    ],
-   "recent": "배포본 v1.1.1 (12-18 05:52 KST)",
-   "next": "크래시 수정 빌드 → 실기기 테스트 → 수익화 연동",
+   "recent": "v1.1.2 작업 진행 중 (12-18 08:20 KST) · 배포본 v1.1.1",
+   "next": "v1.1.2 완성 APK 수령 → 실기기 재설치 확인",
    "note": "로그라이크 생존 게임",
    "sources": [
     "apps/neon-survivor/dist/",
     "apps/neon-survivor/android/app/build.gradle.kts",
-    "handoffs/🔧-네온-서바이버-실행-불가-버그-원인-진단-및-v1-0-1-재빌드/meta.json"
+    "handoffs/🎮-네온-서바이버-v1-1-2-골드-비용-2배-조정-2/meta.json"
    ],
    "emoji": "🤖",
    "name": "네온 서바이버",
    "subtitle": "2D 네온 로그라이크 생존 게임",
-   "done_steps": 2,
+   "category": "앱·게임",
+   "done_steps": 1,
    "total_steps": 4,
-   "progress": 50,
-   "step_text": "2/4 단계"
+   "progress": 25,
+   "step_text": "1/4 단계"
   },
   {
-   "id": "earth2",
+   "id": "sns",
    "status": {
-    "label": "자동 가동",
+    "label": "게시 중",
     "tone": "live"
    },
    "steps": [
     {
-     "label": "매일 10:00 자동 클레임 등록",
+     "label": "인스타 '인생어울림'(@life.harmony.soon) 전환",
      "done": true
     },
     {
-     "label": "스테이킹 리워드 동시 수령",
+     "label": "첫 릴스(밤소리 15초) 게시",
      "done": true
     },
     {
-     "label": "Transform 보류 정책 반영",
+     "label": "유튜브 쇼츠 1호 soon_paper 게시",
      "done": true
+    },
+    {
+     "label": "쇼츠 2호 · '밤소리' 재생목록",
+     "done": false
+    },
+    {
+     "label": "정기 발행 루틴(자동 스케줄) 등록",
+     "done": false
     }
    ],
    "metrics": [
     {
-     "label": "클레임",
-     "value": "매일 10:00"
+     "label": "인스타 릴스",
+     "value": "1편"
     },
     {
-     "label": "스테이킹",
-     "value": "동시 수령"
+     "label": "유튜브 쇼츠",
+     "value": "1편"
     },
     {
-     "label": "실행 기록",
-     "value": "있음"
+     "label": "팔로워·구독",
+     "value": "2 · 544"
     }
    ],
-   "recent": "최근 실행 기록 반영",
-   "next": "다음 10:00 클레임 · Essence 실현은 지갑 서명 필요(사용자)",
-   "note": "무인 자동화",
+   "recent": "12-17 12:52 첫 릴스 게시 · 쇼츠 1편 게시",
+   "next": "쇼츠 2호 제작 · 유튜브 '밤소리' 재생목록 · 인스타 정기 발행 루틴",
+   "note": "앱 유입용 숏폼 홍보",
    "sources": [
-    "scheduled-actions/🌍-어스2-매일-클레임/action.md",
-    "memory/topics/side-hustle/TOPIC.md"
+    "memory/topics/sns-channels/TOPIC.md",
+    "side-hustle/instagram/",
+    "side-hustle/youtube/"
    ],
-   "emoji": "🌍",
-   "name": "어스2 클레임",
-   "subtitle": "매일 E-ther · 스테이킹 수령",
+   "emoji": "📣",
+   "name": "인스타·유튜브 홍보",
+   "subtitle": "인생어울림 릴스 · soon_paper 쇼츠",
+   "category": "홍보",
    "done_steps": 3,
-   "total_steps": 3,
-   "progress": 100,
-   "step_text": "3/3 단계"
+   "total_steps": 5,
+   "progress": 60,
+   "step_text": "3/5 단계"
+  },
+  {
+   "id": "coupang",
+   "status": {
+    "label": "최종 승인 대기",
+    "tone": "waiting"
+   },
+   "steps": [
+    {
+     "label": "쿠팡 가입·파트너스 ID 발급",
+     "done": true
+    },
+    {
+     "label": "활동 채널 3종 등록",
+     "done": true
+    },
+    {
+     "label": "파트너스 링크 글 발행",
+     "done": true
+    },
+    {
+     "label": "승인용 스크린샷 등록·심사 요청",
+     "done": true
+    },
+    {
+     "label": "최종 승인 완료",
+     "done": false
+    },
+    {
+     "label": "정산 계좌 등록",
+     "done": false
+    },
+    {
+     "label": "첫 수수료 발생",
+     "done": false
+    }
+   ],
+   "metrics": [
+    {
+     "label": "파트너스 ID",
+     "value": "AF8291156"
+    },
+    {
+     "label": "등록 채널",
+     "value": "3개"
+    },
+    {
+     "label": "수수료 링크",
+     "value": "2건"
+    }
+   ],
+   "recent": "12-17 14:30 파트너스 링크 글 발행 · 승인 스크린샷 등록",
+   "next": "최종 승인 결과 확인 → 승인 시 인스타·유튜브 링크 확대 · 정산 계좌(월 1만원↑ 15일)",
+   "note": "쿠팡 링크 수수료",
+   "sources": [
+    "memory/topics/coupang-partners/TOPIC.md",
+    "side-hustle/coupang/README-2026-12-17.md"
+   ],
+   "emoji": "🛍️",
+   "name": "쿠팡파트너스",
+   "subtitle": "쿠팡 링크 수수료 · AF8291156",
+   "category": "제휴",
+   "done_steps": 4,
+   "total_steps": 7,
+   "progress": 57,
+   "step_text": "4/7 단계"
+  },
+  {
+   "id": "gumroad",
+   "status": {
+    "label": "등록 진행 중",
+    "tone": "run"
+   },
+   "steps": [
+    {
+     "label": "플랫폼 조사·선정(Gumroad)",
+     "done": true
+    },
+    {
+     "label": "1호 영문 프롬프트 100선($19) 패키지",
+     "done": true
+    },
+    {
+     "label": "2호 주간보고·회의록 엑셀 키트($15)",
+     "done": true
+    },
+    {
+     "label": "Gumroad 계정·상품 2종 등록",
+     "done": false
+    },
+    {
+     "label": "첫 판매·정산",
+     "done": false
+    }
+   ],
+   "metrics": [
+    {
+     "label": "완성 패키지",
+     "value": "2/2종"
+    },
+    {
+     "label": "권장가",
+     "value": "$19 · $15"
+    },
+    {
+     "label": "계정·등록",
+     "value": "진행 중"
+    }
+   ],
+   "recent": "12-18 08:20 Gumroad 계정·상품 등록 착수 · 패키지 2종 완성",
+   "next": "계정·결제(KYC) 완료 → 상품 2종 게시($19·$15) → 첫 판매·홍보",
+   "note": "해외 판매 · 원화 정산",
+   "sources": [
+    "side-hustle/global-digital/products/README.md",
+    "side-hustle/global-digital/research-2026-12-17.md",
+    "handoffs/🌍-gumroad-계정-개설-및-상품-2종-등록/meta.json"
+   ],
+   "emoji": "🌐",
+   "name": "Gumroad 글로벌 판매",
+   "subtitle": "영문 프롬프트 · 엑셀 키트",
+   "category": "디지털 상품",
+   "done_steps": 3,
+   "total_steps": 5,
+   "progress": 60,
+   "step_text": "3/5 단계"
+  },
+  {
+   "id": "landconquer",
+   "status": {
+    "label": "v1.0.0 제작 중",
+    "tone": "run"
+   },
+   "steps": [
+    {
+     "label": "기획·메커니즘 확정",
+     "done": true
+    },
+    {
+     "label": "v1.0.0 APK 빌드",
+     "done": false
+    },
+    {
+     "label": "핵심 엔진 테스트·스크린샷 검증",
+     "done": false
+    },
+    {
+     "label": "실기기 첫 플레이 확인",
+     "done": false
+    },
+    {
+     "label": "Play 등록·수익화",
+     "done": false
+    }
+   ],
+   "metrics": [
+    {
+     "label": "버전",
+     "value": "v1.0.0"
+    },
+    {
+     "label": "APK 크기",
+     "value": "—"
+    },
+    {
+     "label": "스크린샷",
+     "value": "—"
+    }
+   ],
+   "recent": "12-18 08:20 v1.0.0 APK 제작 착수",
+   "next": "v1.0.0 APK 빌드·테스트 → 실기기 첫 플레이 → 수익화(광고 이어하기·상점)",
+   "note": "오락실 영역 점령 아케이드",
+   "sources": [
+    "apps/land-conquer/dist/",
+    "handoffs/🕹️-신규-게임-땅따먹기-v1-0-0-apk-제작/plan.md"
+   ],
+   "emoji": "🕹️",
+   "name": "땅따먹기 게임",
+   "subtitle": "오락실 영역 점령 아케이드",
+   "category": "앱·게임",
+   "done_steps": 1,
+   "total_steps": 5,
+   "progress": 20,
+   "step_text": "1/5 단계"
   }
  ],
  "ledger": [
@@ -390,90 +638,120 @@
  ],
  "handoffs": [
   {
+   "title": "🌍 Gumroad 계정 개설 및 상품 2종 등록",
+   "dir": "🌍-gumroad-계정-개설-및-상품-2종-등록",
+   "state": "running",
+   "created": "2026-12-17T23:20:22.339059Z",
+   "finished": ""
+  },
+  {
+   "title": "🎮 네온 서바이버 v1.1.2 골드 비용 2배 조정",
+   "dir": "🎮-네온-서바이버-v1-1-2-골드-비용-2배-조정-2",
+   "state": "running",
+   "created": "2026-12-17T23:20:23.838368Z",
+   "finished": ""
+  },
+  {
+   "title": "🕹️ 신규 게임 땅따먹기 v1.0.0 APK 제작",
+   "dir": "🕹️-신규-게임-땅따먹기-v1-0-0-apk-제작",
+   "state": "running",
+   "created": "2026-12-17T23:20:25.264186Z",
+   "finished": ""
+  },
+  {
+   "title": "📊 대시보드 전체 프로젝트(9종) 추가 및 갱신",
+   "dir": "📊-대시보드-전체-프로젝트-9종-추가-및-갱신",
+   "state": "running",
+   "created": "2026-12-17T23:20:26.401740Z",
+   "finished": ""
+  },
+  {
+   "title": "🛡️ Play Console 서류 업로드 화면 열기",
+   "dir": "🛡️-play-console-서류-업로드-화면-열기",
+   "state": "done",
+   "created": "2026-12-17T22:20:04.978484Z",
+   "finished": "2026-12-17T22:58:14.472999Z"
+  },
+  {
+   "title": "🌍 Gumroad 영문 프롬프트·엑셀 키트 제작",
+   "dir": "🌍-gumroad-영문-프롬프트-엑셀-키트-제작",
+   "state": "done",
+   "created": "2026-12-17T22:20:06.392773Z",
+   "finished": "2026-12-17T22:46:56.225011Z"
+  },
+  {
    "title": "☀️ 아침 스캔",
    "dir": "☀️-아침-스캔-2",
    "state": "done",
    "created": "2026-12-17T21:31:34.059740Z",
    "finished": "2026-12-17T21:35:20.623197Z"
-  },
-  {
-   "title": "🎮 네온 서바이버 v1.1.1 밸런스·드론·폭탄 리뉴얼",
-   "dir": "🎮-네온-서바이버-v1-1-1-밸런스-드론-폭탄-리뉴얼",
-   "state": "done",
-   "created": "2026-12-17T20:26:22.522316Z",
-   "finished": "2026-12-17T20:53:15.577436Z"
-  },
-  {
-   "title": "🎮 네온 서바이버 v1.1.0 신규 무기 3종·방어막·부활·회복존 확장",
-   "dir": "🎮-네온-서바이버-v1-1-0-신규-무기-3종-방어막-부활-회복존-확장",
-   "state": "done",
-   "created": "2026-12-17T12:13:01.581678Z",
-   "finished": "2026-12-17T12:58:30.594822Z"
-  },
-  {
-   "title": "🎮 네온 서바이버 v1.0.9 회복존·자석 수정",
-   "dir": "🎮-네온-서바이버-v1-0-9-회복존-자석-수정",
-   "state": "done",
-   "created": "2026-12-17T10:40:25.221131Z",
-   "finished": "2026-12-17T10:49:22.955675Z"
-  },
-  {
-   "title": "⚖️ 네온 서바이버 v1.0.8 (2분30초 난이도·10업글 이후 2배↑)",
-   "dir": "⚖️-네온-서바이버-v1-0-8-2분30초-난이도-10업글-이후-2배",
-   "state": "done",
-   "created": "2026-12-17T06:45:50.546836Z",
-   "finished": "2026-12-17T07:31:51.424460Z"
-  },
-  {
-   "title": "🎮 네온 서바이버 v1.0.7 (20단계·포인트전용·글자통일)",
-   "dir": "🎮-네온-서바이버-v1-0-7-20단계-포인트전용-글자통일",
-   "state": "done",
-   "created": "2026-12-17T05:27:17.179175Z",
-   "finished": "2026-12-17T06:11:00.305808Z"
-  },
-  {
-   "title": "🌍 글로벌 디지털 판매(Gumroad·Etsy) 조사 및 기획",
-   "dir": "🌍-글로벌-디지털-판매-gumroad-etsy-조사-및-기획",
-   "state": "done",
-   "created": "2026-12-17T05:31:46.096505Z",
-   "finished": "2026-12-17T05:34:46.467235Z"
   }
  ],
  "projects_meta": {
   "kmong": {
    "emoji": "🛒",
    "name": "크몽 전자책",
-   "subtitle": "엑셀 템플릿 · 프롬프트 디지털 상품"
+   "subtitle": "엑셀 템플릿 · 프롬프트 디지털 상품",
+   "category": "디지털 상품"
   },
   "blog": {
    "emoji": "✍️",
    "name": "네이버 블로그",
-   "subtitle": "AI 업무자동화 실무노트"
+   "subtitle": "AI 업무자동화 실무노트",
+   "category": "콘텐츠"
   },
   "bamsori": {
    "emoji": "🌙",
    "name": "밤소리 앱",
-   "subtitle": "수면·스터디·명상 백색소음"
+   "subtitle": "수면·스터디·명상 백색소음",
+   "category": "앱·게임"
   },
   "neon": {
    "emoji": "🤖",
    "name": "네온 서바이버",
-   "subtitle": "2D 네온 로그라이크 생존 게임"
+   "subtitle": "2D 네온 로그라이크 생존 게임",
+   "category": "앱·게임"
   },
   "earth2": {
    "emoji": "🌍",
    "name": "어스2 클레임",
-   "subtitle": "매일 E-ther · 스테이킹 수령"
+   "subtitle": "매일 E-ther · 스테이킹 수령",
+   "category": "자동화"
+  },
+  "sns": {
+   "emoji": "📣",
+   "name": "인스타·유튜브 홍보",
+   "subtitle": "인생어울림 릴스 · soon_paper 쇼츠",
+   "category": "홍보"
+  },
+  "coupang": {
+   "emoji": "🛍️",
+   "name": "쿠팡파트너스",
+   "subtitle": "쿠팡 링크 수수료 · AF8291156",
+   "category": "제휴"
+  },
+  "gumroad": {
+   "emoji": "🌐",
+   "name": "Gumroad 글로벌 판매",
+   "subtitle": "영문 프롬프트 · 엑셀 키트",
+   "category": "디지털 상품"
+  },
+  "landconquer": {
+   "emoji": "🕹️",
+   "name": "땅따먹기 게임",
+   "subtitle": "오락실 영역 점령 아케이드",
+   "category": "앱·게임"
   },
   "etc": {
    "emoji": "🧾",
    "name": "기타",
-   "subtitle": ""
+   "subtitle": "",
+   "category": ""
   }
  },
  "meta": {
-  "generated_at": "2026-12-18 06:36",
-  "generated_at_iso": "2026-12-18T06:36:02+09:00",
+  "generated_at": "2026-12-18 08:24",
+  "generated_at_iso": "2026-12-18T08:24:28+09:00",
   "next_update": "12-18 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
