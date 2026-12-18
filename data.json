@@ -10,8 +10,8 @@
   "expense": 35000,
   "net": -35000,
   "projects": 9,
-  "schedules": 6,
-  "running": 4
+  "schedules": 7,
+  "running": 3
  },
  "projects": [
   {
@@ -251,8 +251,8 @@
   {
    "id": "neon",
    "status": {
-    "label": "v1.1.2 조정 중",
-    "tone": "run"
+    "label": "출시 대기",
+    "tone": "waiting"
    },
    "steps": [
     {
@@ -261,7 +261,7 @@
     },
     {
      "label": "v1.1.2 개선 빌드",
-     "done": false
+     "done": true
     },
     {
      "label": "Play 스토어 등록",
@@ -275,7 +275,7 @@
    "metrics": [
     {
      "label": "배포 빌드",
-     "value": "v1.1.1"
+     "value": "v1.1.2"
     },
     {
      "label": "소스 버전",
@@ -286,22 +286,22 @@
      "value": "7.6MB"
     }
    ],
-   "recent": "v1.1.2 작업 진행 중 (12-18 08:20 KST) · 배포본 v1.1.1",
-   "next": "v1.1.2 완성 APK 수령 → 실기기 재설치 확인",
+   "recent": "배포본 v1.1.2 (12-18 08:32 KST)",
+   "next": "실기기 테스트 → 수익화 연동 → Play 등록",
    "note": "로그라이크 생존 게임",
    "sources": [
     "apps/neon-survivor/dist/",
     "apps/neon-survivor/android/app/build.gradle.kts",
-    "handoffs/🎮-네온-서바이버-v1-1-2-골드-비용-2배-조정-2/meta.json"
+    "apps/neon-survivor/android/app/build.gradle.kts"
    ],
    "emoji": "🤖",
    "name": "네온 서바이버",
    "subtitle": "2D 네온 로그라이크 생존 게임",
    "category": "앱·게임",
-   "done_steps": 1,
+   "done_steps": 2,
    "total_steps": 4,
-   "progress": 25,
-   "step_text": "1/4 단계"
+   "progress": 50,
+   "step_text": "2/4 단계"
   },
   {
    "id": "sns",
@@ -431,8 +431,8 @@
   {
    "id": "gumroad",
    "status": {
-    "label": "등록 진행 중",
-    "tone": "run"
+    "label": "2종 게시 완료",
+    "tone": "live"
    },
    "steps": [
     {
@@ -448,8 +448,12 @@
      "done": true
     },
     {
-     "label": "Gumroad 계정·상품 2종 등록",
-     "done": false
+     "label": "Gumroad 계정·정산 계좌 등록",
+     "done": true
+    },
+    {
+     "label": "상품 게시(Publish) 2종",
+     "done": true
     },
     {
      "label": "첫 판매·정산",
@@ -458,40 +462,41 @@
    ],
    "metrics": [
     {
-     "label": "완성 패키지",
-     "value": "2/2종"
+     "label": "게시 상품",
+     "value": "2종"
     },
     {
      "label": "권장가",
      "value": "$19 · $15"
     },
     {
-     "label": "계정·등록",
-     "value": "진행 중"
+     "label": "패키지",
+     "value": "2/4종"
     }
    ],
-   "recent": "12-18 08:20 Gumroad 계정·상품 등록 착수 · 패키지 2종 완성",
-   "next": "계정·결제(KYC) 완료 → 상품 2종 게시($19·$15) → 첫 판매·홍보",
+   "recent": "12-18 09:05 상품 2종 게시(Publish) · 정산 계좌 등록",
+   "next": "신규 상품 2종 제작·등록 진행 중 → 매일 14:00 1종 자동 업로드 → Pinterest·X 홍보",
    "note": "해외 판매 · 원화 정산",
    "sources": [
+    "side-hustle/global-digital/gumroad-launch/README.md",
     "side-hustle/global-digital/products/README.md",
     "side-hustle/global-digital/research-2026-12-17.md",
-    "handoffs/🌍-gumroad-계정-개설-및-상품-2종-등록/meta.json"
+    "handoffs/🌍-gumroad-신규-상품-2종-제작-및-등록/meta.json"
    ],
    "emoji": "🌐",
    "name": "Gumroad 글로벌 판매",
    "subtitle": "영문 프롬프트 · 엑셀 키트",
    "category": "디지털 상품",
-   "done_steps": 3,
-   "total_steps": 5,
-   "progress": 60,
-   "step_text": "3/5 단계"
+   "done_steps": 5,
+   "total_steps": 6,
+   "progress": 83,
+   "step_text": "5/6 단계"
   },
   {
    "id": "landconquer",
    "status": {
-    "label": "v1.0.0 제작 중",
-    "tone": "run"
+    "label": "v1.0.0 완성",
+    "tone": "done"
    },
    "steps": [
     {
@@ -500,11 +505,11 @@
     },
     {
      "label": "v1.0.0 APK 빌드",
-     "done": false
+     "done": true
     },
     {
      "label": "핵심 엔진 테스트·스크린샷 검증",
-     "done": false
+     "done": true
     },
     {
      "label": "실기기 첫 플레이 확인",
@@ -522,15 +527,15 @@
     },
     {
      "label": "APK 크기",
-     "value": "—"
+     "value": "6.9MB"
     },
     {
      "label": "스크린샷",
-     "value": "—"
+     "value": "11장"
     }
    ],
-   "recent": "12-18 08:20 v1.0.0 APK 제작 착수",
-   "next": "v1.0.0 APK 빌드·테스트 → 실기기 첫 플레이 → 수익화(광고 이어하기·상점)",
+   "recent": "v1.0.0 APK 완성 (12-18 09:02 KST) · 스크린샷 11장",
+   "next": "실기기 첫 플레이 확인 → 수익화(광고 부활·상점) → Play 등록",
    "note": "오락실 영역 점령 아케이드",
    "sources": [
     "apps/land-conquer/dist/",
@@ -540,10 +545,10 @@
    "name": "땅따먹기 게임",
    "subtitle": "오락실 영역 점령 아케이드",
    "category": "앱·게임",
-   "done_steps": 1,
+   "done_steps": 3,
    "total_steps": 5,
-   "progress": 20,
-   "step_text": "1/5 단계"
+   "progress": 60,
+   "step_text": "3/5 단계"
   }
  ],
  "ledger": [
@@ -576,16 +581,6 @@
  },
  "schedules": [
   {
-   "dir": "✍️-네이버-블로그-매일-초안-준비",
-   "title": "✍️ 네이버 블로그 매일 초안 준비",
-   "emoji": "✍️",
-   "name": "네이버 블로그 매일 초안 준비",
-   "cycle": "매일 09:00",
-   "next_run": "2026-12-18T00:01:00Z",
-   "last_run": "2026-12-17T00:01:00Z",
-   "state": "완료"
-  },
-  {
    "dir": "🌍-어스2-매일-클레임",
    "title": "🌍 어스2 매일 클레임",
    "emoji": "🌍",
@@ -604,6 +599,16 @@
    "next_run": "2026-12-18T02:01:00Z",
    "last_run": "2026-12-17T02:01:00Z",
    "state": "완료"
+  },
+  {
+   "dir": "🌍-gumroad-매일-신규-상품-등록",
+   "title": "🌍 Gumroad 매일 신규 상품 등록",
+   "emoji": "🌍",
+   "name": "Gumroad 매일 신규 상품 등록",
+   "cycle": "매일 14:00",
+   "next_run": "2026-12-18T05:01:00Z",
+   "last_run": "",
+   "state": "대기"
   },
   {
    "dir": "🛒-크몽-상품-승인-상태-확인",
@@ -626,6 +631,16 @@
    "state": "완료"
   },
   {
+   "dir": "✍️-네이버-블로그-매일-초안-준비",
+   "title": "✍️ 네이버 블로그 매일 초안 준비",
+   "emoji": "✍️",
+   "name": "네이버 블로그 매일 초안 준비",
+   "cycle": "매일 09:00",
+   "next_run": "2026-12-19T00:01:00Z",
+   "last_run": "2026-12-18T00:01:00Z",
+   "state": "완료"
+  },
+  {
    "dir": "🎁-공공기관-퀴즈-당첨-확인",
    "title": "🎁 공공기관 퀴즈 당첨 확인",
    "emoji": "🎁",
@@ -638,53 +653,53 @@
  ],
  "handoffs": [
   {
-   "title": "🌍 Gumroad 계정 개설 및 상품 2종 등록",
-   "dir": "🌍-gumroad-계정-개설-및-상품-2종-등록",
+   "title": "✍️ 네이버 블로그 12-18 일일 발행 (챗GPT 프롬프트)",
+   "dir": "✍️-네이버-블로그-12-18-일일-발행-챗gpt-프롬프트",
    "state": "running",
-   "created": "2026-12-17T23:20:22.339059Z",
+   "created": "2026-12-18T00:02:00.491220Z",
    "finished": ""
   },
   {
-   "title": "🎮 네온 서바이버 v1.1.2 골드 비용 2배 조정",
-   "dir": "🎮-네온-서바이버-v1-1-2-골드-비용-2배-조정-2",
+   "title": "📊 대시보드 모바일 가로폭 수정 및 갱신",
+   "dir": "📊-대시보드-모바일-가로폭-수정-및-갱신",
    "state": "running",
-   "created": "2026-12-17T23:20:23.838368Z",
+   "created": "2026-12-18T00:17:12.227750Z",
    "finished": ""
+  },
+  {
+   "title": "🌍 Gumroad 신규 상품 2종 제작 및 등록",
+   "dir": "🌍-gumroad-신규-상품-2종-제작-및-등록",
+   "state": "running",
+   "created": "2026-12-18T00:17:13.393104Z",
+   "finished": ""
+  },
+  {
+   "title": "🌍 Gumroad 계정 개설 및 상품 2종 등록",
+   "dir": "🌍-gumroad-계정-개설-및-상품-2종-등록",
+   "state": "done",
+   "created": "2026-12-17T23:20:22.339059Z",
+   "finished": "2026-12-18T00:06:20.292011Z"
+  },
+  {
+   "title": "📱 대시보드 안드로이드 앱(APK) 제작",
+   "dir": "📱-대시보드-안드로이드-앱-apk-제작",
+   "state": "done",
+   "created": "2026-12-17T23:28:27.134237Z",
+   "finished": "2026-12-18T00:04:51.998220Z"
   },
   {
    "title": "🕹️ 신규 게임 땅따먹기 v1.0.0 APK 제작",
    "dir": "🕹️-신규-게임-땅따먹기-v1-0-0-apk-제작",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-17T23:20:25.264186Z",
-   "finished": ""
+   "finished": "2026-12-18T00:03:53.876800Z"
   },
   {
-   "title": "📊 대시보드 전체 프로젝트(9종) 추가 및 갱신",
-   "dir": "📊-대시보드-전체-프로젝트-9종-추가-및-갱신",
-   "state": "running",
-   "created": "2026-12-17T23:20:26.401740Z",
-   "finished": ""
-  },
-  {
-   "title": "🛡️ Play Console 서류 업로드 화면 열기",
-   "dir": "🛡️-play-console-서류-업로드-화면-열기",
+   "title": "🎮 네온 서바이버 v1.1.2 골드 비용 2배 조정",
+   "dir": "🎮-네온-서바이버-v1-1-2-골드-비용-2배-조정-2",
    "state": "done",
-   "created": "2026-12-17T22:20:04.978484Z",
-   "finished": "2026-12-17T22:58:14.472999Z"
-  },
-  {
-   "title": "🌍 Gumroad 영문 프롬프트·엑셀 키트 제작",
-   "dir": "🌍-gumroad-영문-프롬프트-엑셀-키트-제작",
-   "state": "done",
-   "created": "2026-12-17T22:20:06.392773Z",
-   "finished": "2026-12-17T22:46:56.225011Z"
-  },
-  {
-   "title": "☀️ 아침 스캔",
-   "dir": "☀️-아침-스캔-2",
-   "state": "done",
-   "created": "2026-12-17T21:31:34.059740Z",
-   "finished": "2026-12-17T21:35:20.623197Z"
+   "created": "2026-12-17T23:20:23.838368Z",
+   "finished": "2026-12-17T23:34:37.455730Z"
   }
  ],
  "projects_meta": {
@@ -750,8 +765,8 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-18 08:24",
-  "generated_at_iso": "2026-12-18T08:24:28+09:00",
+  "generated_at": "2026-12-18 09:26",
+  "generated_at_iso": "2026-12-18T09:26:17+09:00",
   "next_update": "12-18 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
