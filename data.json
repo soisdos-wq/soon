@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 4,
   "schedules": 10,
-  "running": 1
+  "running": 0
  },
  "routine": [
   {
@@ -882,9 +882,9 @@
   {
    "title": "📊 대시보드 정기 7종·단기 7종 개편",
    "dir": "📊-대시보드-정기-7종-단기-7종-개편",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-18T12:27:29.164129Z",
-   "finished": ""
+   "finished": "2026-12-18T12:39:37.136463Z"
   },
   {
    "title": "🌙 밤소리 AAB 업로드·로그인 확인 마무리",
@@ -980,9 +980,9 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-18 21:38",
-  "generated_at_iso": "2026-12-18T21:38:23+09:00",
-  "next_update": "12-18 22:00",
+  "generated_at": "2026-12-18 22:02",
+  "generated_at_iso": "2026-12-18T22:02:13+09:00",
+  "next_update": "12-19 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
