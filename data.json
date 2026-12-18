@@ -20,7 +20,7 @@
   {
    "id": "line_sticker",
    "emoji": "🟢",
-   "name": "라인 스티커 매일 1건 등록",
+   "name": "라인 스티커 출시 매일 1건 등록",
    "subtitle": "매일 16:30 · LINE Creators Market",
    "status": {
     "label": "등록 준비",
@@ -980,8 +980,8 @@
   }
  },
  "meta": {
-  "generated_at": "2026-12-18 21:36",
-  "generated_at_iso": "2026-12-18T21:36:56+09:00",
+  "generated_at": "2026-12-18 21:38",
+  "generated_at_iso": "2026-12-18T21:38:23+09:00",
   "next_update": "12-18 22:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
