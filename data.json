@@ -1349,7 +1349,7 @@
  ],
  "meta": {
   "generated_at": "2026-12-19 22:01",
-  "generated_at_iso": "2026-12-19T22:01:19+09:00",
+  "generated_at_iso": "2026-12-19T22:01:23+09:00",
   "next_update": "12-20 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
