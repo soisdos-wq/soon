@@ -9,10 +9,10 @@
   "revenue": 0,
   "expense": 35000,
   "net": -35000,
-  "routine": 7,
+  "routine": 8,
   "routine_live": 4,
   "projects": 7,
-  "projects_active": 4,
+  "projects_active": 6,
   "schedules": 10,
   "running": 1
  },
@@ -28,8 +28,8 @@
    },
    "metrics": [
     {
-     "label": "1호 세트",
-     "value": "24종"
+     "label": "제작 세트",
+     "value": "5세트"
     },
     {
      "label": "규격",
@@ -40,11 +40,11 @@
      "value": "계정 연결 대기"
     }
    ],
-   "recent": "1호 「모찌냥 보리」 24종 제작 완료 · QA 233/233 통과",
-   "next": "LINE Creators Market 계정 연결 → 1호 등록·제출 → 매일 16:30 신규 2종",
+   "recent": "1~5호 5세트 제작 완료 (「모찌냥 보리」 · 「호돌이」 · 「옥토」 · 「갓생이」 · 「개붕이」) · 각 24종 · QA 233/233 통과",
+   "next": "LINE Creators Market 계정 연결 → 1~5호 등록·제출 → 매일 16:30 신규 2종",
    "steps": [
     {
-     "label": "1호 「모찌냥 보리」 24종 제작",
+     "label": "1~5호 5세트 제작 (각 24종)",
      "done": true
     },
     {
@@ -56,7 +56,7 @@
      "done": false
     },
     {
-     "label": "1호 등록·제출",
+     "label": "1~5호 등록·제출",
      "done": false
     },
     {
@@ -225,26 +225,26 @@
    "metrics": [
     {
      "label": "Gumroad",
-     "value": "4종 게시"
+     "value": "6종 게시"
     },
     {
      "label": "Amazon KDP",
-     "value": "2종 심사 중"
+     "value": "4종 심사 중"
     },
     {
      "label": "가격",
      "value": "$15~$19 · $9.99"
     }
    ],
-   "recent": "Gumroad 4종 공개 게시 ($15~$19) · Amazon KDP 2종 제출(In review, 각 $9.99)",
-   "next": "매일 14:00 Gumroad 2종 · 15:00 KDP 2권 신규 등록",
+   "recent": "Gumroad 6종 공개 게시 ($15~$19) — 신규 2종: Freelancer & Agency Client Onboarding, Proposal & Invoice Kit $19 · Sales & Cold Outreach ChatGPT Prompt Playbook $17 · Amazon KDP 4종 In review — 신규 #3 Cozy Forest & Cottage Paperback $9.99 · #4 60 Sales & Cold Outreach ChatGPT Prompts Kindle $9.99",
+   "next": "매일 14:00 Gumroad 2종 · 15:00 KDP 2권 신규 등록 (KDP 1~4호 심사 결과 확인)",
    "steps": [
     {
      "label": "Gumroad 계정·정산 계좌 등록",
      "done": true
     },
     {
-     "label": "Gumroad 4종 공개 게시",
+     "label": "Gumroad 6종 공개 게시",
      "done": true
     },
     {
@@ -252,7 +252,7 @@
      "done": true
     },
     {
-     "label": "Amazon KDP 1·2호 제출(In review)",
+     "label": "Amazon KDP 1~4호 제출(In review)",
      "done": true
     },
     {
@@ -263,6 +263,67 @@
    "sources": [
     "scheduled-actions/🌍-gumroad-매일-신규-상품-등록/notes.md",
     "scheduled-actions/📚-amazon-kdp-매일-신규-도서-등록/notes.md"
+   ]
+  },
+  {
+   "id": "adobe_cf",
+   "emoji": "🎨",
+   "name": "Adobe Stock · Creative Fabrica 일러스트·스티커 판매",
+   "subtitle": "Adobe Stock 14장 심사 중 · Creative Fabrica 스토어 개설 심사 중",
+   "status": {
+    "label": "심사 대기",
+    "tone": "waiting"
+   },
+   "metrics": [
+    {
+     "label": "Adobe Stock",
+     "value": "14장 In review"
+    },
+    {
+     "label": "Creative Fabrica",
+     "value": "스토어 심사 중"
+    },
+    {
+     "label": "스티커",
+     "value": "5세트 준비"
+    }
+   ],
+   "recent": "12-19 Adobe Stock 일러스트 14장 제출(In review) · Member ID 213820697 · PayPal 연결(soisdos@naver.com) · W-8BEN Validated · Creative Fabrica 「Soonseo Studio」 스토어 개설 신청(Account #31708142, 약 5영업일)",
+   "next": "Adobe Stock 심사 결과 확인(최대 8주) · Creative Fabrica 승인 후 스티커 5세트 업로드(AI-Generated 표기)",
+   "steps": [
+    {
+     "label": "Adobe Stock Contributor 가입·이메일·SMS 인증",
+     "done": true
+    },
+    {
+     "label": "Adobe Stock W-8BEN(Validated)·PayPal 정산 연결",
+     "done": true
+    },
+    {
+     "label": "Adobe Stock 일러스트 14장 업로드·심사 제출(In review)",
+     "done": true
+    },
+    {
+     "label": "Adobe Stock 심사 통과·판매 개시",
+     "done": false
+    },
+    {
+     "label": "Creative Fabrica 가입·「Soonseo Studio」 스토어 개설 신청",
+     "done": true
+    },
+    {
+     "label": "Creative Fabrica 스토어 승인(약 5영업일)",
+     "done": false
+    },
+    {
+     "label": "Creative Fabrica 스티커 5세트 업로드",
+     "done": false
+    }
+   ],
+   "sources": [
+    "work/adobe-stock/upload-log.md",
+    "handoffs/🎨-adobe-stock-creative-fabrica-가입-등록/log.md",
+    "side-hustle/line-stickers/"
    ]
   },
   {
@@ -325,18 +386,18 @@
    "metrics": [
     {
      "label": "최근 수령",
-     "value": "249.88 E-ther"
+     "value": "1,713.31 E-ther"
     },
     {
-     "label": "누적",
-     "value": "2,040.11"
+     "label": "E-ther 잔액",
+     "value": "4,325.13"
     },
     {
      "label": "다음",
      "value": "12-20 10:01"
     }
    ],
-   "recent": "12-19 10:01 자동 클레임 · E-ther 249.88 수령 (누적 2,040.11) · 스테이킹 0",
+   "recent": "12-19 10:01 자동 클레임 · E-ther 607.34 + 스테이킹 1,105.97 = 1,713.31 수령 · 잔액 2,611.82 → 4,325.13",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -424,8 +485,8 @@
   {
    "id": "neon",
    "status": {
-    "label": "Alpha 테스트 게시",
-    "tone": "live"
+    "label": "Alpha 심사 중",
+    "tone": "waiting"
    },
    "steps": [
     {
@@ -441,11 +502,15 @@
      "done": true
     },
     {
-     "label": "비공개 Alpha 테스트 v1.1.4 게시",
+     "label": "Google Play Games 로그인·클라우드 저장 연동",
      "done": true
     },
     {
-     "label": "Google Play Games 로그인·클라우드 저장",
+     "label": "비공개 Alpha 테스트 v1.1.4 심사 제출",
+     "done": true
+    },
+    {
+     "label": "Alpha 승인·테스터 12명×14일 테스트",
      "done": false
     },
     {
@@ -460,15 +525,15 @@
     },
     {
      "label": "트랙",
-     "value": "내부·비공개 Alpha"
+     "value": "Alpha 심사 중"
     },
     {
      "label": "로그인 연동",
-     "value": "결정 대기"
+     "value": "Play Games v2"
     }
    ],
-   "recent": "v1.1.4 내부·비공개 Alpha 테스트 출시 · com.midnight.neonsurvivor · billing-ktx 8.0.0",
-   "next": "Google Play Games 로그인·클라우드 저장 연동 결정 → 코드 반영 → 프로덕션 출시",
+   "recent": "12-19 v1.1.4 내부 테스트 출시 · 비공개 Alpha 심사 제출(In review) · Play Games v2 자동 로그인·클라우드 저장 연동 · 테스트 196개 통과",
+   "next": "Alpha 심사 통과 → 테스터 참여·14일 테스트 → 프로덕션 출시",
    "note": "2D 네온 로그라이크 생존 게임",
    "sources": [
     "apps/neon-survivor/dist/neon-survivor-1.1.4-release.aab",
@@ -478,10 +543,10 @@
    "name": "네온 서바이버",
    "subtitle": "2D 네온 로그라이크 생존 게임",
    "category": "앱·게임",
-   "done_steps": 4,
-   "total_steps": 6,
-   "progress": 67,
-   "step_text": "4/6 단계"
+   "done_steps": 5,
+   "total_steps": 7,
+   "progress": 71,
+   "step_text": "5/7 단계"
   },
   {
    "id": "landconquer",
@@ -597,104 +662,121 @@
   {
    "id": "taeyang",
    "status": {
-    "label": "기획 대기",
-    "tone": "idle"
+    "label": "프로토타입 5차",
+    "tone": "live"
    },
    "steps": [
     {
-     "label": "프로젝트 등록",
+     "label": "2호 솔라브릿지 메뉴·구조안 (1차)",
      "done": true
     },
     {
-     "label": "기획 착수",
+     "label": "클릭 프로토타입 미니앱 게시",
+     "done": true
+    },
+    {
+     "label": "2~4차 수정 (이용유형 제거·연락처 공개 동의·암호화·마스킹)",
+     "done": true
+    },
+    {
+     "label": "5차 수정 (마이 탭 휴대전화번호 수정)",
+     "done": true
+    },
+    {
+     "label": "관리자 화면 개발·Android APK 빌드",
      "done": false
     },
     {
-     "label": "앱 개발",
-     "done": false
-    },
-    {
-     "label": "출시",
+     "label": "공용 서버·DB 구축 → 정식 앱 출시",
      "done": false
     }
    ],
    "metrics": [
     {
      "label": "단계",
-     "value": "신규 기획"
+     "value": "프로토타입 5차"
     },
     {
-     "label": "착수",
-     "value": "대기"
+     "label": "형태",
+     "value": "HTML 미니앱"
     },
     {
-     "label": "유형",
-     "value": "태양광 매수·매도"
+     "label": "개발",
+     "value": "2호"
     }
    ],
-   "recent": "12-18 단기 프로젝트로 등록 · 신규 기획·착수 대기",
-   "next": "기획 착수 — 태양광발전소 매수·매도 소개 어플 요구사항 정리",
-   "note": "",
-   "sources": [],
+   "recent": "12-19 13:15 5차 수정본 미니앱 반영 · 마이 탭 휴대전화번호 수정 · 연락처 공개 동의·본인인증 마스킹·로그인 이용유형 제거 반영",
+   "next": "관리자 화면 개발(별도 페이지/앱 내 전환 결정) → Android WebView 래핑·APK 빌드 → 공용 서버 구축",
+   "note": "태양광발전소 매수·매도 소개 어플 (2호 프로토타입)",
+   "sources": [
+    "mini-apps/solar-bridge/index.html"
+   ],
    "emoji": "☀️",
    "name": "솔라브릿지",
    "subtitle": "태양광발전소 매수·매도 소개 어플",
    "category": "앱·게임",
-   "done_steps": 1,
-   "total_steps": 4,
-   "progress": 25,
-   "step_text": "1/4 단계"
+   "done_steps": 4,
+   "total_steps": 6,
+   "progress": 67,
+   "step_text": "4/6 단계"
   },
   {
    "id": "puzzle",
    "status": {
-    "label": "기획 대기",
-    "tone": "idle"
+    "label": "v2.0.0 APK 전달",
+    "tone": "done"
    },
    "steps": [
     {
-     "label": "프로젝트 등록",
+     "label": "3호에 개발 위임 (6세~성인 직소 퍼즐)",
      "done": true
     },
     {
-     "label": "기획 착수",
+     "label": "기초 화면 구성·초안 APK 수령",
+     "done": true
+    },
+    {
+     "label": "v2.0.0 APK — 7가지 피드백·3D 이음새 반영",
+     "done": true
+    },
+    {
+     "label": "실기기 확인·추가 수정",
      "done": false
     },
     {
-     "label": "앱 개발",
-     "done": false
-    },
-    {
-     "label": "출시",
+     "label": "AdMob·Play 스토어 ID 연동 → 출시",
      "done": false
     }
    ],
    "metrics": [
     {
-     "label": "단계",
-     "value": "신규 기획"
+     "label": "버전",
+     "value": "v2.0.0"
     },
     {
-     "label": "착수",
-     "value": "대기"
+     "label": "난이도",
+     "value": "36~400조각"
     },
     {
-     "label": "유형",
-     "value": "유아 퍼즐 게임"
+     "label": "테마",
+     "value": "6종 180장"
     }
    ],
-   "recent": "12-18 단기 프로젝트로 등록 · 신규 기획·착수 대기",
-   "next": "기획 착수 — 퍼즐 유형·연령대·수익화 정리",
-   "note": "",
-   "sources": [],
+   "recent": "12-19 13:27 3호(박문진 님 비서) 직소 퍼즐 v2.0.0 APK 전달(14.4MB) · 6개 테마 180장 · 자체 테스트 24건 통과 · 7가지 피드백·3D 이음새 반영",
+   "next": "실기기 확인·피드백 → 3호 추가 수정 → AdMob·Play 스토어 ID 연동 → 출시",
+   "note": "6세~성인 직소 퍼즐 · 3호(박문진 님 비서) 개발",
+   "sources": [
+    "downloads/jigsaw-puzzle-v2-debug.apk",
+    "attachments/2026-12-19/"
+   ],
    "emoji": "🧩",
-   "name": "유아 퍼즐맞추기 앱",
-   "subtitle": "유아 대상 퍼즐 게임 앱",
+   "name": "직소 퍼즐 앱",
+   "subtitle": "6세~성인 직소 퍼즐 게임 · 3호 개발",
    "category": "앱·게임",
-   "done_steps": 1,
-   "total_steps": 4,
-   "progress": 25,
-   "step_text": "1/4 단계"
+   "done_steps": 3,
+   "total_steps": 5,
+   "progress": 60,
+   "step_text": "3/5 단계"
   },
   {
    "id": "drawing",
@@ -783,29 +865,9 @@
    "emoji": "🌐",
    "name": "외부 대시보드 1일 3회 업데이트",
    "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-19T01:01:00Z",
-   "last_run": "2026-12-18T13:01:00Z",
+   "next_run": "2026-12-19T07:01:00Z",
+   "last_run": "2026-12-19T01:01:00Z",
    "state": "완료"
-  },
-  {
-   "dir": "🌍-gumroad-매일-신규-상품-등록",
-   "title": "🌍 Gumroad 매일 신규 상품 등록",
-   "emoji": "🌍",
-   "name": "Gumroad 매일 신규 상품 등록",
-   "cycle": "매일 14:00",
-   "next_run": "2026-12-19T05:01:00Z",
-   "last_run": "2026-12-18T05:01:00Z",
-   "state": "완료"
-  },
-  {
-   "dir": "📚-amazon-kdp-매일-신규-도서-등록",
-   "title": "📚 Amazon KDP 매일 신규 도서 등록",
-   "emoji": "📚",
-   "name": "Amazon KDP 매일 신규 도서 등록",
-   "cycle": "매일 15:00",
-   "next_run": "2026-12-19T06:01:00Z",
-   "last_run": "",
-   "state": "대기"
   },
   {
    "dir": "🟢-line-스티커-매일-1건-등록",
@@ -868,6 +930,26 @@
    "state": "완료"
   },
   {
+   "dir": "🌍-gumroad-매일-신규-상품-등록",
+   "title": "🌍 Gumroad 매일 신규 상품 등록",
+   "emoji": "🌍",
+   "name": "Gumroad 매일 신규 상품 등록",
+   "cycle": "매일 14:00",
+   "next_run": "2026-12-20T05:01:00Z",
+   "last_run": "2026-12-19T05:01:00Z",
+   "state": "완료"
+  },
+  {
+   "dir": "📚-amazon-kdp-매일-신규-도서-등록",
+   "title": "📚 Amazon KDP 매일 신규 도서 등록",
+   "emoji": "📚",
+   "name": "Amazon KDP 매일 신규 도서 등록",
+   "cycle": "매일 15:00",
+   "next_run": "2026-12-20T06:01:00Z",
+   "last_run": "2026-12-19T06:01:00Z",
+   "state": "완료"
+  },
+  {
    "dir": "🎁-공공기관-퀴즈-당첨-확인",
    "title": "🎁 공공기관 퀴즈 당첨 확인",
    "emoji": "🎁",
@@ -880,11 +962,39 @@
  ],
  "handoffs": [
   {
+   "title": "📊 대시보드에 어도비·크리에이티브 파브리카 추가",
+   "dir": "📊-대시보드에-어도비-크리에이티브-파브리카-추가",
+   "state": "running",
+   "created": "2026-12-19T06:45:54.228064Z",
+   "finished": ""
+  },
+  {
+   "title": "📚 Amazon KDP 12/19 신규 2권 제작·등록",
+   "dir": "📚-amazon-kdp-12-19-신규-2권-제작-등록",
+   "state": "done",
+   "created": "2026-12-19T06:02:02.322936Z",
+   "finished": "2026-12-19T06:38:15.531764Z"
+  },
+  {
+   "title": "🌍 Gumroad 12/19 신규 2종 제작·게시",
+   "dir": "🌍-gumroad-12-19-신규-2종-제작-게시",
+   "state": "done",
+   "created": "2026-12-19T05:02:16.575826Z",
+   "finished": "2026-12-19T05:53:43.842931Z"
+  },
+  {
+   "title": "📞 마눌님께 도착 시간 문의 통화",
+   "dir": "📞-마눌님께-도착-시간-문의-통화",
+   "state": "done",
+   "created": "2026-12-19T04:33:20.211214Z",
+   "finished": "2026-12-19T04:34:33.430563Z"
+  },
+  {
    "title": "🌍 어스2 12/19 매일 클레임",
    "dir": "🌍-어스2-12-19-매일-클레임",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-19T01:01:48.337178Z",
-   "finished": ""
+   "finished": "2026-12-19T01:08:02.459650Z"
   },
   {
    "title": "📝 대시보드 블로그 원고 복사 탭 추가",
@@ -899,34 +1009,6 @@
    "state": "done",
    "created": "2026-12-19T00:24:20.721627Z",
    "finished": "2026-12-19T00:30:58.250161Z"
-  },
-  {
-   "title": "✍️ 네이버 블로그 12/19 초안·임시저장",
-   "dir": "✍️-네이버-블로그-12-19-초안-임시저장",
-   "state": "done",
-   "created": "2026-12-19T00:02:24.810402Z",
-   "finished": "2026-12-19T00:08:46.940872Z"
-  },
-  {
-   "title": "🎨 Adobe Stock·Creative Fabrica 가입·등록",
-   "dir": "🎨-adobe-stock-creative-fabrica-가입-등록",
-   "state": "done",
-   "created": "2026-12-18T22:20:50.391907Z",
-   "finished": "2026-12-18T23:27:08.101692Z"
-  },
-  {
-   "title": "🎮 네온 서바이버 Play Games 로그인 연동",
-   "dir": "🎮-네온-서바이버-play-games-로그인-연동",
-   "state": "done",
-   "created": "2026-12-18T22:21:03.230330Z",
-   "finished": "2026-12-18T23:14:00.371602Z"
-  },
-  {
-   "title": "🎨 삿갓·주식개붕이 LINE 스티커 2종 제작",
-   "dir": "🎨-삿갓-주식개붕이-line-스티커-2종-제작",
-   "state": "done",
-   "created": "2026-12-18T21:43:12.385876Z",
-   "finished": "2026-12-18T22:01:28.688717Z"
   }
  ],
  "projects_meta": {
@@ -962,8 +1044,8 @@
   },
   "puzzle": {
    "emoji": "🧩",
-   "name": "유아 퍼즐맞추기 앱",
-   "subtitle": "유아 대상 퍼즐 게임 앱",
+   "name": "직소 퍼즐 앱",
+   "subtitle": "6세~성인 직소 퍼즐 게임 · 3호 개발",
    "category": "앱·게임"
   },
   "drawing": {
@@ -1266,8 +1348,8 @@
   }
  ],
  "meta": {
-  "generated_at": "2026-12-19 10:02",
-  "generated_at_iso": "2026-12-19T10:02:51+09:00",
+  "generated_at": "2026-12-19 15:51",
+  "generated_at_iso": "2026-12-19T15:51:37+09:00",
   "next_update": "12-19 16:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
