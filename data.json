@@ -10,11 +10,11 @@
   "expense": 35000,
   "net": -35000,
   "routine": 8,
-  "routine_live": 4,
+  "routine_live": 5,
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 1
+  "running": 0
  },
  "routine": [
   {
@@ -23,8 +23,8 @@
    "name": "라인 스티커 출시 매일 2종 등록",
    "subtitle": "매일 16:30 · LINE Creators Market",
    "status": {
-    "label": "등록 준비",
-    "tone": "waiting"
+    "label": "등록 운영 중",
+    "tone": "live"
    },
    "metrics": [
     {
@@ -37,11 +37,11 @@
     },
     {
      "label": "등록",
-     "value": "계정 연결 대기"
+     "value": "등록됨"
     }
    ],
-   "recent": "1~5호 5세트 제작 완료 (「모찌냥 보리」 · 「호돌이」 · 「옥토」 · 「갓생이」 · 「개붕이」) · 각 24종 · QA 233/233 통과",
-   "next": "LINE Creators Market 계정 연결 → 1~5호 등록·제출 → 매일 16:30 신규 2종",
+   "recent": "1~5호 5세트 등록 완료",
+   "next": "매일 16:30 신규 2종 자동 등록",
    "steps": [
     {
      "label": "1~5호 5세트 제작 (각 24종)",
@@ -53,15 +53,15 @@
     },
     {
      "label": "LINE Creators Market 계정 연결",
-     "done": false
+     "done": true
     },
     {
      "label": "1~5호 등록·제출",
-     "done": false
+     "done": true
     },
     {
      "label": "매일 16:30 2종 자동 등록",
-     "done": false
+     "done": true
     }
    ],
    "sources": [
@@ -962,11 +962,18 @@
  ],
  "handoffs": [
   {
+   "title": "🟢 LINE Creators Market 1~5호 등록 및 심사 제출",
+   "dir": "🟢-line-creators-market-1-5호-등록-및-심사-제출",
+   "state": "done",
+   "created": "2026-12-19T12:24:11.703271Z",
+   "finished": "2026-12-19T12:43:25.274996Z"
+  },
+  {
    "title": "🧹 관제 대시보드 블로그 안내 문구 삭제",
    "dir": "🧹-관제-대시보드-블로그-안내-문구-삭제",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-19T12:22:44.202968Z",
-   "finished": ""
+   "finished": "2026-12-19T12:25:53.849379Z"
   },
   {
    "title": "🎬 12/19 3호 릴스·쇼츠 제작 및 게시",
@@ -1002,13 +1009,6 @@
    "state": "done",
    "created": "2026-12-19T06:45:54.228064Z",
    "finished": "2026-12-19T06:56:04.583598Z"
-  },
-  {
-   "title": "📚 Amazon KDP 12/19 신규 2권 제작·등록",
-   "dir": "📚-amazon-kdp-12-19-신규-2권-제작-등록",
-   "state": "done",
-   "created": "2026-12-19T06:02:02.322936Z",
-   "finished": "2026-12-19T06:38:15.531764Z"
   }
  ],
  "projects_meta": {
@@ -1348,9 +1348,9 @@
   }
  ],
  "meta": {
-  "generated_at": "2026-12-19 21:23",
-  "generated_at_iso": "2026-12-19T21:23:11+09:00",
-  "next_update": "12-19 22:00",
+  "generated_at": "2026-12-19 22:01",
+  "generated_at_iso": "2026-12-19T22:01:19+09:00",
+  "next_update": "12-20 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
