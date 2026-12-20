@@ -10,62 +10,63 @@
   "expense": 35000,
   "net": -35000,
   "routine": 8,
-  "routine_live": 5,
+  "routine_live": 3,
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 2
+  "running": 1
  },
  "routine": [
   {
    "id": "line_sticker",
    "emoji": "🟢",
-   "name": "라인 스티커 출시 매일 2종 등록",
-   "subtitle": "매일 16:30 · LINE Creators Market",
+   "name": "라인 스티커 매일 4종 등록 (정지 2 · 동작 2)",
+   "subtitle": "매일 13:00 정지 2 · 17:00 동작 2 · LINE Creators Market",
    "status": {
-    "label": "등록 운영 중",
-    "tone": "live"
+    "label": "심사 중 9세트",
+    "tone": "waiting"
    },
    "metrics": [
     {
-     "label": "제작 세트",
-     "value": "5세트"
+     "label": "심사 제출",
+     "value": "9세트"
     },
     {
-     "label": "규격",
-     "value": "370×320 PNG"
+     "label": "유형",
+     "value": "정지 7 · 동작 2"
     },
     {
-     "label": "등록",
-     "value": "등록됨"
+     "label": "가격",
+     "value": "1,900원+ / 동작 2,500원+"
     }
    ],
-   "recent": "1~5호 5세트 등록 완료",
-   "next": "매일 16:30 신규 2종 자동 등록",
+   "recent": "12-20 2호(박승천 님 비서) 신작 4세트 심사 제출 — 누적 9세트 Waiting for Review · 12-19 1~5호 5세트 · 12-20 4세트(정지 2: 크리스마스·회사생활 / 동작 2: 코인·주식)",
+   "next": "심사 결과 확인 → 승인 시 자동 판매 개시(정지 1,900원+ · 동작 2,500원+) · 매일 13:00 정지 2세트 · 17:00 동작 2세트 신규 제출(2호 제작)",
    "steps": [
     {
-     "label": "1~5호 5세트 제작 (각 24종)",
+     "label": "1~5호 5세트 제작·QA 통과 (12-19)",
      "done": true
     },
     {
-     "label": "QA 233/233 통과",
+     "label": "1~5호 심사 제출 (Waiting for Review)",
      "done": true
     },
     {
-     "label": "LINE Creators Market 계정 연결",
+     "label": "2호 신작 4세트(정지 2·동작 2) 심사 제출 (12-20)",
      "done": true
     },
     {
-     "label": "1~5호 등록·제출",
+     "label": "매일 13:00 정지 2 · 17:00 동작 2 자동 제출",
      "done": true
     },
     {
-     "label": "매일 16:30 2종 자동 등록",
-     "done": true
+     "label": "심사 승인·판매 개시",
+     "done": false
     }
    ],
    "sources": [
     "scheduled-actions/🟢-line-스티커-매일-1건-등록/notes.md",
+    "scheduled-actions/🟢-line-스티커-매일-1건-등록/action.md",
     "side-hustle/line-stickers/"
    ]
   },
@@ -128,11 +129,65 @@
   {
    "id": "youtube",
    "emoji": "▶️",
-   "name": "유튜브 쇼츠 매일 1개 업뎃",
-   "subtitle": "매일 18:30 · @soon_paper",
+   "name": "유튜브 사유실험실 과학·철학 영상",
+   "subtitle": "과학·철학 채널 · @sayu_lab_kr (구 종이아저씨)",
    "status": {
-    "label": "매일 게시",
+    "label": "사유실험실 개편 · 1편 공개",
     "tone": "live"
+   },
+   "metrics": [
+    {
+     "label": "오늘 공개",
+     "value": "1편 (06시)"
+    },
+    {
+     "label": "09:00 예약",
+     "value": "1편"
+    },
+    {
+     "label": "채널",
+     "value": "사유실험실"
+    }
+   ],
+   "recent": "12-21 종이아저씨(@soon_paper) → 사유실험실(@sayu_lab_kr) 과학·철학 채널로 개편 · 기존 영상 49·쇼츠 9·재생목록 5 전부 비공개 정리 · 「신이란 무엇인가? 인간은 왜 신을 만들었을까?」 공개 (youtu.be/JD36vHJKl9Q) · 「시간은 정말 흐르는 걸까? 아인슈타인이 말한 시간의 착각」 09:00 공개 예약 (youtu.be/TJyBj6gqxBM)",
+   "next": "09:00 예약 영상 공개 확인 · 3호 신규 과학·철학 영상 업로드 · 매일 쇼츠 자동 게시(구 18:30) 재개 여부 결정",
+   "steps": [
+    {
+     "label": "기존 영상 49·쇼츠 9·재생목록 5 비공개 전환",
+     "done": true
+    },
+    {
+     "label": "사유실험실(@sayu_lab_kr) 개편·홈 탭 정리",
+     "done": true
+    },
+    {
+     "label": "1편 「신이란 무엇인가?」 공개 게시",
+     "done": true
+    },
+    {
+     "label": "2편 「시간은 정말 흐르는 걸까?」 09:00 공개 예약",
+     "done": true
+    },
+    {
+     "label": "매일 쇼츠 자동 게시 (일시 중지)",
+     "done": false
+    }
+   ],
+   "sources": [
+    "scheduled-actions/🎬-인스타-유튜브-매일-릴스-쇼츠-게시/notes.md",
+    "scheduled-actions/🎬-인스타-유튜브-매일-릴스-쇼츠-게시/action.md",
+    "handoffs/🎬-유튜브-기존-영상-쇼츠-비공개-전환-및-채널-현황-점검/log.md",
+    "handoffs/📺-유튜브-1편-업로드-신이란-무엇인가/log.md"
+   ]
+  },
+  {
+   "id": "instagram",
+   "emoji": "📸",
+   "name": "인스타그램 릴스 매일 1개 업뎃",
+   "subtitle": "@life.harmony.soon · 매일 18:30 자동 게시 일시 중지",
+   "status": {
+    "label": "일시 중지",
+    "tone": "waiting"
    },
    "metrics": [
     {
@@ -140,60 +195,16 @@
      "value": "3편"
     },
     {
-     "label": "채널",
-     "value": "@soon_paper"
-    },
-    {
-     "label": "주기",
-     "value": "매일 18:30"
-    }
-   ],
-   "recent": "3호 게시 완료 (12-19 엑셀 자동화 템플릿) · https://youtube.com/shorts/BB4gHJ57Egg",
-   "next": "매일 18:30 자동 게시 — 3호 소재 선정",
-   "steps": [
-    {
-     "label": "1호 밤소리 쇼츠 게시",
-     "done": true
-    },
-    {
-     "label": "2호 네온 서바이버 쇼츠 게시",
-     "done": true
-    },
-    {
-     "label": "매일 18:30 자동 게시 예약",
-     "done": true
-    }
-   ],
-   "sources": [
-    "scheduled-actions/🎬-인스타-유튜브-매일-릴스-쇼츠-게시/notes.md",
-    "scheduled-actions/🎬-인스타-유튜브-매일-릴스-쇼츠-게시/action.md"
-   ]
-  },
-  {
-   "id": "instagram",
-   "emoji": "📸",
-   "name": "인스타그램 릴스 매일 1개 업뎃",
-   "subtitle": "매일 18:30 · @life.harmony.soon",
-   "status": {
-    "label": "매일 게시",
-    "tone": "live"
-   },
-   "metrics": [
-    {
-     "label": "게시",
-     "value": "2편"
-    },
-    {
      "label": "계정",
      "value": "인생어울림"
     },
     {
-     "label": "주기",
-     "value": "매일 18:30"
+     "label": "상태",
+     "value": "일시 중지"
     }
    ],
-   "recent": "2호 게시 완료 (12-18 네온 서바이버) · https://www.instagram.com/p/DhFiCjvT9Rd",
-   "next": "매일 18:30 자동 게시 — 3호 소재 선정",
+   "recent": "12-17~12-19 3편 게시 (12-17 밤소리 · 12-18 네온 서바이버 · 12-19 엑셀 자동화) · 12-20 4호는 크레딧 소진으로 미게시 · 최근 https://www.instagram.com/reel/DhIBs5czqkQ",
+   "next": "자동 게시(매일 18:30) 일시 중지 — 유튜브 과학·철학 채널 개편에 맞춰 인스타 재개 여부 결정 대기",
    "steps": [
     {
      "label": "1호 밤소리 릴스 게시",
@@ -204,8 +215,12 @@
      "done": true
     },
     {
-     "label": "매일 18:30 자동 게시 예약",
+     "label": "3호 엑셀 자동화 릴스 게시",
      "done": true
+    },
+    {
+     "label": "매일 18:30 자동 게시 (일시 중지)",
+     "done": false
     }
    ],
    "sources": [
@@ -219,13 +234,13 @@
    "name": "Amazon KDP · Gumroad 매일 2권 디지털 등록",
    "subtitle": "매일 14:00 Gumroad 2종 · 15:00 KDP 2권",
    "status": {
-    "label": "매일 등록 중",
+    "label": "매일 공개 중",
     "tone": "live"
    },
    "metrics": [
     {
      "label": "Gumroad",
-     "value": "8종 게시"
+     "value": "8종 공개"
     },
     {
      "label": "Amazon KDP",
@@ -236,15 +251,15 @@
      "value": "$12~$19 · $9.99"
     }
    ],
-   "recent": "Gumroad 8종 공개 게시 ($12~$19) — 신규 2종: Freelancer & Agency Client Onboarding, Proposal & Invoice Kit $19 · Sales & Cold Outreach ChatGPT Prompt Playbook $17 · Amazon KDP 6종 In review — 신규 #3 Cozy Forest & Cottage Paperback $9.99 · #4 60 Sales & Cold Outreach ChatGPT Prompts Kindle $9.99",
-   "next": "매일 14:00 Gumroad 2종 · 15:00 KDP 2권 신규 등록 (KDP 1~4호 심사 결과 확인)",
+   "recent": "Gumroad 8종 공개 중 ($12~$19) — 12-20 신규: Personal Monthly Budget, Debt & Subscription Tracker (Excel + G… $12 · HR & Hiring Interview Scorecard + Employee Onboarding Kit $15 · Amazon KDP 6종 심사 중(In review) — 12-20 신규: #5 Cozy Botanical & Greenhouse Paperback $9.99 · #6 The Hiring Interview Playbook Kindle eBook $9.99",
+   "next": "매일 14:00 Gumroad 2종 · 15:00 KDP 2권 신규 등록 (KDP 1~6호 심사 결과 확인)",
    "steps": [
     {
      "label": "Gumroad 계정·정산 계좌 등록",
      "done": true
     },
     {
-     "label": "Gumroad 8종 공개 게시",
+     "label": "Gumroad 8종 공개 중",
      "done": true
     },
     {
@@ -252,7 +267,7 @@
      "done": true
     },
     {
-     "label": "Amazon KDP 1~6호 제출(In review)",
+     "label": "Amazon KDP 1~6호 제출 — 심사 중(In review)",
      "done": true
     },
     {
@@ -269,27 +284,27 @@
    "id": "adobe_cf",
    "emoji": "🎨",
    "name": "Adobe Stock · Creative Fabrica 일러스트·스티커 판매",
-   "subtitle": "Adobe Stock 14장 심사 중 · Creative Fabrica 스토어 개설 심사 중",
+   "subtitle": "Adobe Stock 14장 심사 중 · Creative Fabrica 반려 (재신청 여부 결정 대기)",
    "status": {
-    "label": "심사 대기",
+    "label": "Adobe 심사 중 · CF 반려",
     "tone": "waiting"
    },
    "metrics": [
     {
      "label": "Adobe Stock",
-     "value": "14장 In review"
+     "value": "14장 심사 중"
     },
     {
      "label": "Creative Fabrica",
-     "value": "스토어 심사 중"
+     "value": "반려 (재신청 여부 결정 대기)"
     },
     {
      "label": "스티커",
      "value": "9세트 준비"
     }
    ],
-   "recent": "12-19 Adobe Stock 일러스트 14장 제출(In review) · Member ID 213820697 · PayPal 연결(soisdos@naver.com) · W-8BEN Validated · Creative Fabrica 「Soonseo Studio」 스토어 개설 신청(Account #31708142, 약 5영업일)",
-   "next": "Adobe Stock 심사 결과 확인(최대 8주) · Creative Fabrica 승인 후 스티커 9세트 업로드(AI-Generated 표기)",
+   "recent": "12-19 Adobe Stock 일러스트 14장 심사 제출(In review) · Member ID 213820697 · PayPal 연결(soisdos@naver.com) · W-8BEN Validated · Creative Fabrica 「Soonseo Studio」 스토어 개설 신청 반려(12-19 07:36 · 큐레이션 기준 미충족, Account #31708142) — 재신청 여부 결정 대기",
+   "next": "Adobe Stock 심사 결과 확인(최대 8주) · Creative Fabrica 영어 폰트·템플릿·그래픽 포트폴리오로 재신청할지 사용자 결정 대기 · 스티커 9세트 업로드",
    "steps": [
     {
      "label": "Adobe Stock Contributor 가입·이메일·SMS 인증",
@@ -312,7 +327,7 @@
      "done": true
     },
     {
-     "label": "Creative Fabrica 스토어 승인(약 5영업일)",
+     "label": "Creative Fabrica 스토어 승인 (12-19 반려 · 재신청 여부 결정 대기)",
      "done": false
     },
     {
@@ -323,16 +338,16 @@
    "sources": [
     "work/adobe-stock/upload-log.md",
     "handoffs/🎨-adobe-stock-creative-fabrica-가입-등록/log.md",
-    "side-hustle/line-stickers/"
+    "memory/topics/global-digital/TOPIC.md"
    ]
   },
   {
    "id": "kmong",
    "emoji": "🛒",
-   "name": "크몽 디지털 완료될 때마다 2권씩 추가",
+   "name": "크몽 디지털 승인 시 2권씩 추가",
    "subtitle": "매일 18:00 심사 확인 · 승인 시 2권씩 추가",
    "status": {
-    "label": "승인 대기",
+    "label": "심사 중 3건",
     "tone": "waiting"
    },
    "metrics": [
@@ -341,7 +356,7 @@
      "value": "3/10종"
     },
     {
-     "label": "승인 대기",
+     "label": "심사 중",
      "value": "3건"
     },
     {
@@ -349,8 +364,8 @@
      "value": "0건"
     }
    ],
-   "recent": "12-19 18:02 확인 · 1~3호(#930814·#931083·#931072) 승인 대기 중",
-   "next": "승인 완료 시 2권씩 추가 제작·제출 (승인 전에는 매일 18:00 확인)",
+   "recent": "12-19 18:02 확인 · 1~3호(#930814·#931083·#931072) 심사 중 (승인 대기)",
+   "next": "승인 시 2권씩 추가 제작·제출 (심사 중에는 매일 18:00 확인)",
    "steps": [
     {
      "label": "1~3호 제작·승인요청",
@@ -361,7 +376,7 @@
      "done": true
     },
     {
-     "label": "승인 완료·판매 개시",
+     "label": "승인·판매 개시",
      "done": false
     },
     {
@@ -386,18 +401,18 @@
    "metrics": [
     {
      "label": "최근 수령",
-     "value": "1,713.31 E-ther"
+     "value": "251.46 E-ther"
     },
     {
      "label": "E-ther 잔액",
-     "value": "4,325.13"
+     "value": "729.84"
     },
     {
      "label": "다음",
      "value": "12-21 10:02"
     }
    ],
-   "recent": "12-20 10:01 자동 클레임 · E-ther 607.34 + 스테이킹 1,105.97 = 1,713.31 수령 · 잔액 2,611.82 → 4,325.13",
+   "recent": "12-20 10:01 자동 클레임 · Mentar E-ther 251.46 수령 · 잔액 729.84 E-ther",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -423,7 +438,7 @@
   {
    "id": "bamsori",
    "status": {
-    "label": "내부 테스트 출시",
+    "label": "내부 테스트 중",
     "tone": "live"
    },
    "steps": [
@@ -440,7 +455,7 @@
      "done": true
     },
     {
-     "label": "내부 테스트 트랙 출시 (6 / 1.2.3)",
+     "label": "내부 테스트 트랙 게시 (6 / 1.2.3 · 내부 테스트 중)",
      "done": true
     },
     {
@@ -466,7 +481,7 @@
      "value": "월 ₩3,900"
     }
    ],
-   "recent": "12-18 20:42 내부 테스트 트랙 출시 · com.midnight.nocturne · 6 / 1.2.3 · 19.25MB",
+   "recent": "12-18 20:42 내부 테스트 트랙 게시(내부 테스트 중) · com.midnight.nocturne · 6 / 1.2.3 · 19.25MB",
    "next": "옵트인 링크로 실기기 설치·재생 확인 → 비공개 테스트 12명·14일 → 프로덕션 출시",
    "note": "수면·스터디·명상 백색소음",
    "sources": [
@@ -498,7 +513,7 @@
      "done": true
     },
     {
-     "label": "내부 테스트 v1.1.4 출시",
+     "label": "내부 테스트 v1.1.4 게시(내부 테스트 중)",
      "done": true
     },
     {
@@ -532,7 +547,7 @@
      "value": "Play Games v2"
     }
    ],
-   "recent": "12-19 v1.1.4 내부 테스트 출시 · 비공개 Alpha 심사 제출(In review) · Play Games v2 자동 로그인·클라우드 저장 연동 · 테스트 196개 통과",
+   "recent": "12-19 v1.1.4 내부 테스트 트랙 게시(내부 테스트 중) · 비공개 Alpha 심사 제출(In review · 심사 중) · Play Games v2 자동 로그인·클라우드 저장 연동 · 테스트 196개 통과",
    "next": "Alpha 심사 통과 → 테스터 참여·14일 테스트 → 프로덕션 출시",
    "note": "2D 네온 로그라이크 생존 게임",
    "sources": [
@@ -551,7 +566,7 @@
   {
    "id": "landconquer",
    "status": {
-    "label": "v1.0.1 완성",
+    "label": "v1.0.1 APK 완성 (Play 등록 전)",
     "tone": "done"
    },
    "steps": [
@@ -662,69 +677,75 @@
   {
    "id": "taeyang",
    "status": {
-    "label": "프로토타입 5차",
-    "tone": "live"
+    "label": "내부 테스트 중 · 실서버 배포 중",
+    "tone": "run"
    },
    "steps": [
     {
-     "label": "2호 솔라브릿지 메뉴·구조안 (1차)",
+     "label": "2호 솔라브릿지 프로토타입 미니앱 게시",
      "done": true
     },
     {
-     "label": "클릭 프로토타입 미니앱 게시",
+     "label": "3호 네이티브 APK v1.0.0~v5.0.0 수령·전달",
      "done": true
     },
     {
-     "label": "2~4차 수정 (이용유형 제거·연락처 공개 동의·암호화·마스킹)",
+     "label": "Play Console 1단계 — 내부 테스트 v5.0.0 게시(내부 테스트 중) · 인앱 상품 6종 활성화",
      "done": true
     },
     {
-     "label": "5차 수정 (마이 탭 휴대전화번호 수정)",
+     "label": "실서버 연동 키 발급 (Google OAuth 3종 · Play 서비스 계정 · Supabase 서울 · Kakao)",
      "done": true
     },
     {
-     "label": "관리자 화면 개발·Android APK 빌드",
+     "label": "3호 서버 배포·Edge Functions 6종·앱 재빌드 (진행 중)",
      "done": false
     },
     {
-     "label": "공용 서버·DB 구축 → 정식 앱 출시",
+     "label": "관리자 웹 게시 · Play 초기 검토 제출(사업자등록번호 대기)",
+     "done": false
+    },
+    {
+     "label": "비공개 테스트 12명×14일 → 프로덕션 출시",
      "done": false
     }
    ],
    "metrics": [
     {
-     "label": "단계",
-     "value": "프로토타입 5차"
+     "label": "버전",
+     "value": "v5.0.0"
     },
     {
-     "label": "형태",
-     "value": "HTML 미니앱"
+     "label": "Play 단계",
+     "value": "내부 테스트 중 · 상품 6종"
     },
     {
-     "label": "개발",
-     "value": "2호"
+     "label": "실서버",
+     "value": "키 발급 · 3호 배포 중"
     }
    ],
-   "recent": "12-19 13:15 5차 수정본 미니앱 반영 · 마이 탭 휴대전화번호 수정 · 연락처 공개 동의·본인인증 마스킹·로그인 이용유형 제거 반영",
-   "next": "관리자 화면 개발(별도 페이지/앱 내 전환 결정) → Android WebView 래핑·APK 빌드 → 공용 서버 구축",
-   "note": "태양광발전소 매수·매도 소개 어플 (2호 프로토타입)",
+   "recent": "12-20 Play Console 1단계 세팅(내부 테스트 v5.0.0 · 인앱 상품 6종 활성화 · 개인정보처리방침·계정 삭제 페이지 게시) — 내부 테스트 중 · 12-21 실서버 연동 키 발급(Google OAuth 3종 · Play 서비스 계정 · Supabase 서울 ap-northeast-2 · Kakao) → 키 11종 3호 전달, DB·Edge Functions·앱·관리자 웹 배포·빌드 진행 중",
+   "next": "3호 배포·빌드 후 → Supabase 시크릿 등록·관리자 웹 게시 → 사업자등록번호 입력 후 Play 초기 검토 제출 → 비공개 테스트 12명×14일 → 프로덕션 출시",
+   "note": "태양광발전소 매수·매도 소개 어플 · com.soon.solarbridge (2호 프로토타입 → 3호 네이티브)",
    "sources": [
-    "mini-apps/solar-bridge/index.html"
+    "mini-apps/solar-bridge/index.html",
+    "apps/solar-bridge/RELEASE_STATUS.md",
+    "memory/topics/solar-bridge/TOPIC.md"
    ],
    "emoji": "☀️",
    "name": "솔라브릿지",
    "subtitle": "태양광발전소 매수·매도 소개 어플",
    "category": "앱·게임",
    "done_steps": 4,
-   "total_steps": 6,
-   "progress": 67,
-   "step_text": "4/6 단계"
+   "total_steps": 7,
+   "progress": 57,
+   "step_text": "4/7 단계"
   },
   {
    "id": "puzzle",
    "status": {
-    "label": "v2.0.0 APK 전달",
-    "tone": "done"
+    "label": "내부 테스트 중 · v5.0.0 수령",
+    "tone": "waiting"
    },
    "steps": [
     {
@@ -732,51 +753,56 @@
      "done": true
     },
     {
-     "label": "기초 화면 구성·초안 APK 수령",
+     "label": "v4.1.1 — AdMob 전면·보상형 광고 반영 · Play Console 내부 테스트 게시(내부 테스트 중)",
      "done": true
     },
     {
-     "label": "v2.0.0 APK — 7가지 피드백·3D 이음새 반영",
+     "label": "v4.1.2~v4.1.3 — 고양이 아이콘·시스템 바·트레이 무작위 배치 수정",
      "done": true
     },
     {
-     "label": "실기기 확인·추가 수정",
+     "label": "3호 유아용 유료 테마 7종 v5.0.0 APK 수령 (무료 1·유료 17테마 540장)",
+     "done": true
+    },
+    {
+     "label": "v5.0.0 테마 출시용 프로젝트 반영·실기기 확인",
      "done": false
     },
     {
-     "label": "AdMob·Play 스토어 ID 연동 → 출시",
+     "label": "Play Console 초기 검토 제출(사업자등록번호 대기) → 출시",
      "done": false
     }
    ],
    "metrics": [
     {
-     "label": "버전",
-     "value": "v2.0.0"
+     "label": "Play 내부 테스트",
+     "value": "v4.1.1 (내부 테스트 중)"
     },
     {
-     "label": "난이도",
-     "value": "36~400조각"
+     "label": "출시 빌드",
+     "value": "v4.1.3"
     },
     {
-     "label": "테마",
-     "value": "6종 180장"
+     "label": "v5.0.0 테마",
+     "value": "18테마 · 540장"
     }
    ],
-   "recent": "12-19 13:27 3호(박문진 님 비서) 직소 퍼즐 v2.0.0 APK 전달(14.4MB) · 6개 테마 180장 · 자체 테스트 24건 통과 · 7가지 피드백·3D 이음새 반영",
-   "next": "실기기 확인·피드백 → 3호 추가 수정 → AdMob·Play 스토어 ID 연동 → 출시",
+   "recent": "12-20 v4.1.1 Play Console 내부 테스트 중(AdMob 적용) · v4.1.2 아이콘·시스템 바, v4.1.3 트레이 무작위 배치 수정 · 3호 유아용 유료 테마 7종 v5.0.0 APK 수령(공룡·바닷속·우주·탈것·로봇·동화·동물, 무료 1·유료 17테마 540장)",
+   "next": "v5.0.0 테마 실기기 확인 → 출시용 프로젝트에 합칠지 결정 → 사업자등록번호 입력 후 Play 초기 검토 제출 → 출시",
    "note": "6세~성인 직소 퍼즐 · 3호(박문진 님 비서) 개발",
    "sources": [
-    "downloads/jigsaw-puzzle-v2-debug.apk",
-    "attachments/2026-12-19/"
+    "downloads/jigsaw-puzzle-v5-debug.apk",
+    "apps/jigsaw-puzzle/RELEASE_STATUS.md",
+    "memory/topics/jigsaw-puzzle/TOPIC.md"
    ],
    "emoji": "🧩",
    "name": "직소 퍼즐 앱",
    "subtitle": "6세~성인 직소 퍼즐 게임 · 3호 개발",
    "category": "앱·게임",
-   "done_steps": 3,
-   "total_steps": 5,
-   "progress": 60,
-   "step_text": "3/5 단계"
+   "done_steps": 4,
+   "total_steps": 6,
+   "progress": 67,
+   "step_text": "4/6 단계"
   },
   {
    "id": "drawing",
@@ -860,56 +886,6 @@
  },
  "schedules": [
   {
-   "dir": "🟢-line-스티커-매일-1건-등록",
-   "title": "🟢 LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
-   "emoji": "🟢",
-   "name": "LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
-   "cycle": "매일 13:00 · 매일 17:00",
-   "next_run": "2026-12-20T08:01:00Z",
-   "last_run": "2026-12-19T07:31:00Z",
-   "state": "완료"
-  },
-  {
-   "dir": "🛒-크몽-상품-승인-상태-확인",
-   "title": "🛒 크몽 상품 승인 상태 확인",
-   "emoji": "🛒",
-   "name": "크몽 상품 승인 상태 확인",
-   "cycle": "매일 18:00",
-   "next_run": "2026-12-20T09:01:00Z",
-   "last_run": "2026-12-19T09:01:00Z",
-   "state": "완료"
-  },
-  {
-   "dir": "🎬-인스타-유튜브-매일-릴스-쇼츠-게시",
-   "title": "🎬 인스타·유튜브 매일 릴스·쇼츠 게시",
-   "emoji": "🎬",
-   "name": "인스타·유튜브 매일 릴스·쇼츠 게시",
-   "cycle": "매일 18:30",
-   "next_run": "2026-12-20T09:30:00Z",
-   "last_run": "2026-12-19T09:30:00Z",
-   "state": "완료"
-  },
-  {
-   "dir": "📊-부업·앱-일일-성과-보고",
-   "title": "📊 부업·앱 일일 성과 보고",
-   "emoji": "📊",
-   "name": "부업·앱 일일 성과 보고",
-   "cycle": "매일 21:00",
-   "next_run": "2026-12-20T12:01:00Z",
-   "last_run": "2026-12-19T12:01:00Z",
-   "state": "완료"
-  },
-  {
-   "dir": "🌐-외부-대시보드-1일-3회-업데이트",
-   "title": "🌐 외부 대시보드 1일 3회 업데이트",
-   "emoji": "🌐",
-   "name": "외부 대시보드 1일 3회 업데이트",
-   "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-20T13:01:00Z",
-   "last_run": "2026-12-20T07:01:00Z",
-   "state": "완료"
-  },
-  {
    "dir": "✍️-네이버-블로그-매일-초안-준비",
    "title": "✍️ 네이버 블로그 매일 초안 준비",
    "emoji": "✍️",
@@ -917,7 +893,8 @@
    "cycle": "매일 09:00",
    "next_run": "2026-12-21T00:02:00Z",
    "last_run": "2026-12-20T00:01:00Z",
-   "state": "완료"
+   "state": "실행됨",
+   "paused": false
   },
   {
    "dir": "🌍-어스2-매일-클레임",
@@ -927,7 +904,30 @@
    "cycle": "매일 10:00",
    "next_run": "2026-12-21T01:02:00Z",
    "last_run": "2026-12-20T01:01:00Z",
-   "state": "완료"
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌐-외부-대시보드-1일-3회-업데이트",
+   "title": "🌐 외부 대시보드 1일 3회 업데이트",
+   "emoji": "🌐",
+   "name": "외부 대시보드 1일 3회 업데이트",
+   "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
+   "next_run": "2026-12-21T01:02:00Z",
+   "last_run": "2026-12-20T13:01:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🟢-line-스티커-매일-1건-등록",
+   "title": "🟢 LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
+   "emoji": "🟢",
+   "name": "LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
+   "cycle": "매일 13:00 · 매일 17:00",
+   "next_run": "2026-12-21T04:02:00Z",
+   "last_run": "2026-12-20T08:01:00Z",
+   "state": "실행됨",
+   "paused": false
   },
   {
    "dir": "🌍-gumroad-매일-신규-상품-등록",
@@ -937,7 +937,8 @@
    "cycle": "매일 14:00",
    "next_run": "2026-12-21T05:02:00Z",
    "last_run": "2026-12-20T05:01:00Z",
-   "state": "완료"
+   "state": "실행됨",
+   "paused": false
   },
   {
    "dir": "📚-amazon-kdp-매일-신규-도서-등록",
@@ -947,7 +948,30 @@
    "cycle": "매일 15:00",
    "next_run": "2026-12-21T06:02:00Z",
    "last_run": "2026-12-20T06:01:00Z",
-   "state": "완료"
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🛒-크몽-상품-승인-상태-확인",
+   "title": "🛒 크몽 상품 승인 상태 확인",
+   "emoji": "🛒",
+   "name": "크몽 상품 승인 상태 확인",
+   "cycle": "매일 18:00",
+   "next_run": "2026-12-21T09:02:00Z",
+   "last_run": "2026-12-20T09:01:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "📊-부업·앱-일일-성과-보고",
+   "title": "📊 부업·앱 일일 성과 보고",
+   "emoji": "📊",
+   "name": "부업·앱 일일 성과 보고",
+   "cycle": "매일 21:00",
+   "next_run": "2026-12-21T12:02:00Z",
+   "last_run": "2026-12-20T12:01:00Z",
+   "state": "실행됨",
+   "paused": false
   },
   {
    "dir": "🎁-공공기관-퀴즈-당첨-확인",
@@ -957,58 +981,70 @@
    "cycle": "12/23 15:00 · 12/24 15:00 · 12/31 17:30",
    "next_run": "2026-12-23T06:04:00Z",
    "last_run": "",
-   "state": "대기"
+   "state": "대기",
+   "paused": false
+  },
+  {
+   "dir": "🎬-인스타-유튜브-매일-릴스-쇼츠-게시",
+   "title": "🎬 인스타·유튜브 매일 릴스·쇼츠 게시",
+   "emoji": "🎬",
+   "name": "인스타·유튜브 매일 릴스·쇼츠 게시",
+   "cycle": "매일 18:30",
+   "next_run": "",
+   "last_run": "2026-12-20T09:30:00Z",
+   "state": "일시 중지",
+   "paused": true
   }
  ],
  "handoffs": [
   {
+   "title": "🌐 통합대시보드 즉시 최신화 및 배포",
+   "dir": "🌐-통합대시보드-즉시-최신화-및-배포",
+   "state": "running",
+   "created": "2026-12-20T21:30:41.719907Z",
+   "finished": ""
+  },
+  {
+   "title": "☀️ 아침 스캔",
+   "dir": "☀️-아침-스캔-5",
+   "state": "done",
+   "created": "2026-12-20T21:28:40.785074Z",
+   "finished": "2026-12-20T21:31:40.510092Z"
+  },
+  {
+   "title": "🔑 솔라브릿지 실서버 연동 키 발급",
+   "dir": "🔑-솔라브릿지-실서버-연동-키-발급",
+   "state": "done",
+   "created": "2026-12-20T20:09:00.495953Z",
+   "finished": "2026-12-20T21:24:02.272831Z"
+  },
+  {
+   "title": "📺 유튜브 1편 업로드 (신이란 무엇인가?)",
+   "dir": "📺-유튜브-1편-업로드-신이란-무엇인가",
+   "state": "done",
+   "created": "2026-12-20T20:25:38.161170Z",
+   "finished": "2026-12-20T21:12:35.319805Z"
+  },
+  {
+   "title": "🎬 유튜브 기존 영상·쇼츠 비공개 전환 및 채널 현황 점검",
+   "dir": "🎬-유튜브-기존-영상-쇼츠-비공개-전환-및-채널-현황-점검",
+   "state": "done",
+   "created": "2026-12-20T20:08:36.472512Z",
+   "finished": "2026-12-20T20:16:26.388892Z"
+  },
+  {
    "title": "☀️ 솔라브릿지 Play Console 1단계 세팅·AAB 빌드",
    "dir": "☀️-솔라브릿지-play-console-1단계-세팅-aab-빌드",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-20T06:20:53.308684Z",
-   "finished": ""
+   "finished": "2026-12-20T07:17:36.848430Z"
   },
   {
    "title": "🛠️ 통합대시보드 미니앱 64KB 초과 수정",
    "dir": "🛠️-통합대시보드-미니앱-64kb-초과-수정",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-20T07:01:59.940759Z",
-   "finished": ""
-  },
-  {
-   "title": "📚 12/20 Amazon KDP 5·6호 도서 제작·등록",
-   "dir": "📚-12-20-amazon-kdp-5-6호-도서-제작-등록",
-   "state": "done",
-   "created": "2026-12-20T06:02:17.021620Z",
-   "finished": "2026-12-20T06:43:54.246441Z"
-  },
-  {
-   "title": "🌍 12/20 Gumroad 신규 상품 2종 제작·게시",
-   "dir": "🌍-12-20-gumroad-신규-상품-2종-제작-게시",
-   "state": "done",
-   "created": "2026-12-20T05:01:22.759595Z",
-   "finished": "2026-12-20T05:53:47.488125Z"
-  },
-  {
-   "title": "🟢 12/20 LINE 스티커 풀세트 심사 제출",
-   "dir": "🟢-12-20-line-스티커-풀세트-심사-제출",
-   "state": "done",
-   "created": "2026-12-20T05:04:13.933361Z",
-   "finished": "2026-12-20T05:19:57.199945Z"
-  },
-  {
-   "title": "🎬 움직이는 라인 스티커 격렬한 감정 샘플 3종 제작",
-   "dir": "🎬-움직이는-라인-스티커-격렬한-감정-샘플-3종-제작",
-   "state": "done",
-   "created": "2026-12-20T03:54:05.364145Z",
-   "finished": "2026-12-20T04:01:11.842779Z"
-  },
-  {
-   "title": "✍️ 12/20 네이버 블로그 초안 준비 및 대시보드 반영",
-   "dir": "✍️-12-20-네이버-블로그-초안-준비-및-대시보드-반영",
-   "state": "done",
-   "created": "2026-12-20T00:01:32.382962Z",
-   "finished": "2026-12-20T00:11:37.578742Z"
+   "finished": "2026-12-20T07:04:15.763253Z"
   }
  ],
  "projects_meta": {
@@ -1408,9 +1444,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-20 16:03",
-  "generated_at_iso": "2026-12-20T16:03:57+09:00",
-  "next_update": "12-20 22:00",
+  "generated_at": "2026-12-21 06:36",
+  "generated_at_iso": "2026-12-21T06:36:53+09:00",
+  "next_update": "12-21 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
