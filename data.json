@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 1
+  "running": 0
  },
  "routine": [
   {
@@ -92,7 +92,7 @@
      "value": "블로그 원고 탭"
     }
    ],
-   "recent": "12-19 「엑셀 자동화 템플릿, 3단계면 내 업무에 …」 원고 준비(대시보드 복사 탭) · 누적 발행 5편",
+   "recent": "12-20 「회의록 자동 정리, 3단계면 20분이 5분…」 원고 준비(대시보드 복사 탭) · 누적 발행 5편",
    "next": "매일 09:00 원고를 대시보드 「블로그 원고」 탭에 게시 → 복사해 발행 · 네이버 로그인 차단 해소 시 새 규칙 3편 재적용",
    "steps": [
     {
@@ -964,9 +964,9 @@
   {
    "title": "✍️ 12/20 네이버 블로그 초안 준비 및 대시보드 반영",
    "dir": "✍️-12-20-네이버-블로그-초안-준비-및-대시보드-반영",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-20T00:01:32.382962Z",
-   "finished": ""
+   "finished": "2026-12-20T00:11:37.578742Z"
   },
   {
    "title": "☀️ 솔라브릿지 v1.0.0 APK 빌드 (아이콘 포함)",
@@ -1408,9 +1408,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-20 09:09",
-  "generated_at_iso": "2026-12-20T09:09:31+09:00",
-  "next_update": "12-20 10:00",
+  "generated_at": "2026-12-20 10:01",
+  "generated_at_iso": "2026-12-20T10:01:45+09:00",
+  "next_update": "12-20 16:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
