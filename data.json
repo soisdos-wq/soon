@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 2
+  "running": 1
  },
  "routine": [
   {
@@ -860,16 +860,6 @@
  },
  "schedules": [
   {
-   "dir": "✍️-네이버-블로그-매일-초안-준비",
-   "title": "✍️ 네이버 블로그 매일 초안 준비",
-   "emoji": "✍️",
-   "name": "네이버 블로그 매일 초안 준비",
-   "cycle": "매일 09:00",
-   "next_run": "2026-12-20T00:01:00Z",
-   "last_run": "2026-12-19T00:01:00Z",
-   "state": "완료"
-  },
-  {
    "dir": "🌍-어스2-매일-클레임",
    "title": "🌍 어스2 매일 클레임",
    "emoji": "🌍",
@@ -950,6 +940,16 @@
    "state": "완료"
   },
   {
+   "dir": "✍️-네이버-블로그-매일-초안-준비",
+   "title": "✍️ 네이버 블로그 매일 초안 준비",
+   "emoji": "✍️",
+   "name": "네이버 블로그 매일 초안 준비",
+   "cycle": "매일 09:00",
+   "next_run": "2026-12-21T00:02:00Z",
+   "last_run": "2026-12-20T00:01:00Z",
+   "state": "완료"
+  },
+  {
    "dir": "🎁-공공기관-퀴즈-당첨-확인",
    "title": "🎁 공공기관 퀴즈 당첨 확인",
    "emoji": "🎁",
@@ -962,18 +962,25 @@
  ],
  "handoffs": [
   {
+   "title": "✍️ 12/20 네이버 블로그 초안 준비 및 대시보드 반영",
+   "dir": "✍️-12-20-네이버-블로그-초안-준비-및-대시보드-반영",
+   "state": "running",
+   "created": "2026-12-20T00:01:32.382962Z",
+   "finished": ""
+  },
+  {
    "title": "☀️ 솔라브릿지 v1.0.0 APK 빌드 (아이콘 포함)",
    "dir": "☀️-솔라브릿지-v1-0-0-apk-빌드-아이콘-포함",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-19T22:11:31.902992Z",
-   "finished": ""
+   "finished": "2026-12-19T22:29:09.248770Z"
   },
   {
    "title": "🧹 대시보드 블로그 원고 7일 보관 규칙 반영",
    "dir": "🧹-대시보드-블로그-원고-7일-보관-규칙-반영",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-19T22:22:45.781597Z",
-   "finished": ""
+   "finished": "2026-12-19T22:27:10.202783Z"
   },
   {
    "title": "🧩 직소 퍼즐 v4.1.3 랜덤 배치 수정 및 APK 빌드",
@@ -1002,13 +1009,6 @@
    "state": "done",
    "created": "2026-12-19T21:28:53.259028Z",
    "finished": "2026-12-19T21:33:37.698990Z"
-  },
-  {
-   "title": "📲 직소 퍼즐 v4.1.1 Release APK 빌드",
-   "dir": "📲-직소-퍼즐-v4-1-1-release-apk-빌드",
-   "state": "done",
-   "created": "2026-12-19T20:54:15.141027Z",
-   "finished": "2026-12-19T20:56:20.870411Z"
   }
  ],
  "projects_meta": {
@@ -1062,6 +1062,65 @@
   }
  },
  "blog_posts": [
+  {
+   "id": "2026-12-20-meeting",
+   "date": "2026-12-20",
+   "order": 5,
+   "title": "회의록 자동 정리, 3단계면 20분이 5분으로 줄어든다는데?",
+   "category": "오피스 실무 > 보고서·회의록",
+   "tags": [
+    "#회의록자동정리",
+    "#회의록정리",
+    "#회의록양식",
+    "#AI업무자동화",
+    "#챗GPT활용법",
+    "#회의록작성법",
+    "#업무자동화"
+   ],
+   "chars": 969,
+   "status": "미발행",
+   "status_tone": "waiting",
+   "published_url": "",
+   "published_at": "",
+   "memo": "2026-12-20 초안 · 대시보드 반영 완료 (사용자 직접 발행 대기)",
+   "source": "side-hustle/ai-automation/drafts/2026-12-20-marked.txt",
+   "headings": [
+    "회의록 자동 정리, 왜 20분이 걸리나",
+    "회의록에 남길 건 3가지뿐이다",
+    "프롬프트 하나로 초안 만드는 법",
+    "AI가 지어낸 내용 걸러내는 3가지",
+    "회의록 키트는 크몽에 준비 중이다"
+   ],
+   "images": [
+    {
+     "file": "post5_thumb.png",
+     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-20-meeting/post5_thumb.png",
+     "preview": "blog-assets/2026-12-20-meeting/post5_thumb.png",
+     "rel": "side-hustle/ai-automation/blog-images/2026-12-20/post5_thumb.png",
+     "alt": "회의록 자동 정리 3단계 대표 이미지",
+     "role": "대표",
+     "after": "네이버 관련 검색어에는 회의록 양식과 AI 프롬프트가 붙어 있다.",
+     "w": 1200,
+     "h": 630,
+     "bytes": 75369
+    },
+    {
+     "file": "post5_steps.png",
+     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-20-meeting/post5_steps.png",
+     "preview": "blog-assets/2026-12-20-meeting/post5_steps.png",
+     "rel": "side-hustle/ai-automation/blog-images/2026-12-20/post5_steps.png",
+     "alt": "회의록 자동 정리 3단계와 검수 3가지",
+     "role": "",
+     "after": "이 세 가지만 확인하면 그럴듯한 거짓은 대부분 걸러진다.",
+     "w": 1240,
+     "h": 880,
+     "bytes": 107426
+    }
+   ],
+   "html_title": "<h1 style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 24px; font-weight: 700; line-height: 1.45; color: #1f2328; margin: 0 0 24px;\">회의록 자동 정리, 3단계면 20분이 5분으로 줄어든다는데?</h1>",
+   "html_body": "<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #666666; margin: 0 0 18px;\">작성자 : 인생어울림</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">회의록 자동 정리, 왜 20분이 걸리나</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에서 <span style=\"background-color: #fff8b2; color: #1f2328;\">회의록 자동 정리</span>를 검색하면 전자책과 템플릿이 <span style=\"background-color: #fff8b2; color: #1f2328;\">103건</span> 나온다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">상위 <span style=\"background-color: #fff8b2; color: #1f2328;\">40개</span> 중 리뷰가 달린 상품은 <span style=\"background-color: #fff8b2; color: #1f2328;\">1개</span>, 가격 중앙값은 <span style=\"background-color: #fff8b2; color: #1f2328;\">1만 1,000원</span>이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">2026년 12월 16일</span>에 직접 조회한 숫자다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">잘 팔린 템플릿이 없어 초보도 들어갈 자리가 남아 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">네이버 관련 검색어에는 회의록 양식과 AI 프롬프트가 붙어 있다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-20-meeting/post5_thumb.png\" alt=\"회의록 자동 정리 3단계 대표 이미지\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">회의록에 남길 건 3가지뿐이다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">회의가 끝나면 메모는 노트와 메신저에 흩어져 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">다 적으려다 손이 멈춰 결국 기억으로 쓴다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">남길 건 <span style=\"background-color: #fff8b2; color: #1f2328;\">결정사항</span>, <span style=\"background-color: #fff8b2; color: #1f2328;\">할 일</span>, <span style=\"background-color: #fff8b2; color: #1f2328;\">담당자와 마감일</span> 세 가지다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">회의록 <span style=\"background-color: #fff8b2; color: #1f2328;\">1행</span>에는 결정과 보류만 적고, 할 일은 따로 한 줄씩 적는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">마감이 지난 일은 색으로 표시하면 회의 첫 <span style=\"background-color: #fff8b2; color: #1f2328;\">5분</span>에 바로 읽힌다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">프롬프트 하나로 초안 만드는 법</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">메모를 붙여넣고 챗GPT에 회의록 정리를 맡긴다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">프롬프트에 역할, 자료, 형식, 제약을 적는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">형식은 <span style=\"background-color: #fff8b2; color: #1f2328;\">결정사항 3개</span>, <span style=\"background-color: #fff8b2; color: #1f2328;\">할 일 3개</span>, <span style=\"background-color: #fff8b2; color: #1f2328;\">다음 회의 안건 1개</span>로 못 박는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">제약에는 <span style=\"background-color: #fff8b2; color: #1f2328;\">자료에 없는 말은 쓰지 말기</span>와 <span style=\"background-color: #fff8b2; color: #1f2328;\">모르면 확인 필요 표시</span>를 넣는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">참석자 이름과 거래처는 <span style=\"background-color: #fff8b2; color: #1f2328;\">A팀장</span>, <span style=\"background-color: #fff8b2; color: #1f2328;\">B사</span>처럼 가려서 넣는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">초안을 조금만 고치면 20분 일이 <span style=\"background-color: #fff8b2; color: #1f2328;\">5분</span>으로 줄어든다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">AI가 지어낸 내용 걸러내는 3가지</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">AI 회의록은 매끄럽지만 숫자가 틀릴 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">첫째, <span style=\"background-color: #fff8b2; color: #1f2328;\">날짜와 금액</span>이 원래 메모와 같은지 대조한다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">둘째, <span style=\"background-color: #fff8b2; color: #1f2328;\">담당자</span>가 실제로 그 일을 맡았는지 확인한다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">셋째, <span style=\"background-color: #fff8b2; color: #1f2328;\">안건과 무관한 문장</span>이 끼어들지 않았는지 본다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이 세 가지만 확인하면 그럴듯한 거짓은 대부분 걸러진다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-20-meeting/post5_steps.png\" alt=\"회의록 자동 정리 3단계와 검수 3가지\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">회의록 키트는 크몽에 준비 중이다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">주간보고/회의록 5분 자동화 키트를 크몽에 올려 심사를 기다리고 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">회의록 <span style=\"background-color: #fff8b2; color: #1f2328;\">1행</span>과 할 일 <span style=\"background-color: #fff8b2; color: #1f2328;\">1행</span>만 넣으면 <span style=\"background-color: #fff8b2; color: #1f2328;\">지연 여부</span>가 자동으로 표시된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">심사가 끝나면 이 글에 링크를 달아 두겠다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽 전문가 페이지에서 다른 상품도 볼 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://kmong.com/@고개든육개장6850\" style=\"color: #1a6fd4; text-decoration: underline;\">https://kmong.com/@고개든육개장6850</a></p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://blog.naver.com/soisdos/224521265875\" style=\"color: #1a6fd4; text-decoration: underline;\">https://blog.naver.com/soisdos/224521265875</a></p>",
+   "plain_body": "작성자 : 인생어울림\n\n\n회의록 자동 정리, 왜 20분이 걸리나\n\n크몽에서 회의록 자동 정리를 검색하면 전자책과 템플릿이 103건 나온다.\n\n상위 40개 중 리뷰가 달린 상품은 1개, 가격 중앙값은 1만 1,000원이다.\n\n2026년 12월 16일에 직접 조회한 숫자다.\n\n잘 팔린 템플릿이 없어 초보도 들어갈 자리가 남아 있다.\n\n네이버 관련 검색어에는 회의록 양식과 AI 프롬프트가 붙어 있다.\n\n\n회의록에 남길 건 3가지뿐이다\n\n회의가 끝나면 메모는 노트와 메신저에 흩어져 있다.\n\n다 적으려다 손이 멈춰 결국 기억으로 쓴다.\n\n남길 건 결정사항, 할 일, 담당자와 마감일 세 가지다.\n\n회의록 1행에는 결정과 보류만 적고, 할 일은 따로 한 줄씩 적는다.\n\n마감이 지난 일은 색으로 표시하면 회의 첫 5분에 바로 읽힌다.\n\n\n프롬프트 하나로 초안 만드는 법\n\n메모를 붙여넣고 챗GPT에 회의록 정리를 맡긴다.\n\n프롬프트에 역할, 자료, 형식, 제약을 적는다.\n\n형식은 결정사항 3개, 할 일 3개, 다음 회의 안건 1개로 못 박는다.\n\n제약에는 자료에 없는 말은 쓰지 말기와 모르면 확인 필요 표시를 넣는다.\n\n참석자 이름과 거래처는 A팀장, B사처럼 가려서 넣는다.\n\n초안을 조금만 고치면 20분 일이 5분으로 줄어든다.\n\n\nAI가 지어낸 내용 걸러내는 3가지\n\nAI 회의록은 매끄럽지만 숫자가 틀릴 수 있다.\n\n첫째, 날짜와 금액이 원래 메모와 같은지 대조한다.\n\n둘째, 담당자가 실제로 그 일을 맡았는지 확인한다.\n\n셋째, 안건과 무관한 문장이 끼어들지 않았는지 본다.\n\n이 세 가지만 확인하면 그럴듯한 거짓은 대부분 걸러진다.\n\n\n회의록 키트는 크몽에 준비 중이다\n\n주간보고/회의록 5분 자동화 키트를 크몽에 올려 심사를 기다리고 있다.\n\n회의록 1행과 할 일 1행만 넣으면 지연 여부가 자동으로 표시된다.\n\n심사가 끝나면 이 글에 링크를 달아 두겠다.\n\n크몽 전문가 페이지에서 다른 상품도 볼 수 있다.\n\nhttps://kmong.com/@고개든육개장6850\n\nhttps://blog.naver.com/soisdos/224521265875"
+  },
   {
    "id": "2026-12-19-excel",
    "date": "2026-12-19",
@@ -1349,8 +1408,8 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-20 07:25",
-  "generated_at_iso": "2026-12-20T07:25:27+09:00",
+  "generated_at": "2026-12-20 09:09",
+  "generated_at_iso": "2026-12-20T09:09:31+09:00",
   "next_update": "12-20 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
