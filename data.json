@@ -9,7 +9,7 @@
   "revenue": 0,
   "expense": 35000,
   "net": -35000,
-  "routine": 8,
+  "routine": 11,
   "routine_live": 3,
   "projects": 7,
   "projects_active": 6,
@@ -40,7 +40,7 @@
      "value": "1,900원+ / 동작 2,500원+"
     }
    ],
-   "recent": "12-20 2호(박승천 님 비서) 신작 4세트 심사 제출 — 누적 11세트 Waiting for Review · 12-19 1~5호 5세트 · 12-20 4세트(정지 2: 크리스마스·회사생활 / 동작 2: 코인·주식)",
+   "recent": "12-21 4호(박찬유 님 비서) 신작 정지 2세트 심사 제출 — 누적 11세트 Waiting for Review · 12-19 1~5호 5세트 · 12-20 2호 4세트(정지 2·동작 2) · 12-21 4호 2세트(정지)",
    "next": "심사 결과 확인 → 승인 시 자동 판매 개시(정지 1,900원+ · 동작 2,500원+) · 매일 13:00 정지 2세트 · 17:00 동작 2세트 신규 제출(2호 제작)",
    "steps": [
     {
@@ -53,6 +53,10 @@
     },
     {
      "label": "2호 신작 4세트(정지 2·동작 2) 심사 제출 (12-20)",
+     "done": true
+    },
+    {
+     "label": "4호 신작 정지 2세트 심사 제출 (12-21)",
      "done": true
     },
     {
@@ -82,7 +86,7 @@
    "metrics": [
     {
      "label": "누적 발행",
-     "value": "5편"
+     "value": "6편"
     },
     {
      "label": "다음 초안",
@@ -93,7 +97,7 @@
      "value": "블로그 원고 탭"
     }
    ],
-   "recent": "12-20 「회의록 자동 정리, 3단계면 20분이 5분…」 원고 준비(대시보드 복사 탭) · 누적 발행 5편",
+   "recent": "12-21 「견적서 자동화, 입력 1줄로 거래명세서와 …」 원고 준비(대시보드 복사 탭) · 누적 발행 6편",
    "next": "매일 09:00 원고를 대시보드 「블로그 원고」 탭에 게시 → 복사해 발행 · 네이버 로그인 차단 해소 시 새 규칙 3편 재적용",
    "steps": [
     {
@@ -132,25 +136,25 @@
    "name": "유튜브 사유실험실 과학·철학 영상",
    "subtitle": "과학·철학 채널 · @sayu_lab_kr (구 종이아저씨)",
    "status": {
-    "label": "사유실험실 개편 · 1편 공개",
+    "label": "사유실험실 개편 · 2편 공개",
     "tone": "live"
    },
    "metrics": [
     {
      "label": "오늘 공개",
-     "value": "1편 (06시)"
+     "value": "2편 (06:00·09:00)"
     },
     {
-     "label": "09:00 예약",
-     "value": "1편"
+     "label": "구독자",
+     "value": "546명"
     },
     {
      "label": "채널",
      "value": "사유실험실"
     }
    ],
-   "recent": "12-21 종이아저씨(@soon_paper) → 사유실험실(@sayu_lab_kr) 과학·철학 채널로 개편 · 기존 영상 49·쇼츠 9·재생목록 5 전부 비공개 정리 · 「신이란 무엇인가? 인간은 왜 신을 만들었을까?」 공개 (youtu.be/JD36vHJKl9Q) · 「시간은 정말 흐르는 걸까? 아인슈타인이 말한 시간의 착각」 09:00 공개 예약 (youtu.be/TJyBj6gqxBM)",
-   "next": "09:00 예약 영상 공개 확인 · 3호 신규 과학·철학 영상 업로드 · 매일 쇼츠 자동 게시(구 18:30) 재개 여부 결정",
+   "recent": "12-21 종이아저씨(@soon_paper) → 사유실험실(@sayu_lab_kr) 과학·철학 채널로 개편 · 기존 영상 49·쇼츠 9·재생목록 5 전부 비공개 정리 · 「신이란 무엇인가? 인간은 왜 신을 만들었을까?」 공개 (youtu.be/JD36vHJKl9Q) · 「시간은 정말 흐르는 걸까? 아인슈타인이 말한 시간의 착각」 09:00 공개 (youtu.be/TJyBj6gqxBM)",
+   "next": "3호 신규 과학·철학 영상 업로드 · 매일 쇼츠 자동 게시(구 18:30) 재개 여부 결정",
    "steps": [
     {
      "label": "기존 영상 49·쇼츠 9·재생목록 5 비공개 전환",
@@ -165,7 +169,7 @@
      "done": true
     },
     {
-     "label": "2편 「시간은 정말 흐르는 걸까?」 09:00 공개 예약",
+     "label": "2편 「시간은 정말 흐르는 걸까?」 09:00 공개 게시",
      "done": true
     },
     {
@@ -229,45 +233,41 @@
    ]
   },
   {
-   "id": "global_digital",
-   "emoji": "🌐",
-   "name": "Amazon KDP · Gumroad 매일 2권 디지털 등록",
-   "subtitle": "매일 14:00 Gumroad 2종 · 15:00 KDP 2권",
+   "id": "gumroad",
+   "emoji": "🛍️",
+   "name": "Gumroad 매일 2종 디지털 상품 등록",
+   "subtitle": "매일 14:00 · soisdos.gumroad.com",
    "status": {
-    "label": "매일 공개 중",
+    "label": "8종 공개 완료",
     "tone": "live"
    },
    "metrics": [
     {
-     "label": "Gumroad",
-     "value": "8종 공개"
-    },
-    {
-     "label": "Amazon KDP",
-     "value": "6종 심사 중"
+     "label": "공개 완료",
+     "value": "8종"
     },
     {
      "label": "가격",
-     "value": "$12~$19 · $9.99"
+     "value": "$12~$19"
+    },
+    {
+     "label": "다음 등록",
+     "value": "매일 14:00"
     }
    ],
-   "recent": "Gumroad 8종 공개 중 ($12~$19) — 12-20 신규: Personal Monthly Budget, Debt & Subscription Tracker (Excel + G… $12 · HR & Hiring Interview Scorecard + Employee Onboarding Kit $15 · Amazon KDP 6종 심사 중(In review) — 12-20 신규: #5 Cozy Botanical & Greenhouse Paperback $9.99 · #6 The Hiring Interview Playbook Kindle eBook $9.99",
-   "next": "매일 14:00 Gumroad 2종 · 15:00 KDP 2권 신규 등록 (KDP 1~6호 심사 결과 확인)",
+   "recent": "8종 공개 완료 ($12~$19) — 12-20 신규 2종: Personal Monthly Budget, Debt & Subscription Tracker $12 · HR & Hiring Interview Scorecard + Employee Onboarding Kit $15",
+   "next": "매일 14:00 신규 2종 등록 · 첫 판매·정산 확인",
    "steps": [
     {
      "label": "Gumroad 계정·정산 계좌 등록",
      "done": true
     },
     {
-     "label": "Gumroad 8종 공개 중",
+     "label": "Gumroad 8종 공개 완료",
      "done": true
     },
     {
-     "label": "Amazon KDP 계정·정산·세금 등록",
-     "done": true
-    },
-    {
-     "label": "Amazon KDP 1~6호 제출 — 심사 중(In review)",
+     "label": "매일 14:00 신규 2종 자동 등록",
      "done": true
     },
     {
@@ -277,34 +277,82 @@
    ],
    "sources": [
     "scheduled-actions/🌍-gumroad-매일-신규-상품-등록/notes.md",
-    "scheduled-actions/📚-amazon-kdp-매일-신규-도서-등록/notes.md"
+    "memory/topics/global-digital/TOPIC.md"
    ]
   },
   {
-   "id": "adobe_cf",
-   "emoji": "🎨",
-   "name": "Adobe Stock · Creative Fabrica 일러스트·스티커 판매",
-   "subtitle": "Adobe Stock 14장 심사 중 · Creative Fabrica 반려 (재신청 여부 결정 대기)",
+   "id": "amazon_kdp",
+   "emoji": "📚",
+   "name": "Amazon KDP 매일 2권 도서 등록",
+   "subtitle": "매일 15:00 · Kindle·Paperback",
    "status": {
-    "label": "Adobe 심사 중 · CF 반려",
+    "label": "심사 중 6종",
     "tone": "waiting"
    },
    "metrics": [
     {
-     "label": "Adobe Stock",
-     "value": "14장 심사 중"
+     "label": "심사 중",
+     "value": "6종"
     },
     {
-     "label": "Creative Fabrica",
-     "value": "반려 (재신청 여부 결정 대기)"
+     "label": "등록 완료",
+     "value": "0종"
     },
     {
-     "label": "스티커",
-     "value": "11세트 준비"
+     "label": "가격",
+     "value": "$9.99"
     }
    ],
-   "recent": "12-19 Adobe Stock 일러스트 14장 심사 제출(In review) · Member ID 213820697 · PayPal 연결(soisdos@naver.com) · W-8BEN Validated · Creative Fabrica 「Soonseo Studio」 스토어 개설 신청 반려(12-19 07:36 · 큐레이션 기준 미충족, Account #31708142) — 재신청 여부 결정 대기",
-   "next": "Adobe Stock 심사 결과 확인(최대 8주) · Creative Fabrica 영어 폰트·템플릿·그래픽 포트폴리오로 재신청할지 사용자 결정 대기 · 스티커 11세트 업로드",
+   "recent": "Amazon KDP 6종 심사 중(In review) — 12-20 신규: #5 Cozy Botanical & Greenhouse Paperback $9.99 · #6 The Hiring Interview Playbook Kindle eBook $9.99",
+   "next": "매일 15:00 신규 2권 등록 · KDP 1~6호 심사 결과 확인",
+   "steps": [
+    {
+     "label": "Amazon KDP 계정·정산·세금(W-8BEN) 등록",
+     "done": true
+    },
+    {
+     "label": "Amazon KDP 1~6호 제출 — 심사 중(In review)",
+     "done": true
+    },
+    {
+     "label": "매일 15:00 신규 2권 자동 등록",
+     "done": true
+    },
+    {
+     "label": "심사 통과·판매 개시",
+     "done": false
+    }
+   ],
+   "sources": [
+    "scheduled-actions/📚-amazon-kdp-매일-신규-도서-등록/notes.md",
+    "memory/topics/global-digital/TOPIC.md"
+   ]
+  },
+  {
+   "id": "adobe_stock",
+   "emoji": "🖼️",
+   "name": "Adobe Stock 일러스트 판매",
+   "subtitle": "일러스트 14장 심사 중 · Member ID 213820697",
+   "status": {
+    "label": "심사 중 14장",
+    "tone": "waiting"
+   },
+   "metrics": [
+    {
+     "label": "심사 중",
+     "value": "일러스트 14장"
+    },
+    {
+     "label": "규격",
+     "value": "2048×2048 JPEG"
+    },
+    {
+     "label": "정산",
+     "value": "PayPal · W-8BEN"
+    }
+   ],
+   "recent": "12-19 Adobe Stock 일러스트 14장 심사 제출(In review) · Member ID 213820697 · PayPal 연결(soisdos@naver.com) · W-8BEN Validated",
+   "next": "심사 결과 확인 (최대 8주 소요)",
    "steps": [
     {
      "label": "Adobe Stock Contributor 가입·이메일·SMS 인증",
@@ -321,24 +369,103 @@
     {
      "label": "Adobe Stock 심사 통과·판매 개시",
      "done": false
+    }
+   ],
+   "sources": [
+    "work/adobe-stock/upload-log.md",
+    "memory/topics/global-digital/TOPIC.md"
+   ]
+  },
+  {
+   "id": "creative_fabrica",
+   "emoji": "🎨",
+   "name": "Creative Fabrica 스토어 판매",
+   "subtitle": "스토어 개설 신청 반려 · Soonseo Studio",
+   "status": {
+    "label": "반려",
+    "tone": "waiting"
+   },
+   "metrics": [
+    {
+     "label": "신청",
+     "value": "1건"
     },
+    {
+     "label": "결과",
+     "value": "반려"
+    },
+    {
+     "label": "계정",
+     "value": "#31708142"
+    }
+   ],
+   "recent": "Creative Fabrica 「Soonseo Studio」 스토어 개설 신청 반려(12-19 07:36 · 큐레이션 기준 미충족, Account #31708142) — 12-20 06:28 확인",
+   "next": "영어 폰트·템플릿·그래픽 포트폴리오로 재신청할지 사용자 결정 대기",
+   "steps": [
     {
      "label": "Creative Fabrica 가입·「Soonseo Studio」 스토어 개설 신청",
      "done": true
     },
     {
-     "label": "Creative Fabrica 스토어 승인 (12-19 반려 · 재신청 여부 결정 대기)",
+     "label": "Creative Fabrica 스토어 승인 (12-19 반려)",
      "done": false
     },
     {
-     "label": "Creative Fabrica 스티커 11세트 업로드",
+     "label": "Creative Fabrica 상품 업로드",
      "done": false
     }
    ],
    "sources": [
-    "work/adobe-stock/upload-log.md",
     "handoffs/🎨-adobe-stock-creative-fabrica-가입-등록/log.md",
     "memory/topics/global-digital/TOPIC.md"
+   ]
+  },
+  {
+   "id": "coupang",
+   "emoji": "🤝",
+   "name": "쿠팡파트너스 승인 활동",
+   "subtitle": "파트너스 ID AF8291156 · 최종 승인 심사 중",
+   "status": {
+    "label": "심사 중 1건",
+    "tone": "waiting"
+   },
+   "metrics": [
+    {
+     "label": "심사 중",
+     "value": "1건"
+    },
+    {
+     "label": "파트너스 ID",
+     "value": "AF8291156"
+    },
+    {
+     "label": "활동 채널",
+     "value": "3개"
+    }
+   ],
+   "recent": "12-17 14:30 승인용 블로그 글(224520245837) 발행 후 파트너스 내 정보에 링크 화면 업로드·심사 요청 · 12-19 06:27 결과 메일 없음(클릭 1·구매 0·수익 ₩0) — 심사 대기",
+   "next": "최종 승인 결과 확인 · 승인 시 링크 수수료 활동 개시 (월 누계 1만원 이상 시 15일 정산 계좌 입력)",
+   "steps": [
+    {
+     "label": "쿠팡파트너스 가입·KMC 본인인증 (파트너스 ID AF8291156)",
+     "done": true
+    },
+    {
+     "label": "활동 채널 3개 등록 (블로그·인스타·유튜브)",
+     "done": true
+    },
+    {
+     "label": "승인용 블로그 글 발행·심사 요청 (12-17)",
+     "done": true
+    },
+    {
+     "label": "최종 승인",
+     "done": false
+    }
+   ],
+   "sources": [
+    "memory/topics/coupang-partners/TOPIC.md",
+    "side-hustle/coupang/README-2026-12-17.md"
    ]
   },
   {
@@ -412,7 +539,7 @@
      "value": "12-21 10:02"
     }
    ],
-   "recent": "12-20 10:01 자동 클레임 · Mentar E-ther 251.46 수령 · 잔액 729.84 E-ther",
+   "recent": "12-20 10:01 자동 클레임(누적 4회) · Mentar E-ther 251.46 수령 · 잔액 729.84 E-ther",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -434,6 +561,104 @@
    ]
   }
  ],
+ "routine_totals": {
+  "rows": [
+   {
+    "channel": "크몽",
+    "note": "전자책 1~3호 심사 중",
+    "applied": 3,
+    "pending": 3,
+    "done": 0,
+    "rejected": 0
+   },
+   {
+    "channel": "네이버 블로그",
+    "note": "매일 09:00 · 발행 6편",
+    "applied": 6,
+    "pending": 0,
+    "done": 6,
+    "rejected": 0
+   },
+   {
+    "channel": "어스2",
+    "note": "E-ther 클레임 4회 (12-17~12-20)",
+    "applied": 4,
+    "pending": 0,
+    "done": 4,
+    "rejected": 0
+   },
+   {
+    "channel": "Gumroad",
+    "note": "매일 14:00 · 8종 공개",
+    "applied": 8,
+    "pending": 0,
+    "done": 8,
+    "rejected": 0
+   },
+   {
+    "channel": "Amazon KDP",
+    "note": "매일 15:00 · 6종 심사 중",
+    "applied": 6,
+    "pending": 6,
+    "done": 0,
+    "rejected": 0
+   },
+   {
+    "channel": "LINE 스티커",
+    "note": "11세트 심사 중",
+    "applied": 11,
+    "pending": 11,
+    "done": 0,
+    "rejected": 0
+   },
+   {
+    "channel": "Adobe Stock",
+    "note": "일러스트 14장 심사 중",
+    "applied": 14,
+    "pending": 14,
+    "done": 0,
+    "rejected": 0
+   },
+   {
+    "channel": "Creative Fabrica",
+    "note": "스토어 개설 반려 · 큐레이션 기준 미충족",
+    "applied": 1,
+    "pending": 0,
+    "done": 0,
+    "rejected": 1
+   },
+   {
+    "channel": "쿠팡파트너스",
+    "note": "최종 승인 심사 중 (12-17 신청)",
+    "applied": 1,
+    "pending": 1,
+    "done": 0,
+    "rejected": 0
+   },
+   {
+    "channel": "유튜브",
+    "note": "사유실험실 · 12-21 1·2편 공개",
+    "applied": 2,
+    "pending": 0,
+    "done": 2,
+    "rejected": 0
+   },
+   {
+    "channel": "인스타그램",
+    "note": "3편 게시 · 일시 중지",
+    "applied": 3,
+    "pending": 0,
+    "done": 3,
+    "rejected": 0
+   }
+  ],
+  "total": {
+   "applied": 59,
+   "pending": 35,
+   "done": 23,
+   "rejected": 1
+  }
+ },
  "projects": [
   {
    "id": "bamsori",
@@ -998,11 +1223,18 @@
  ],
  "handoffs": [
   {
+   "title": "🛠️ 통합대시보드 4종 개편 (분리·쿠팡·누적표)",
+   "dir": "🛠️-통합대시보드-4종-개편-분리-쿠팡-누적표",
+   "state": "running",
+   "created": "2026-12-21T00:14:14.941581Z",
+   "finished": ""
+  },
+  {
    "title": "✍️ 12-21 네이버 블로그 초안 준비 및 대시보드 반영",
    "dir": "✍️-12-21-네이버-블로그-초안-준비-및-대시보드-반영",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-21T00:02:27.894574Z",
-   "finished": ""
+   "finished": "2026-12-21T00:10:03.011683Z"
   },
   {
    "title": "💳 Google Play 15% 서비스 수수료 프로그램 등록",
@@ -1038,13 +1270,6 @@
    "state": "done",
    "created": "2026-12-20T21:30:41.719907Z",
    "finished": "2026-12-20T21:39:29.432101Z"
-  },
-  {
-   "title": "☀️ 아침 스캔",
-   "dir": "☀️-아침-스캔-5",
-   "state": "done",
-   "created": "2026-12-20T21:28:40.785074Z",
-   "finished": "2026-12-20T21:31:40.510092Z"
   }
  ],
  "projects_meta": {
@@ -1503,8 +1728,8 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-21 09:07",
-  "generated_at_iso": "2026-12-21T09:07:57+09:00",
+  "generated_at": "2026-12-21 09:23",
+  "generated_at_iso": "2026-12-21T09:23:20+09:00",
   "next_update": "12-21 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
