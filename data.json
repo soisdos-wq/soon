@@ -536,10 +536,10 @@
     },
     {
      "label": "다음",
-     "value": "12-21 10:02"
+     "value": "12-22 10:04"
     }
    ],
-   "recent": "12-20 10:01 자동 클레임(누적 4회) · Mentar E-ther 251.46 수령 · 잔액 729.84 E-ther",
+   "recent": "12-21 10:02 자동 클레임(누적 5회) · Mentar E-ther 251.46 수령 · 잔액 729.84 E-ther",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -581,10 +581,10 @@
    },
    {
     "channel": "어스2",
-    "note": "E-ther 클레임 4회 (12-17~12-20)",
-    "applied": 4,
+    "note": "E-ther 클레임 5회 (12-17~12-20)",
+    "applied": 5,
     "pending": 0,
-    "done": 4,
+    "done": 5,
     "rejected": 0
    },
    {
@@ -653,9 +653,9 @@
    }
   ],
   "total": {
-   "applied": 59,
+   "applied": 60,
    "pending": 35,
-   "done": 23,
+   "done": 24,
    "rejected": 1
   }
  },
@@ -1111,17 +1111,6 @@
  },
  "schedules": [
   {
-   "dir": "🌍-어스2-매일-클레임",
-   "title": "🌍 어스2 매일 클레임",
-   "emoji": "🌍",
-   "name": "어스2 매일 클레임",
-   "cycle": "매일 10:00",
-   "next_run": "2026-12-21T01:02:00Z",
-   "last_run": "2026-12-20T01:01:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
    "dir": "🌐-외부-대시보드-1일-3회-업데이트",
    "title": "🌐 외부 대시보드 1일 3회 업데이트",
    "emoji": "🌐",
@@ -1199,6 +1188,17 @@
    "paused": false
   },
   {
+   "dir": "🌍-어스2-매일-클레임",
+   "title": "🌍 어스2 매일 클레임",
+   "emoji": "🌍",
+   "name": "어스2 매일 클레임",
+   "cycle": "매일 10:00",
+   "next_run": "2026-12-22T01:04:00Z",
+   "last_run": "2026-12-21T01:02:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
    "dir": "🎁-공공기관-퀴즈-당첨-확인",
    "title": "🎁 공공기관 퀴즈 당첨 확인",
    "emoji": "🎁",
@@ -1223,11 +1223,18 @@
  ],
  "handoffs": [
   {
+   "title": "🌍 12-21 어스2 매일 클레임",
+   "dir": "🌍-12-21-어스2-매일-클레임",
+   "state": "running",
+   "created": "2026-12-21T01:03:02.468220Z",
+   "finished": ""
+  },
+  {
    "title": "🛠️ 통합대시보드 4종 개편 (분리·쿠팡·누적표)",
    "dir": "🛠️-통합대시보드-4종-개편-분리-쿠팡-누적표",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-21T00:14:14.941581Z",
-   "finished": ""
+   "finished": "2026-12-21T00:25:49.626763Z"
   },
   {
    "title": "✍️ 12-21 네이버 블로그 초안 준비 및 대시보드 반영",
@@ -1263,13 +1270,6 @@
    "state": "done",
    "created": "2026-12-20T22:16:32.571761Z",
    "finished": "2026-12-20T22:16:56.237147Z"
-  },
-  {
-   "title": "🌐 통합대시보드 즉시 최신화 및 배포",
-   "dir": "🌐-통합대시보드-즉시-최신화-및-배포",
-   "state": "done",
-   "created": "2026-12-20T21:30:41.719907Z",
-   "finished": "2026-12-20T21:39:29.432101Z"
   }
  ],
  "projects_meta": {
@@ -1728,9 +1728,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-21 09:24",
-  "generated_at_iso": "2026-12-21T09:24:19+09:00",
-  "next_update": "12-21 10:00",
+  "generated_at": "2026-12-21 10:03",
+  "generated_at_iso": "2026-12-21T10:03:31+09:00",
+  "next_update": "12-21 16:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
