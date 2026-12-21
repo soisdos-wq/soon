@@ -23,24 +23,24 @@
    "name": "라인 스티커 매일 4종 등록 (정지 2 · 동작 2)",
    "subtitle": "매일 13:00 정지 2 · 17:00 동작 2 · LINE Creators Market",
    "status": {
-    "label": "심사 중 11세트",
+    "label": "심사 중 13세트",
     "tone": "waiting"
    },
    "metrics": [
     {
      "label": "심사 제출",
-     "value": "11세트"
+     "value": "13세트"
     },
     {
      "label": "유형",
-     "value": "정지 9 · 동작 2"
+     "value": "정지 9 · 동작 4"
     },
     {
      "label": "가격",
      "value": "1,900원+ / 동작 2,500원+"
     }
    ],
-   "recent": "12-21 4호(박찬유 님 비서) 신작 정지 2세트 심사 제출 — 누적 11세트 Waiting for Review · 12-19 1~5호 5세트 · 12-20 2호 4세트(정지 2·동작 2) · 12-21 4호 2세트(정지)",
+   "recent": "12-21 4호(박찬유 님 비서) 신작 정지 2세트 심사 제출 — 누적 13세트 Waiting for Review · 12-19 1~5호 5세트 · 12-20 2호 4세트(정지 2·동작 2) · 12-21 4호 2세트(정지)",
    "next": "심사 결과 확인 → 승인 시 자동 판매 개시(정지 1,900원+ · 동작 2,500원+) · 매일 13:00 정지 2세트 · 17:00 동작 2세트 신규 제출(2호 제작)",
    "steps": [
     {
@@ -286,13 +286,13 @@
    "name": "Amazon KDP 매일 2권 도서 등록",
    "subtitle": "매일 15:00 · Kindle·Paperback",
    "status": {
-    "label": "심사 중 6종",
+    "label": "심사 중 8종",
     "tone": "waiting"
    },
    "metrics": [
     {
      "label": "심사 중",
-     "value": "6종"
+     "value": "8종"
     },
     {
      "label": "등록 완료",
@@ -303,15 +303,15 @@
      "value": "$9.99"
     }
    ],
-   "recent": "Amazon KDP 6종 심사 중(In review) — 12-20 신규: #5 Cozy Botanical & Greenhouse Paperback $9.99 · #6 The Hiring Interview Playbook Kindle eBook $9.99",
-   "next": "매일 15:00 신규 2권 등록 · KDP 1~6호 심사 결과 확인",
+   "recent": "Amazon KDP 8종 심사 중(In review) — 12-21 신규: #7 Cozy Cat & Bookshop Paperback $9.99 · #8 The Personal Budget, Debt & Subscription Reset Playbook Kindle eBook $9.99",
+   "next": "매일 15:00 신규 2권 등록 · KDP 1~8호 심사 결과 확인",
    "steps": [
     {
      "label": "Amazon KDP 계정·정산·세금(W-8BEN) 등록",
      "done": true
     },
     {
-     "label": "Amazon KDP 1~6호 제출 — 심사 중(In review)",
+     "label": "Amazon KDP 1~8호 제출 — 심사 중(In review)",
      "done": true
     },
     {
@@ -491,7 +491,7 @@
      "value": "0건"
     }
    ],
-   "recent": "12-19 18:02 확인 · 1~3호(#930814·#931083·#931072) 심사 중 (승인 대기)",
+   "recent": "12-21 18:03 확인 · 1~3호(#930814·#931083·#931072) 심사 중 (승인 대기)",
    "next": "승인 시 2권씩 추가 제작·제출 (심사 중에는 매일 18:00 확인)",
    "steps": [
     {
@@ -597,17 +597,17 @@
    },
    {
     "channel": "Amazon KDP",
-    "note": "매일 15:00 · 6종 심사 중",
-    "applied": 6,
-    "pending": 6,
+    "note": "매일 15:00 · 8종 심사 중",
+    "applied": 8,
+    "pending": 8,
     "done": 0,
     "rejected": 0
    },
    {
     "channel": "LINE 스티커",
-    "note": "11세트 심사 중",
-    "applied": 11,
-    "pending": 11,
+    "note": "13세트 심사 중",
+    "applied": 13,
+    "pending": 13,
     "done": 0,
     "rejected": 0
    },
@@ -653,8 +653,8 @@
    }
   ],
   "total": {
-   "applied": 62,
-   "pending": 35,
+   "applied": 66,
+   "pending": 39,
    "done": 26,
    "rejected": 1
   }
@@ -1116,41 +1116,8 @@
    "emoji": "🌐",
    "name": "외부 대시보드 1일 3회 업데이트",
    "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-21T07:02:00Z",
-   "last_run": "2026-12-21T01:02:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🟢-line-스티커-매일-1건-등록",
-   "title": "🟢 LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
-   "emoji": "🟢",
-   "name": "LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
-   "cycle": "매일 13:00 · 매일 17:00",
-   "next_run": "2026-12-21T08:02:00Z",
-   "last_run": "2026-12-21T04:02:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🛒-크몽-상품-승인-상태-확인",
-   "title": "🛒 크몽 상품 승인 상태 확인",
-   "emoji": "🛒",
-   "name": "크몽 상품 승인 상태 확인",
-   "cycle": "매일 18:00",
-   "next_run": "2026-12-21T09:02:00Z",
-   "last_run": "2026-12-20T09:01:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "📊-부업·앱-일일-성과-보고",
-   "title": "📊 부업·앱 일일 성과 보고",
-   "emoji": "📊",
-   "name": "부업·앱 일일 성과 보고",
-   "cycle": "매일 21:00",
-   "next_run": "2026-12-21T12:02:00Z",
-   "last_run": "2026-12-20T12:01:00Z",
+   "next_run": "2026-12-21T13:02:00Z",
+   "last_run": "2026-12-21T07:02:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1177,6 +1144,17 @@
    "paused": false
   },
   {
+   "dir": "🟢-line-스티커-매일-1건-등록",
+   "title": "🟢 LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
+   "emoji": "🟢",
+   "name": "LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
+   "cycle": "매일 13:00 · 매일 17:00",
+   "next_run": "2026-12-22T04:04:00Z",
+   "last_run": "2026-12-21T08:02:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
    "dir": "🌍-gumroad-매일-신규-상품-등록",
    "title": "🌍 Gumroad 매일 신규 상품 등록",
    "emoji": "🌍",
@@ -1195,6 +1173,28 @@
    "cycle": "매일 15:00",
    "next_run": "2026-12-22T06:04:00Z",
    "last_run": "2026-12-21T06:02:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🛒-크몽-상품-승인-상태-확인",
+   "title": "🛒 크몽 상품 승인 상태 확인",
+   "emoji": "🛒",
+   "name": "크몽 상품 승인 상태 확인",
+   "cycle": "매일 18:00",
+   "next_run": "2026-12-22T09:04:00Z",
+   "last_run": "2026-12-21T09:02:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "📊-부업·앱-일일-성과-보고",
+   "title": "📊 부업·앱 일일 성과 보고",
+   "emoji": "📊",
+   "name": "부업·앱 일일 성과 보고",
+   "cycle": "매일 21:00",
+   "next_run": "2026-12-22T12:04:00Z",
+   "last_run": "2026-12-21T12:02:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1223,53 +1223,53 @@
  ],
  "handoffs": [
   {
-   "title": "🟢 12-21 LINE 동작 2세트 심사 제출",
-   "dir": "🟢-12-21-line-동작-2세트-심사-제출",
+   "title": "📺 사유실험실 4편(존재하지 않는다) 유튜브 업로드",
+   "dir": "📺-사유실험실-4편-존재하지-않는다-유튜브-업로드",
    "state": "running",
-   "created": "2026-12-21T06:55:35.062170Z",
+   "created": "2026-12-21T12:55:23.764592Z",
    "finished": ""
   },
   {
-   "title": "📚 12-21 Amazon KDP 7·8호 제작·등록",
-   "dir": "📚-12-21-amazon-kdp-7-8호-제작-등록",
+   "title": "🎨 미리캔버스 정산 정보 완료",
+   "dir": "🎨-미리캔버스-정산-정보-완료",
    "state": "running",
-   "created": "2026-12-21T06:55:37.955509Z",
+   "created": "2026-12-21T12:56:52.749681Z",
    "finished": ""
   },
   {
-   "title": "🌍 12-21 Gumroad 2호 마저 공개",
-   "dir": "🌍-12-21-gumroad-2호-마저-공개",
+   "title": "🎨 미리캔버스 기여자 계정 세팅",
+   "dir": "🎨-미리캔버스-기여자-계정-세팅",
    "state": "done",
-   "created": "2026-12-21T06:55:36.654647Z",
-   "finished": "2026-12-21T07:01:18.536446Z"
+   "created": "2026-12-21T12:29:19.809458Z",
+   "finished": "2026-12-21T12:55:12.056088Z"
   },
   {
-   "title": "🌍 12-21 Gumroad 신규 상품 2종 제작·게시",
-   "dir": "🌍-12-21-gumroad-신규-상품-2종-제작-게시",
+   "title": "📸 Freepik 기여자 계정 세팅",
+   "dir": "📸-freepik-기여자-계정-세팅",
    "state": "done",
-   "created": "2026-12-21T05:03:22.205580Z",
-   "finished": "2026-12-21T06:04:32.552665Z"
+   "created": "2026-12-21T12:23:34.614094Z",
+   "finished": "2026-12-21T12:28:42.441130Z"
   },
   {
-   "title": "🏢 Play Console 사업자등록번호(102-16-22392) 등록·제출",
-   "dir": "🏢-play-console-사업자등록번호-102-16-22392-등록-제",
+   "title": "📺 사유실험실 3편(인공지능 자아) 유튜브 업로드",
+   "dir": "📺-사유실험실-3편-인공지능-자아-유튜브-업로드",
    "state": "done",
-   "created": "2026-12-21T01:29:34.217416Z",
-   "finished": "2026-12-21T02:05:32.944456Z"
+   "created": "2026-12-21T11:54:31.762980Z",
+   "finished": "2026-12-21T12:07:53.013289Z"
   },
   {
-   "title": "🧩 직소 퍼즐 v5.0.0 출시용 병합·AAB·Play 업로드",
-   "dir": "🧩-직소-퍼즐-v5-0-0-출시용-병합-aab-play-업로드",
+   "title": "📦 Gumroad 2호 클립아트 4팩 ($5) 게시",
+   "dir": "📦-gumroad-2호-클립아트-4팩-5-게시",
    "state": "done",
-   "created": "2026-12-21T01:27:04.161780Z",
-   "finished": "2026-12-21T01:48:48.505544Z"
+   "created": "2026-12-21T11:22:17.995454Z",
+   "finished": "2026-12-21T11:46:06.448179Z"
   },
   {
-   "title": "🌍 12-21 어스2 매일 클레임",
-   "dir": "🌍-12-21-어스2-매일-클레임",
+   "title": "💚 네이버 OGQ 마켓 2호 스티커 4세트 등록",
+   "dir": "💚-네이버-ogq-마켓-2호-스티커-4세트-등록",
    "state": "done",
-   "created": "2026-12-21T01:03:02.468220Z",
-   "finished": "2026-12-21T01:12:43.435607Z"
+   "created": "2026-12-21T11:01:09.954534Z",
+   "finished": "2026-12-21T11:22:02.722674Z"
   }
  ],
  "projects_meta": {
@@ -1728,9 +1728,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-21 16:03",
-  "generated_at_iso": "2026-12-21T16:03:35+09:00",
-  "next_update": "12-21 22:00",
+  "generated_at": "2026-12-21 22:02",
+  "generated_at_iso": "2026-12-21T22:02:23+09:00",
+  "next_update": "12-22 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
