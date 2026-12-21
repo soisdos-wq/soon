@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <title>솔라브릿지 관리자</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- ================= 로그인 화면 ================= -->
+  <section id="login-view" class="login-view">
+    <div class="login-card">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">☀️</div>
+        <div>
+          <h1>솔라브릿지 관리자</h1>
+          <p>운영 중 태양광발전소 직거래 플랫폼 · 관리자 웹</p>
+        </div>
+      </div>
+      <form id="login-form" class="login-form" autocomplete="on" novalidate>
+        <label for="login-email">관리자 이메일</label>
+        <input id="login-email" name="email" type="email" inputmode="email" placeholder="admin@solarbridge.co.kr" autocomplete="username" required />
+        <label for="login-password">비밀번호</label>
+        <input id="login-password" name="password" type="password" placeholder="비밀번호" autocomplete="current-password" required />
+        <div id="login-error" class="form-error hidden" role="alert"></div>
+        <button id="login-submit" type="submit" class="btn btn-primary btn-block">관리자로 로그인</button>
+      </form>
+      <p class="login-note">
+        Supabase Auth 계정 중 <code>profiles.role = 'admin'</code> 인 계정만 로그인할 수 있습니다.<br />
+        서류 검토 · 신고 처리 · 회원/포인트 · 매물 관리는 모두 <code>admin-actions</code> Edge Function 을 통해 처리됩니다.
+      </p>
+      <div id="config-missing" class="config-missing hidden">
+        <strong>설정 파일이 필요합니다.</strong><br />
+        <code>admin-web/dist/config.js</code> 에 <code>SUPABASE_URL</code> · <code>SUPABASE_ANON_KEY</code> 를 넣고 다시 배포해 주세요.
+        (<code>admin-web/.env.example</code> / <code>README.md</code> 참고)
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 관리자 셸 ================= -->
+  <section id="app-view" class="app-view hidden">
+    <header class="topbar">
+      <div class="topbar-brand">
+        <div class="brand-mark small" aria-hidden="true">☀️</div>
+        <div>
+          <strong>솔라브릿지 관리자</strong>
+          <span class="topbar-sub">SolarBridge Admin</span>
+        </div>
+      </div>
+      <div class="topbar-user">
+        <span id="me-label" class="me-label"></span>
+        <button id="logout-btn" class="btn btn-soft btn-small" type="button">로그아웃</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="overview" class="stats" aria-label="현황 요약"></section>
+
+      <nav id="tabs" class="tabs" role="tablist" aria-label="관리 메뉴"></nav>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <h2 id="panel-title">서류 검토</h2>
+            <p id="panel-desc" class="panel-desc"></p>
+          </div>
+          <button id="refresh-btn" class="btn btn-soft btn-small" type="button">↻ 새로고침</button>
+        </div>
+        <div id="panel-toolbar" class="toolbar"></div>
+        <div id="panel-content" class="panel-content">
+          <div class="loading">불러오는 중…</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">솔라브릿지 운영 관리자 · 데이터는 Supabase(<code>admin-actions</code>)에서 실시간 조회됩니다.</footer>
+  </section>
+
+  <!-- ================= 모달 ================= -->
+  <div id="modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modal-title"></h3>
+        <button id="modal-close" class="icon-btn" type="button" aria-label="닫기">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-error" class="form-error hidden" role="alert"></div>
+      <div id="modal-actions" class="modal-actions"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./config.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 2
+  "running": 1
  },
  "routine": [
   {
@@ -1403,18 +1403,18 @@
  ],
  "handoffs": [
   {
-   "title": "🛠️ 통합대시보드 정기 채널 3종 추가·최신화",
-   "dir": "🛠️-통합대시보드-정기-채널-3종-추가-최신화",
-   "state": "running",
-   "created": "2026-12-21T21:00:04.901699Z",
-   "finished": ""
-  },
-  {
    "title": "📺 사유실험실 5편(우주 시뮬레이션) 유튜브 업로드",
    "dir": "📺-사유실험실-5편-우주-시뮬레이션-유튜브-업로드",
    "state": "running",
    "created": "2026-12-21T21:01:02.434452Z",
    "finished": ""
+  },
+  {
+   "title": "🛠️ 통합대시보드 정기 채널 3종 추가·최신화",
+   "dir": "🛠️-통합대시보드-정기-채널-3종-추가-최신화",
+   "state": "done",
+   "created": "2026-12-21T21:00:04.901699Z",
+   "finished": "2026-12-21T21:08:15.478623Z"
   },
   {
    "title": "🎨 미리캔버스 1차 24종 업로드·심사 제출",
@@ -1908,8 +1908,8 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-22 06:04",
-  "generated_at_iso": "2026-12-22T06:04:48+09:00",
+  "generated_at": "2026-12-22 06:08",
+  "generated_at_iso": "2026-12-22T06:08:42+09:00",
   "next_update": "12-22 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
