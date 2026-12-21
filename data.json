@@ -23,24 +23,24 @@
    "name": "라인 스티커 매일 4종 등록 (정지 2 · 동작 2)",
    "subtitle": "매일 13:00 정지 2 · 17:00 동작 2 · LINE Creators Market",
    "status": {
-    "label": "심사 중 9세트",
+    "label": "심사 중 11세트",
     "tone": "waiting"
    },
    "metrics": [
     {
      "label": "심사 제출",
-     "value": "9세트"
+     "value": "11세트"
     },
     {
      "label": "유형",
-     "value": "정지 7 · 동작 2"
+     "value": "정지 9 · 동작 2"
     },
     {
      "label": "가격",
      "value": "1,900원+ / 동작 2,500원+"
     }
    ],
-   "recent": "12-20 2호(박승천 님 비서) 신작 4세트 심사 제출 — 누적 9세트 Waiting for Review · 12-19 1~5호 5세트 · 12-20 4세트(정지 2: 크리스마스·회사생활 / 동작 2: 코인·주식)",
+   "recent": "12-20 2호(박승천 님 비서) 신작 4세트 심사 제출 — 누적 11세트 Waiting for Review · 12-19 1~5호 5세트 · 12-20 4세트(정지 2: 크리스마스·회사생활 / 동작 2: 코인·주식)",
    "next": "심사 결과 확인 → 승인 시 자동 판매 개시(정지 1,900원+ · 동작 2,500원+) · 매일 13:00 정지 2세트 · 17:00 동작 2세트 신규 제출(2호 제작)",
    "steps": [
     {
@@ -300,11 +300,11 @@
     },
     {
      "label": "스티커",
-     "value": "9세트 준비"
+     "value": "11세트 준비"
     }
    ],
    "recent": "12-19 Adobe Stock 일러스트 14장 심사 제출(In review) · Member ID 213820697 · PayPal 연결(soisdos@naver.com) · W-8BEN Validated · Creative Fabrica 「Soonseo Studio」 스토어 개설 신청 반려(12-19 07:36 · 큐레이션 기준 미충족, Account #31708142) — 재신청 여부 결정 대기",
-   "next": "Adobe Stock 심사 결과 확인(최대 8주) · Creative Fabrica 영어 폰트·템플릿·그래픽 포트폴리오로 재신청할지 사용자 결정 대기 · 스티커 9세트 업로드",
+   "next": "Adobe Stock 심사 결과 확인(최대 8주) · Creative Fabrica 영어 폰트·템플릿·그래픽 포트폴리오로 재신청할지 사용자 결정 대기 · 스티커 11세트 업로드",
    "steps": [
     {
      "label": "Adobe Stock Contributor 가입·이메일·SMS 인증",
@@ -331,7 +331,7 @@
      "done": false
     },
     {
-     "label": "Creative Fabrica 스티커 9세트 업로드",
+     "label": "Creative Fabrica 스티커 11세트 업로드",
      "done": false
     }
    ],
@@ -886,17 +886,6 @@
  },
  "schedules": [
   {
-   "dir": "✍️-네이버-블로그-매일-초안-준비",
-   "title": "✍️ 네이버 블로그 매일 초안 준비",
-   "emoji": "✍️",
-   "name": "네이버 블로그 매일 초안 준비",
-   "cycle": "매일 09:00",
-   "next_run": "2026-12-21T00:02:00Z",
-   "last_run": "2026-12-20T00:01:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
    "dir": "🌍-어스2-매일-클레임",
    "title": "🌍 어스2 매일 클레임",
    "emoji": "🌍",
@@ -974,6 +963,17 @@
    "paused": false
   },
   {
+   "dir": "✍️-네이버-블로그-매일-초안-준비",
+   "title": "✍️ 네이버 블로그 매일 초안 준비",
+   "emoji": "✍️",
+   "name": "네이버 블로그 매일 초안 준비",
+   "cycle": "매일 09:00",
+   "next_run": "2026-12-22T00:04:00Z",
+   "last_run": "2026-12-21T00:02:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
    "dir": "🎁-공공기관-퀴즈-당첨-확인",
    "title": "🎁 공공기관 퀴즈 당첨 확인",
    "emoji": "🎁",
@@ -998,11 +998,46 @@
  ],
  "handoffs": [
   {
+   "title": "✍️ 12-21 네이버 블로그 초안 준비 및 대시보드 반영",
+   "dir": "✍️-12-21-네이버-블로그-초안-준비-및-대시보드-반영",
+   "state": "running",
+   "created": "2026-12-21T00:02:27.894574Z",
+   "finished": ""
+  },
+  {
+   "title": "💳 Google Play 15% 서비스 수수료 프로그램 등록",
+   "dir": "💳-google-play-15-서비스-수수료-프로그램-등록",
+   "state": "done",
+   "created": "2026-12-20T23:16:03.520604Z",
+   "finished": "2026-12-20T23:21:05.031824Z"
+  },
+  {
+   "title": "💳 Google Play 정산 계좌(8537) 소액 입금 인증",
+   "dir": "💳-google-play-정산-계좌-8537-소액-입금-인증",
+   "state": "done",
+   "created": "2026-12-20T22:59:24.069488Z",
+   "finished": "2026-12-20T23:15:02.244168Z"
+  },
+  {
+   "title": "🟢 12-21 LINE 정지 2세트 오타수정·심사제출",
+   "dir": "🟢-12-21-line-정지-2세트-오타수정-심사제출",
+   "state": "done",
+   "created": "2026-12-20T22:09:49.309083Z",
+   "finished": "2026-12-20T22:25:09.137953Z"
+  },
+  {
+   "title": "🔑 솔라브릿지 Supabase 결제 시크릿 등록",
+   "dir": "🔑-솔라브릿지-supabase-결제-시크릿-등록",
+   "state": "done",
+   "created": "2026-12-20T22:16:32.571761Z",
+   "finished": "2026-12-20T22:16:56.237147Z"
+  },
+  {
    "title": "🌐 통합대시보드 즉시 최신화 및 배포",
    "dir": "🌐-통합대시보드-즉시-최신화-및-배포",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-20T21:30:41.719907Z",
-   "finished": ""
+   "finished": "2026-12-20T21:39:29.432101Z"
   },
   {
    "title": "☀️ 아침 스캔",
@@ -1010,41 +1045,6 @@
    "state": "done",
    "created": "2026-12-20T21:28:40.785074Z",
    "finished": "2026-12-20T21:31:40.510092Z"
-  },
-  {
-   "title": "🔑 솔라브릿지 실서버 연동 키 발급",
-   "dir": "🔑-솔라브릿지-실서버-연동-키-발급",
-   "state": "done",
-   "created": "2026-12-20T20:09:00.495953Z",
-   "finished": "2026-12-20T21:24:02.272831Z"
-  },
-  {
-   "title": "📺 유튜브 1편 업로드 (신이란 무엇인가?)",
-   "dir": "📺-유튜브-1편-업로드-신이란-무엇인가",
-   "state": "done",
-   "created": "2026-12-20T20:25:38.161170Z",
-   "finished": "2026-12-20T21:12:35.319805Z"
-  },
-  {
-   "title": "🎬 유튜브 기존 영상·쇼츠 비공개 전환 및 채널 현황 점검",
-   "dir": "🎬-유튜브-기존-영상-쇼츠-비공개-전환-및-채널-현황-점검",
-   "state": "done",
-   "created": "2026-12-20T20:08:36.472512Z",
-   "finished": "2026-12-20T20:16:26.388892Z"
-  },
-  {
-   "title": "☀️ 솔라브릿지 Play Console 1단계 세팅·AAB 빌드",
-   "dir": "☀️-솔라브릿지-play-console-1단계-세팅-aab-빌드",
-   "state": "done",
-   "created": "2026-12-20T06:20:53.308684Z",
-   "finished": "2026-12-20T07:17:36.848430Z"
-  },
-  {
-   "title": "🛠️ 통합대시보드 미니앱 64KB 초과 수정",
-   "dir": "🛠️-통합대시보드-미니앱-64kb-초과-수정",
-   "state": "done",
-   "created": "2026-12-20T07:01:59.940759Z",
-   "finished": "2026-12-20T07:04:15.763253Z"
   }
  ],
  "projects_meta": {
@@ -1099,6 +1099,65 @@
  },
  "blog_posts": [
   {
+   "id": "2026-12-21-quote",
+   "date": "2026-12-21",
+   "order": 6,
+   "title": "견적서 자동화, 입력 1줄로 거래명세서와 미수금까지 3분에 끝난다는데?",
+   "category": "엑셀 자동화 > 매크로·서식",
+   "tags": [
+    "#견적서자동화",
+    "#견적서양식",
+    "#거래명세서",
+    "#미수금관리",
+    "#엑셀자동화",
+    "#업무자동화",
+    "#소상공인"
+   ],
+   "chars": 978,
+   "status": "미발행",
+   "status_tone": "waiting",
+   "published_url": "",
+   "published_at": "",
+   "memo": "2026-12-21 초안 · 대시보드 반영 완료 (사용자 직접 발행 대기)",
+   "source": "side-hustle/ai-automation/drafts/2026-12-21-marked.txt",
+   "headings": [
+    "견적서 자동화, 왜 매번 다시 만드나",
+    "시트 9개, 입력은 한 곳이면 된다",
+    "견적서와 거래명세서를 함께 뽑는 법",
+    "미수금까지 잡는 3가지 장치",
+    "키트는 크몽에 준비 중이다"
+   ],
+   "images": [
+    {
+     "file": "post6_thumb.png",
+     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-21-quote/post6_thumb.png",
+     "preview": "blog-assets/2026-12-21-quote/post6_thumb.png",
+     "rel": "side-hustle/ai-automation/blog-images/2026-12-21/post6_thumb.png",
+     "alt": "견적서 자동화 대표 이미지",
+     "role": "대표",
+     "after": "네이버 관련 검색어에는 거래명세서, 견적서 양식, 견적서 엑셀, 발주서가 붙어 있다.",
+     "w": 1200,
+     "h": 630,
+     "bytes": 72359
+    },
+    {
+     "file": "post6_flow.png",
+     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-21-quote/post6_flow.png",
+     "preview": "blog-assets/2026-12-21-quote/post6_flow.png",
+     "rel": "side-hustle/ai-automation/blog-images/2026-12-21/post6_flow.png",
+     "alt": "견적서 자동화 3단계와 시트 9개 구성",
+     "role": "",
+     "after": "작성중이거나 실패한 견적은 빠지니 숫자가 부풀지 않는다.",
+     "w": 1240,
+     "h": 880,
+     "bytes": 105410
+    }
+   ],
+   "html_title": "<h1 style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 24px; font-weight: 700; line-height: 1.45; color: #1f2328; margin: 0 0 24px;\">견적서 자동화, 입력 1줄로 거래명세서와 미수금까지 3분에 끝난다는데?</h1>",
+   "html_body": "<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #666666; margin: 0 0 18px;\">작성자 : 인생어울림</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">견적서 자동화, 왜 매번 다시 만드나</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에서 <span style=\"background-color: #fff8b2; color: #1f2328;\">견적서 자동화</span>를 검색하면 전자책과 템플릿이 <span style=\"background-color: #fff8b2; color: #1f2328;\">85건</span> 나온다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">상위 <span style=\"background-color: #fff8b2; color: #1f2328;\">40개</span> 중 리뷰가 달린 상품은 <span style=\"background-color: #fff8b2; color: #1f2328;\">2개</span>, 가격 중앙값은 <span style=\"background-color: #fff8b2; color: #1f2328;\">1만 5,000원</span>이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">2026년 12월 16일</span>에 직접 조회한 숫자다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">작은 시장이라 경쟁은 얕지만, 검색하는 사람은 당장 쓸 양식을 찾고 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">네이버 관련 검색어에는 거래명세서, 견적서 양식, 견적서 엑셀, 발주서가 붙어 있다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-21-quote/post6_thumb.png\" alt=\"견적서 자동화 대표 이미지\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">시트 9개, 입력은 한 곳이면 된다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">견적서를 매번 새로 만들면 품목과 수량, 단가를 세 번쯤 적게 된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">한 번 적은 값이 견적서와 거래명세서에 저절로 들어가게 만들면 끝난다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">템플릿은 <span style=\"background-color: #fff8b2; color: #1f2328;\">시트 9개</span>로 나뉜다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">견적입력</span> 한 곳에 견적번호, 거래처코드, 품목코드, 수량을 적는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">노란색 칸만 채우면 나머지 칸은 수식이 계산한다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">견적서와 거래명세서를 함께 뽑는 법</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">견적서 시트의 <span style=\"background-color: #fff8b2; color: #1f2328;\">B5</span> 칸에서 견적번호를 고르면 된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">품목, 금액, 합계, 거래처 정보가 자동으로 채워진다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">인쇄는 <span style=\"background-color: #fff8b2; color: #1f2328;\">A4 세로 1장</span>으로 맞춰져 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">같은 견적번호를 여러 줄 반복하면 한 장의 견적서로 묶인다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">거래명세서도 같은 견적번호를 고르면 세액과 합계까지 나온다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">미수금까지 잡는 3가지 장치</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">입금이 들어오면 수금입력 시트에 날짜, 거래처코드, 입금액만 적는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">미수금현황은 거래처별 청구액, 입금액, 미수금, 수금률을 자동으로 계산한다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">미수금이 남은 거래처는 <span style=\"background-color: #fff8b2; color: #1f2328;\">빨간색</span>으로 표시된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">상태가 <span style=\"background-color: #fff8b2; color: #1f2328;\">수주</span>나 <span style=\"background-color: #fff8b2; color: #1f2328;\">발송</span>인 견적만 청구 대상에 들어간다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">작성중이거나 실패한 견적은 빠지니 숫자가 부풀지 않는다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-21-quote/post6_flow.png\" alt=\"견적서 자동화 3단계와 시트 9개 구성\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">키트는 크몽에 준비 중이다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이 템플릿은 경리/총무 엑셀 반복업무 삭제 키트에 들어 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">엑셀 <span style=\"background-color: #fff8b2; color: #1f2328;\">5종</span>과 <span style=\"background-color: #fff8b2; color: #1f2328;\">65쪽</span> PDF, 복붙 프롬프트 <span style=\"background-color: #fff8b2; color: #1f2328;\">60선</span>을 묶었다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">키트 전체 수식 <span style=\"background-color: #fff8b2; color: #1f2328;\">6,369개</span>를 재계산해 오류 <span style=\"background-color: #fff8b2; color: #1f2328;\">0건</span>을 확인했다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에 올려 심사를 기다리고 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽 전문가 페이지에서 다른 상품도 볼 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://kmong.com/@고개든육개장6850\" style=\"color: #1a6fd4; text-decoration: underline;\">https://kmong.com/@고개든육개장6850</a></p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://blog.naver.com/soisdos/224523723679\" style=\"color: #1a6fd4; text-decoration: underline;\">https://blog.naver.com/soisdos/224523723679</a></p>",
+   "plain_body": "작성자 : 인생어울림\n\n\n견적서 자동화, 왜 매번 다시 만드나\n\n크몽에서 견적서 자동화를 검색하면 전자책과 템플릿이 85건 나온다.\n\n상위 40개 중 리뷰가 달린 상품은 2개, 가격 중앙값은 1만 5,000원이다.\n\n2026년 12월 16일에 직접 조회한 숫자다.\n\n작은 시장이라 경쟁은 얕지만, 검색하는 사람은 당장 쓸 양식을 찾고 있다.\n\n네이버 관련 검색어에는 거래명세서, 견적서 양식, 견적서 엑셀, 발주서가 붙어 있다.\n\n\n시트 9개, 입력은 한 곳이면 된다\n\n견적서를 매번 새로 만들면 품목과 수량, 단가를 세 번쯤 적게 된다.\n\n한 번 적은 값이 견적서와 거래명세서에 저절로 들어가게 만들면 끝난다.\n\n템플릿은 시트 9개로 나뉜다.\n\n견적입력 한 곳에 견적번호, 거래처코드, 품목코드, 수량을 적는다.\n\n노란색 칸만 채우면 나머지 칸은 수식이 계산한다.\n\n\n견적서와 거래명세서를 함께 뽑는 법\n\n견적서 시트의 B5 칸에서 견적번호를 고르면 된다.\n\n품목, 금액, 합계, 거래처 정보가 자동으로 채워진다.\n\n인쇄는 A4 세로 1장으로 맞춰져 있다.\n\n같은 견적번호를 여러 줄 반복하면 한 장의 견적서로 묶인다.\n\n거래명세서도 같은 견적번호를 고르면 세액과 합계까지 나온다.\n\n\n미수금까지 잡는 3가지 장치\n\n입금이 들어오면 수금입력 시트에 날짜, 거래처코드, 입금액만 적는다.\n\n미수금현황은 거래처별 청구액, 입금액, 미수금, 수금률을 자동으로 계산한다.\n\n미수금이 남은 거래처는 빨간색으로 표시된다.\n\n상태가 수주나 발송인 견적만 청구 대상에 들어간다.\n\n작성중이거나 실패한 견적은 빠지니 숫자가 부풀지 않는다.\n\n\n키트는 크몽에 준비 중이다\n\n이 템플릿은 경리/총무 엑셀 반복업무 삭제 키트에 들어 있다.\n\n엑셀 5종과 65쪽 PDF, 복붙 프롬프트 60선을 묶었다.\n\n키트 전체 수식 6,369개를 재계산해 오류 0건을 확인했다.\n\n크몽에 올려 심사를 기다리고 있다.\n\n크몽 전문가 페이지에서 다른 상품도 볼 수 있다.\n\nhttps://kmong.com/@고개든육개장6850\n\nhttps://blog.naver.com/soisdos/224523723679"
+  },
+  {
    "id": "2026-12-20-meeting",
    "date": "2026-12-20",
    "order": 5,
@@ -1114,11 +1173,11 @@
     "#업무자동화"
    ],
    "chars": 969,
-   "status": "미발행",
-   "status_tone": "waiting",
-   "published_url": "",
-   "published_at": "",
-   "memo": "2026-12-20 초안 · 대시보드 반영 완료 (사용자 직접 발행 대기)",
+   "status": "발행 완료",
+   "status_tone": "done",
+   "published_url": "https://blog.naver.com/soisdos/224523723679",
+   "published_at": "2026-12-20",
+   "memo": "2026-12-20 초안 · 공개 블로그 발행 확인 (2026-12-20 11:54)",
    "source": "side-hustle/ai-automation/drafts/2026-12-20-marked.txt",
    "headings": [
     "회의록 자동 정리, 왜 20분이 걸리나",
@@ -1173,11 +1232,11 @@
     "#오피스실무"
    ],
    "chars": 951,
-   "status": "미발행",
-   "status_tone": "waiting",
-   "published_url": "",
+   "status": "발행 완료",
+   "status_tone": "done",
+   "published_url": "https://blog.naver.com/soisdos/224521265875",
    "published_at": "",
-   "memo": "2026-12-19 초안 · 임시저장 미완료 (네이버 로그인 차단)",
+   "memo": "2026-12-19 초안 · 기존 12-18 글(224521265875)을 이 원고로 교체해 공개된 것으로 확인 (이미지 post4 3장)",
    "source": "side-hustle/ai-automation/drafts/2026-12-19-marked.txt",
    "headings": [
     "엑셀 자동화 템플릿, 왜 돈 주고 살까",
@@ -1248,7 +1307,7 @@
    "status_tone": "run",
    "published_url": "https://blog.naver.com/soisdos/224521265875",
    "published_at": "2026-12-18",
-   "memo": "12-18 발행 글의 새 규칙 대체 원고 · 라이브 미적용 (네이버 로그인 차단)",
+   "memo": "12-18 발행 글의 새 규칙 대체 원고 · 라이브 미적용 (224521265875 링크는 12-19 엑셀 자동화 템플릿 원고로 교체됨)",
    "source": "handoffs/✍️-네이버-블로그-12-17-18-글-3편-규칙-수정/revised/03_챗GPT프롬프트_marked.txt",
    "headings": [
     "보고서 써줘가 뻔한 답을 내는 이유",
@@ -1444,8 +1503,8 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-21 06:37",
-  "generated_at_iso": "2026-12-21T06:37:02+09:00",
+  "generated_at": "2026-12-21 09:07",
+  "generated_at_iso": "2026-12-21T09:07:57+09:00",
   "next_update": "12-21 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
