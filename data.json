@@ -9,12 +9,12 @@
   "revenue": 0,
   "expense": 35000,
   "net": -35000,
-  "routine": 14,
-  "routine_live": 3,
+  "routine": 15,
+  "routine_live": 4,
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 3
+  "running": 1
  },
  "routine": [
   {
@@ -22,14 +22,16 @@
    "emoji": "🟢",
    "name": "라인 스티커 매일 4종 등록 (정지 2 · 동작 2)",
    "subtitle": "매일 13:00 정지 2 · 17:00 동작 2 · LINE Creators Market",
+   "owner": "4호 · 1호",
+   "owner_role": "4호 제작 · 1호 등록 (해외판 2호 지원)",
    "status": {
-    "label": "판매 6 · 심사 중 7",
+    "label": "판매 6 · 심사 중 25",
     "tone": "waiting"
    },
    "metrics": [
     {
      "label": "누적 제출",
-     "value": "13세트"
+     "value": "31세트"
     },
     {
      "label": "판매 중",
@@ -37,14 +39,14 @@
     },
     {
      "label": "심사 중",
-     "value": "7세트"
+     "value": "25세트"
     }
    ],
-   "recent": "12-22 05:40 확인 · 13세트 중 On Sale 6세트 · 심사 중 7세트(In Review 3 + Waiting 4) · 12-21 4호 신작 정지 2·동작 2세트 제출",
-   "next": "매일 13:00 정지 2세트 · 17:00 동작 2세트 신규 제출(4호) · 심사 7세트 승인 시 자동 판매 개시(정지 1,900원+ · 동작 2,500원+)",
+   "recent": "12-22 4호 정지 2세트 + 2호 해외 4개국어 16세트(정지 8·동작 8) 심사 제출 · 누적 31세트 중 On Sale 6세트 · 심사 중 25세트",
+   "next": "매일 13:00 정지 2세트 · 17:00 동작 2세트 신규 제출(4호) · 심사 25세트 승인 시 자동 판매 개시(정지 1,900원+ · 동작 2,500원+)",
    "steps": [
     {
-     "label": "누적 심사 제출 13세트 (12-19~12-21)",
+     "label": "누적 심사 제출 31세트 (12-19~12-22)",
      "done": true
     },
     {
@@ -52,7 +54,7 @@
      "done": true
     },
     {
-     "label": "심사 중 7세트 승인·판매 개시 (In Review 3 · Waiting 4)",
+     "label": "심사 중 25세트 승인·판매 개시",
      "done": false
     },
     {
@@ -75,6 +77,8 @@
    "emoji": "✍️",
    "name": "네이버 블로그 매일 1편 업뎃",
    "subtitle": "매일 09:00 · blog.naver.com/soisdos",
+   "owner": "1호 · 사용자",
+   "owner_role": "1호 원고·이미지 준비 → 사용자 복사 발행",
    "status": {
     "label": "로그인 차단 대응",
     "tone": "waiting"
@@ -130,27 +134,29 @@
    "id": "youtube",
    "emoji": "▶️",
    "name": "유튜브 사유실험실 과학·철학 영상",
-   "subtitle": "과학·철학 채널 · @sayu_lab_kr (구 종이아저씨)",
+   "subtitle": "과학·철학 채널 · @sayu_lab_kr · 매일 06:00·09:00",
+   "owner": "4호 · 1호",
+   "owner_role": "4호 제작 · 1호 업로드",
    "status": {
-    "label": "사유실험실 · 본편 4·쇼츠 4 공개",
+    "label": "사유실험실 · 본편 6·쇼츠 6 공개",
     "tone": "live"
    },
    "metrics": [
     {
      "label": "공개 영상",
-     "value": "본편 4 · 쇼츠 4"
+     "value": "본편 6 · 쇼츠 6"
+    },
+    {
+     "label": "다음 공개",
+     "value": "7편 12-23 06:00"
     },
     {
      "label": "구독자",
      "value": "546명"
-    },
-    {
-     "label": "채널",
-     "value": "사유실험실"
     }
    ],
-   "recent": "12-21 본편 1~4편 → 12-22 05:45 쇼츠 1~4편까지 모두 공개 완료 · 기존 영상 49·쇼츠 9 비공개 정리",
-   "next": "다음 과학·철학 영상 기획·제작 · 매일 쇼츠 자동 게시(일시 중지) 재개 여부 결정",
+   "recent": "12-22 1편 쇼츠·5·6편 본편+쇼츠 공개 → 본편 1~6편·쇼츠 1~6편 공개 · 7편 본편+쇼츠 12-23 06:00 예약 · 기존 영상 49·쇼츠 9 비공개 정리",
+   "next": "12-23 06:00 7편 「빛은 입자일까? 파동일까?」 본편·쇼츠 예약 공개(고정 댓글·관련 영상 연결) → 8편 기획·제작(4호) · 매일 쇼츠 자동 게시(일시 중지) 재개 여부 결정",
    "steps": [
     {
      "label": "기존 영상 49·쇼츠 9·재생목록 5 비공개 전환",
@@ -161,12 +167,16 @@
      "done": true
     },
     {
-     "label": "본편 1~4편 공개 게시",
+     "label": "본편 1~6편 공개 게시",
      "done": true
     },
     {
-     "label": "쇼츠 1~4편 공개 게시",
+     "label": "쇼츠 1~6편 공개 게시",
      "done": true
+    },
+    {
+     "label": "7편 본편·쇼츠 12-23 06:00 예약 공개 (2건)",
+     "done": false
     },
     {
      "label": "매일 쇼츠 자동 게시 (일시 중지)",
@@ -174,8 +184,54 @@
     }
    ],
    "sources": [
-    "scheduled-actions/🎬-인스타-유튜브-매일-릴스-쇼츠-게시/notes.md",
-    "side-hustle/youtube-sayulab/"
+    "side-hustle/youtube-sayulab/",
+    "memory/topics/sns-channels/TOPIC.md"
+   ]
+  },
+  {
+   "id": "paper_harbor",
+   "emoji": "⛵",
+   "name": "유튜브 Paper Harbor 영어 스토리 채널",
+   "subtitle": "영어 종이공예 애니메이션 · @PaperHarborTales",
+   "owner": "3호 · 1호",
+   "owner_role": "3호 제작 · 1호 업로드",
+   "status": {
+    "label": "1편 공개",
+    "tone": "live"
+   },
+   "metrics": [
+    {
+     "label": "공개 영상",
+     "value": "1편"
+    },
+    {
+     "label": "채널",
+     "value": "Paper Harbor"
+    },
+    {
+     "label": "다음",
+     "value": "산속 생존기 샘플"
+    }
+   ],
+   "recent": "12-22 채널 개설·브랜딩(프로필·배너·설명) → 첫 영상 「365 Days Adrift」 공개 · 첫 댓글 게시(고정은 유튜브 셀피 인증 후)",
+   "next": "3호 「산속 생존기」 하이브리드 샘플 수령 → 2편 제작·업로드 · 고정 댓글(사용자 셀피 인증 후)",
+   "steps": [
+    {
+     "label": "채널 개설·브랜딩 (프로필·배너·설명)",
+     "done": true
+    },
+    {
+     "label": "1편 「365 Days Adrift」 공개",
+     "done": true
+    },
+    {
+     "label": "2편 「산속 생존기」 제작·업로드",
+     "done": false
+    }
+   ],
+   "sources": [
+    "side-hustle/youtube-paper-harbor/ep01-365-days-adrift/",
+    "memory/topics/sns-channels/TOPIC.md"
    ]
   },
   {
@@ -183,6 +239,8 @@
    "emoji": "📸",
    "name": "인스타그램 릴스 매일 1개 업뎃",
    "subtitle": "@life.harmony.soon · 매일 18:30 자동 게시 일시 중지",
+   "owner": "1호",
+   "owner_role": "자동 게시 일시 중지",
    "status": {
     "label": "일시 중지",
     "tone": "waiting"
@@ -231,14 +289,16 @@
    "emoji": "🛍️",
    "name": "Gumroad 매일 2종 디지털 상품 등록",
    "subtitle": "매일 14:00 · soisdos.gumroad.com",
+   "owner": "1호",
+   "owner_role": "2호 클립아트 4팩 지원",
    "status": {
-    "label": "14종 공개 완료",
+    "label": "16종 공개 완료",
     "tone": "live"
    },
    "metrics": [
     {
      "label": "공개 완료",
-     "value": "14종"
+     "value": "16종"
     },
     {
      "label": "가격",
@@ -249,7 +309,7 @@
      "value": "매일 14:00"
     }
    ],
-   "recent": "14종 공개 완료 ($5~$9) — 12-21 신규 6종: 2호 클립아트 4팩($5) + 재고 관리·프리랜스 단가 대시보드($9·$7)",
+   "recent": "16종 공개 완료 ($5~$9) — 12-22 신규 2종($9): LinkedIn 콘텐츠 캘린더·가정 유지관리 키트",
    "next": "매일 14:00 신규 2종 등록 · 첫 판매·정산 확인",
    "steps": [
     {
@@ -257,7 +317,7 @@
      "done": true
     },
     {
-     "label": "Gumroad 14종 공개 완료",
+     "label": "Gumroad 16종 공개 완료",
      "done": true
     },
     {
@@ -279,6 +339,8 @@
    "emoji": "📚",
    "name": "Amazon KDP 매일 2권 도서 등록",
    "subtitle": "매일 15:00 · Kindle·Paperback",
+   "owner": "1호",
+   "owner_role": "저가 정책 $6.99(Paperback) / $2.99(Kindle)",
    "status": {
     "label": "등록 완료 5 · 심사 중 3",
     "tone": "waiting"
@@ -293,12 +355,12 @@
      "value": "3권"
     },
     {
-     "label": "가격",
-     "value": "$6.99 / $2.99"
+     "label": "등록 대기",
+     "value": "9·10호"
     }
    ],
-   "recent": "12-22 05:40 확인 · 총 8권 — Live 5권(1·3·4·7·8호) · 심사 중 3권(2·5·6호) · 12-21 신규 7·8호 제출",
-   "next": "매일 15:00 신규 2권 등록 · 심사 중 3권(2·5·6호) Live 확인 · Live 도서 저가($2.99/$6.99) 인하 적용",
+   "recent": "12-22 15:07 확인 · 총 8권 — Live 5권(1·3·4·7·8호) · 심사 중 3권(2·5·6호) · Live 4권(3·4·7·8호) 저가 인하 제출($6.99/$2.99) · 9·10호 등록 대기",
+   "next": "매일 15:00 신규 2권 등록 · 9·10호(Cozy Ocean & Coral Reef, The Freelance Client & Pricing Playbook) 등록 대기(브라우저 크레딧 복구 후) · 심사 중 3권(2·5·6호) Live 전환 시 저가 인하",
    "steps": [
     {
      "label": "Amazon KDP 계정·정산·세금(W-8BEN) 등록",
@@ -311,6 +373,14 @@
     {
      "label": "Live 5권(1·3·4·7·8호) · 심사 중 3권(2·5·6호)",
      "done": true
+    },
+    {
+     "label": "Live 도서 가격 인하($6.99 / $2.99) 제출",
+     "done": true
+    },
+    {
+     "label": "9·10호 제작·검증 완료 → 등록 대기",
+     "done": false
     },
     {
      "label": "매일 15:00 신규 2권 자동 등록",
@@ -330,15 +400,17 @@
    "id": "adobe_stock",
    "emoji": "🖼️",
    "name": "Adobe Stock 일러스트 판매",
-   "subtitle": "일러스트 14장 중 심사 중 1 · 반려 13 · Member ID 213820697",
+   "subtitle": "일러스트 34장 중 심사 중 21 · 반려 13 · Member ID 213820697",
+   "owner": "1호 · 3호",
+   "owner_role": "1호 등록 · 3호 스톡 20장 제작",
    "status": {
-    "label": "반려 13 · 심사 중 1",
+    "label": "반려 13 · 심사 중 21",
     "tone": "waiting"
    },
    "metrics": [
     {
      "label": "심사 중",
-     "value": "1장"
+     "value": "21장"
     },
     {
      "label": "반려",
@@ -349,8 +421,8 @@
      "value": "PayPal · W-8BEN"
     }
    ],
-   "recent": "12-22 05:40 확인 · 14장 중 13장 반려(Not accepted) · 1장 In review · PayPal 연결·W-8BEN Validated",
-   "next": "남은 1장 심사 결과 확인 · 반려 13장 사유 확인 후 재업로드 검토",
+   "recent": "12-22 07:52 3호 스톡 20장 추가 제출 → 총 34장 중 13장 반려(Not accepted) · 21장 In review · PayPal 연결·W-8BEN Validated",
+   "next": "심사 중 21장 결과 확인(최대 8주) · 반려 13장 사유 확인 후 재업로드 검토",
    "steps": [
     {
      "label": "Adobe Stock Contributor 가입·이메일·SMS 인증",
@@ -361,11 +433,11 @@
      "done": true
     },
     {
-     "label": "Adobe Stock 일러스트 14장 업로드·심사 제출",
+     "label": "Adobe Stock 일러스트 14장 + 3호 스톡 20장 심사 제출",
      "done": true
     },
     {
-     "label": "심사 결과 — In review 1장 · 반려 13장",
+     "label": "심사 결과 — In review 21장 · 반려 13장",
      "done": true
     },
     {
@@ -383,6 +455,8 @@
    "emoji": "🎨",
    "name": "Creative Fabrica 스토어 판매",
    "subtitle": "스토어 개설 반려 · 보강본 수령 · Soonseo Studio",
+   "owner": "1호 · 3호",
+   "owner_role": "1호 등록 · 3호 포트폴리오",
    "status": {
     "label": "반려 · 보강본 수령",
     "tone": "waiting"
@@ -431,6 +505,8 @@
    "emoji": "💚",
    "name": "네이버 OGQ 마켓 스티커 판매",
    "subtitle": "2호 제작 4세트 심사 중 · 크리에이터 SoonseoStudio",
+   "owner": "2호 · 1호",
+   "owner_role": "2호 제작 · 1호 등록",
    "status": {
     "label": "심사 중 4세트",
     "tone": "waiting"
@@ -475,6 +551,8 @@
    "emoji": "🖌️",
    "name": "Freepik(Magnific) 기여자 판매",
    "subtitle": "기여자 지원서 심사 중 · 고해상도 스톡 93종 준비",
+   "owner": "2호 · 1호",
+   "owner_role": "2호 제작 · 1호 등록",
    "status": {
     "label": "지원서 심사 중",
     "tone": "waiting"
@@ -523,6 +601,8 @@
    "emoji": "✏️",
    "name": "미리캔버스 기여자 디자인 판매",
    "subtitle": "디자인허브 SoonseoStudio · 1차 20종 심사 대기 (1회 최대 20개)",
+   "owner": "2호 · 1호",
+   "owner_role": "2호 제작 · 1호 등록",
    "status": {
     "label": "심사 중 20건",
     "tone": "waiting"
@@ -571,6 +651,8 @@
    "emoji": "🤝",
    "name": "쿠팡파트너스 승인 활동",
    "subtitle": "파트너스 ID AF8291156 · 최종 승인 심사 중",
+   "owner": "1호 · 사용자",
+   "owner_role": "1호 신청·글 작성 · 사용자 인증",
    "status": {
     "label": "심사 중 1건",
     "tone": "waiting"
@@ -619,6 +701,7 @@
    "emoji": "🛒",
    "name": "크몽 디지털 승인 시 2권씩 추가",
    "subtitle": "매일 18:00 심사 확인 · 승인 시 2권씩 추가",
+   "owner": "1호",
    "status": {
     "label": "심사 중 3건",
     "tone": "waiting"
@@ -667,6 +750,7 @@
    "emoji": "🌍",
    "name": "어스2 매일 출책",
    "subtitle": "매일 10:00 · Earth 2 E-ther 클레임",
+   "owner": "1호",
    "status": {
     "label": "자동 가동",
     "tone": "live"
@@ -674,18 +758,18 @@
    "metrics": [
     {
      "label": "최근 수령",
-     "value": "251.46 E-ther"
+     "value": "613.75 E-ther"
     },
     {
      "label": "E-ther 잔액",
-     "value": "729.84"
+     "value": "6,149.28"
     },
     {
      "label": "다음",
      "value": "12-23 10:04"
     }
    ],
-   "recent": "12-22 10:04 자동 클레임(누적 6회) · Mentar E-ther 251.46 수령 · 잔액 729.84 E-ther",
+   "recent": "12-22 10:04 자동 클레임(누적 6회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -711,6 +795,7 @@
   "rows": [
    {
     "channel": "크몽",
+    "owner": "1호",
     "note": "전자책 1~3호 심사 중",
     "applied": 3,
     "pending": 3,
@@ -719,6 +804,7 @@
    },
    {
     "channel": "네이버 블로그",
+    "owner": "1호 · 사용자",
     "note": "매일 09:00 · 발행 6편",
     "applied": 6,
     "pending": 0,
@@ -727,7 +813,8 @@
    },
    {
     "channel": "어스2",
-    "note": "E-ther 클레임 6회 (12-17~12-21)",
+    "owner": "1호",
+    "note": "E-ther 클레임 6회 (12-17~12-22)",
     "applied": 6,
     "pending": 0,
     "done": 6,
@@ -735,15 +822,17 @@
    },
    {
     "channel": "Gumroad",
-    "note": "매일 14:00 · 14종 공개",
-    "applied": 14,
+    "owner": "1호",
+    "note": "매일 14:00 · 16종 공개",
+    "applied": 16,
     "pending": 0,
-    "done": 14,
+    "done": 16,
     "rejected": 0
    },
    {
     "channel": "Amazon KDP",
-    "note": "Live 5권 · 심사 중 3권",
+    "owner": "1호",
+    "note": "Live 5권 · 심사 중 3권 · 9·10호 대기",
     "applied": 8,
     "pending": 3,
     "done": 5,
@@ -751,22 +840,25 @@
    },
    {
     "channel": "LINE 스티커",
-    "note": "On Sale 6세트 · 심사 중 7세트",
-    "applied": 13,
-    "pending": 7,
+    "owner": "4호 · 1호",
+    "note": "On Sale 6세트 · 심사 중 25세트 · 오늘 +18",
+    "applied": 31,
+    "pending": 25,
     "done": 6,
     "rejected": 0
    },
    {
     "channel": "Adobe Stock",
-    "note": "In review 1장 · 반려 13장",
-    "applied": 14,
-    "pending": 1,
+    "owner": "1호 · 3호",
+    "note": "In review 21장 · 반려 13장 · 오늘 +20장",
+    "applied": 34,
+    "pending": 21,
     "done": 0,
     "rejected": 13
    },
    {
     "channel": "Creative Fabrica",
+    "owner": "1호 · 3호",
     "note": "스토어 개설 반려 · 보강본 수령",
     "applied": 1,
     "pending": 0,
@@ -775,6 +867,7 @@
    },
    {
     "channel": "네이버 OGQ 마켓",
+    "owner": "2호 · 1호",
     "note": "스티커 4세트 심사 중",
     "applied": 4,
     "pending": 4,
@@ -783,6 +876,7 @@
    },
    {
     "channel": "Freepik (Magnific)",
+    "owner": "2호 · 1호",
     "note": "기여자 지원서 심사 중 · 93종 준비",
     "applied": 1,
     "pending": 1,
@@ -791,7 +885,8 @@
    },
    {
     "channel": "미리캔버스 기여자",
-    "note": "1차 20종 심사 대기 · 165종 대기",
+    "owner": "2호 · 1호",
+    "note": "1차 20종 심사 제출 (20/20 심사 중) · 165종 대기",
     "applied": 20,
     "pending": 20,
     "done": 0,
@@ -799,6 +894,7 @@
    },
    {
     "channel": "쿠팡파트너스",
+    "owner": "1호 · 사용자",
     "note": "최종 승인 심사 중 (12-17 신청)",
     "applied": 1,
     "pending": 1,
@@ -806,15 +902,26 @@
     "rejected": 0
    },
    {
-    "channel": "유튜브",
-    "note": "사유실험실 · 본편 4 + 쇼츠 4 공개",
-    "applied": 8,
+    "channel": "유튜브 (사유실험실)",
+    "owner": "4호 · 1호",
+    "note": "본편 6 + 쇼츠 6 공개 · 7편 12/23 예약",
+    "applied": 12,
     "pending": 0,
-    "done": 8,
+    "done": 12,
+    "rejected": 0
+   },
+   {
+    "channel": "유튜브 (Paper Harbor)",
+    "owner": "3호 · 1호",
+    "note": "채널 개설 · 1편 공개",
+    "applied": 1,
+    "pending": 0,
+    "done": 1,
     "rejected": 0
    },
    {
     "channel": "인스타그램",
+    "owner": "1호",
     "note": "3편 게시 · 일시 중지",
     "applied": 3,
     "pending": 0,
@@ -823,9 +930,9 @@
    }
   ],
   "total": {
-   "applied": 102,
-   "pending": 40,
-   "done": 48,
+   "applied": 147,
+   "pending": 78,
+   "done": 55,
    "rejected": 14
   }
  },
@@ -1296,52 +1403,8 @@
    "emoji": "🌐",
    "name": "외부 대시보드 1일 3회 업데이트",
    "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-22T01:04:00Z",
-   "last_run": "2026-12-21T13:02:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🟢-line-스티커-매일-1건-등록",
-   "title": "🟢 LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
-   "emoji": "🟢",
-   "name": "LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
-   "cycle": "매일 13:00 · 매일 17:00",
-   "next_run": "2026-12-22T04:04:00Z",
-   "last_run": "2026-12-21T08:02:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🌍-gumroad-매일-신규-상품-등록",
-   "title": "🌍 Gumroad 매일 신규 상품 등록",
-   "emoji": "🌍",
-   "name": "Gumroad 매일 신규 상품 등록",
-   "cycle": "매일 14:00",
-   "next_run": "2026-12-22T05:04:00Z",
-   "last_run": "2026-12-21T05:02:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "📚-amazon-kdp-매일-신규-도서-등록",
-   "title": "📚 Amazon KDP 매일 신규 도서 등록",
-   "emoji": "📚",
-   "name": "Amazon KDP 매일 신규 도서 등록",
-   "cycle": "매일 15:00",
-   "next_run": "2026-12-22T06:04:00Z",
-   "last_run": "2026-12-21T06:02:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "📊-부업·앱-일일-성과-보고",
-   "title": "📊 부업·앱 일일 성과 보고",
-   "emoji": "📊",
-   "name": "부업·앱 일일 성과 보고",
-   "cycle": "매일 21:00",
-   "next_run": "2026-12-22T12:04:00Z",
-   "last_run": "2026-12-21T12:02:00Z",
+   "next_run": "2026-12-22T13:04:00Z",
+   "last_run": "2026-12-22T07:04:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1368,6 +1431,39 @@
    "paused": false
   },
   {
+   "dir": "🟢-line-스티커-매일-1건-등록",
+   "title": "🟢 LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
+   "emoji": "🟢",
+   "name": "LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
+   "cycle": "매일 13:00 · 매일 17:00",
+   "next_run": "2026-12-23T04:04:00Z",
+   "last_run": "2026-12-22T08:04:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌍-gumroad-매일-신규-상품-등록",
+   "title": "🌍 Gumroad 매일 신규 상품 등록",
+   "emoji": "🌍",
+   "name": "Gumroad 매일 신규 상품 등록",
+   "cycle": "매일 14:00",
+   "next_run": "2026-12-23T05:04:00Z",
+   "last_run": "2026-12-22T05:04:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "📚-amazon-kdp-매일-신규-도서-등록",
+   "title": "📚 Amazon KDP 매일 신규 도서 등록",
+   "emoji": "📚",
+   "name": "Amazon KDP 매일 신규 도서 등록",
+   "cycle": "매일 15:00",
+   "next_run": "2026-12-23T06:04:00Z",
+   "last_run": "2026-12-22T06:04:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
    "dir": "🎁-공공기관-퀴즈-당첨-확인",
    "title": "🎁 공공기관 퀴즈 당첨 확인",
    "emoji": "🎁",
@@ -1376,6 +1472,17 @@
    "next_run": "2026-12-23T06:04:00Z",
    "last_run": "",
    "state": "대기",
+   "paused": false
+  },
+  {
+   "dir": "📊-부업·앱-일일-성과-보고",
+   "title": "📊 부업·앱 일일 성과 보고",
+   "emoji": "📊",
+   "name": "부업·앱 일일 성과 보고",
+   "cycle": "매일 21:00",
+   "next_run": "2026-12-23T12:04:00Z",
+   "last_run": "2026-12-22T12:04:00Z",
+   "state": "실행됨",
    "paused": false
   },
   {
@@ -1403,53 +1510,53 @@
  ],
  "handoffs": [
   {
-   "title": "🟢 LINE 동작 8세트(4개국어) 해외 심사 제출",
-   "dir": "🟢-line-동작-8세트-4개국어-해외-심사-제출",
+   "title": "📊 통합대시보드 정기 운영 담당자(호기) 표시 추가",
+   "dir": "📊-통합대시보드-정기-운영-담당자-호기-표시-추가",
    "state": "running",
-   "created": "2026-12-22T00:33:13.431614Z",
+   "created": "2026-12-22T12:17:16.682884Z",
    "finished": ""
+  },
+  {
+   "title": "🧩 직소 퍼즐 v5.0.0 비공개 테스트 출시·준비",
+   "dir": "🧩-직소-퍼즐-v5-0-0-비공개-테스트-출시-준비",
+   "state": "done",
+   "created": "2026-12-22T05:52:55.095007Z",
+   "finished": "2026-12-22T06:01:24.378043Z"
+  },
+  {
+   "title": "🌍 12-22 Gumroad 신규 상품 2종 제작·게시",
+   "dir": "🌍-12-22-gumroad-신규-상품-2종-제작-게시",
+   "state": "done",
+   "created": "2026-12-22T05:05:36.414260Z",
+   "finished": "2026-12-22T05:52:25.416565Z"
+  },
+  {
+   "title": "📱 사유실험실 7편 쇼츠 12/23 06시 예약 업로드",
+   "dir": "📱-사유실험실-7편-쇼츠-12-23-06시-예약-업로드",
+   "state": "done",
+   "created": "2026-12-22T02:57:59.427416Z",
+   "finished": "2026-12-22T03:07:09.285441Z"
+  },
+  {
+   "title": "📺 사유실험실 7편(빛의 이중성) 12/23 06시 예약 업로드",
+   "dir": "📺-사유실험실-7편-빛의-이중성-12-23-06시-예약-업로드",
+   "state": "done",
+   "created": "2026-12-22T02:39:19.566733Z",
+   "finished": "2026-12-22T02:57:44.142612Z"
+  },
+  {
+   "title": "🟢 12-22 LINE 정지 스티커 2세트 심사 제출",
+   "dir": "🟢-12-22-line-정지-스티커-2세트-심사-제출",
+   "state": "done",
+   "created": "2026-12-22T02:17:53.122953Z",
+   "finished": "2026-12-22T02:48:54.838414Z"
   },
   {
    "title": "📺 Paper Harbor 첫 영상 「365 Days Adrift」 업로드",
    "dir": "📺-paper-harbor-첫-영상-365-days-adrift-업로드",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-22T00:42:00.438758Z",
-   "finished": ""
-  },
-  {
-   "title": "🌍 12-22 어스2 매일 클레임",
-   "dir": "🌍-12-22-어스2-매일-클레임",
-   "state": "running",
-   "created": "2026-12-22T01:04:32.420699Z",
-   "finished": ""
-  },
-  {
-   "title": "📱 사유실험실 6편 쇼츠 유튜브 업로드",
-   "dir": "📱-사유실험실-6편-쇼츠-유튜브-업로드",
-   "state": "done",
-   "created": "2026-12-21T23:55:21.166906Z",
-   "finished": "2026-12-22T01:03:16.181797Z"
-  },
-  {
-   "title": "🟢 LINE 정지 8세트(4개국어) 해외 심사 제출",
-   "dir": "🟢-line-정지-8세트-4개국어-해외-심사-제출",
-   "state": "done",
-   "created": "2026-12-21T22:42:14.064566Z",
-   "finished": "2026-12-22T00:32:59.157951Z"
-  },
-  {
-   "title": "✍️ 12-22 네이버 블로그 초안 및 대시보드 반영",
-   "dir": "✍️-12-22-네이버-블로그-초안-및-대시보드-반영",
-   "state": "done",
-   "created": "2026-12-22T00:04:30.786569Z",
-   "finished": "2026-12-22T00:08:29.156731Z"
-  },
-  {
-   "title": "🎨 Paper Harbor 채널 브랜딩 확인·적용",
-   "dir": "🎨-paper-harbor-채널-브랜딩-확인-적용",
-   "state": "done",
-   "created": "2026-12-21T23:35:48.673973Z",
-   "finished": "2026-12-21T23:59:47.253061Z"
+   "finished": "2026-12-22T01:12:57.432115Z"
   }
  ],
  "projects_meta": {
@@ -1967,9 +2074,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-22 10:04",
-  "generated_at_iso": "2026-12-22T10:04:46+09:00",
-  "next_update": "12-22 16:00",
+  "generated_at": "2026-12-22 21:23",
+  "generated_at_iso": "2026-12-22T21:23:26+09:00",
+  "next_update": "12-22 22:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
