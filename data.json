@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 1
+  "running": 0
  },
  "routine": [
   {
@@ -1432,9 +1432,9 @@
   },
   {
    "dir": "🟢-line-스티커-매일-1건-등록",
-   "title": "🟢 LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
+   "title": "🟢 LINE 스티커 매일 20세트 등록 (13시 정지 10 · 17시 동작 10, 5개국어)",
    "emoji": "🟢",
-   "name": "LINE 스티커 매일 4종 등록 (13시 정지 2 · 17시 동작 2)",
+   "name": "LINE 스티커 매일 20세트 등록 (13시 정지 10 · 17시 동작 10, 5개국어)",
    "cycle": "매일 13:00 · 매일 17:00",
    "next_run": "2026-12-23T04:04:00Z",
    "last_run": "2026-12-22T08:04:00Z",
@@ -1454,10 +1454,10 @@
   },
   {
    "dir": "📚-amazon-kdp-매일-신규-도서-등록",
-   "title": "📚 Amazon KDP 매일 신규 도서 등록",
+   "title": "📚 Amazon KDP 주 2회(월·수) 신규 도서 등록",
    "emoji": "📚",
-   "name": "Amazon KDP 매일 신규 도서 등록",
-   "cycle": "매일 15:00",
+   "name": "Amazon KDP 주 2회(월·수) 신규 도서 등록",
+   "cycle": "매주 [\"mon\", \"wed\"] 15:00",
    "next_run": "2026-12-23T06:04:00Z",
    "last_run": "2026-12-22T06:04:00Z",
    "state": "실행됨",
@@ -1510,11 +1510,25 @@
  ],
  "handoffs": [
   {
+   "title": "📚 12/22 Amazon KDP 9·10호 등록 및 Live 가격 인하",
+   "dir": "📚-12-22-amazon-kdp-9-10호-등록-및-live-가격-인하",
+   "state": "done",
+   "created": "2026-12-22T06:06:29.830212Z",
+   "finished": "2026-12-22T12:59:40.085324Z"
+  },
+  {
+   "title": "🟢 12/22 LINE 동작 스티커 2세트 심사 제출",
+   "dir": "🟢-12-22-line-동작-스티커-2세트-심사-제출",
+   "state": "done",
+   "created": "2026-12-22T12:40:40.412876Z",
+   "finished": "2026-12-22T12:51:04.527378Z"
+  },
+  {
    "title": "📊 통합대시보드 정기 운영 담당자(호기) 표시 추가",
    "dir": "📊-통합대시보드-정기-운영-담당자-호기-표시-추가",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-22T12:17:16.682884Z",
-   "finished": ""
+   "finished": "2026-12-22T12:26:18.676992Z"
   },
   {
    "title": "🧩 직소 퍼즐 v5.0.0 비공개 테스트 출시·준비",
@@ -1543,20 +1557,6 @@
    "state": "done",
    "created": "2026-12-22T02:39:19.566733Z",
    "finished": "2026-12-22T02:57:44.142612Z"
-  },
-  {
-   "title": "🟢 12-22 LINE 정지 스티커 2세트 심사 제출",
-   "dir": "🟢-12-22-line-정지-스티커-2세트-심사-제출",
-   "state": "done",
-   "created": "2026-12-22T02:17:53.122953Z",
-   "finished": "2026-12-22T02:48:54.838414Z"
-  },
-  {
-   "title": "📺 Paper Harbor 첫 영상 「365 Days Adrift」 업로드",
-   "dir": "📺-paper-harbor-첫-영상-365-days-adrift-업로드",
-   "state": "done",
-   "created": "2026-12-22T00:42:00.438758Z",
-   "finished": "2026-12-22T01:12:57.432115Z"
   }
  ],
  "projects_meta": {
@@ -2074,9 +2074,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-22 21:23",
-  "generated_at_iso": "2026-12-22T21:23:26+09:00",
-  "next_update": "12-22 22:00",
+  "generated_at": "2026-12-22 22:06",
+  "generated_at_iso": "2026-12-22T22:06:50+09:00",
+  "next_update": "12-23 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
