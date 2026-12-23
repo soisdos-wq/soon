@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 — 모두의 채팅</title>
+<style>
+  :root { --coral:#FF5A7E; --coral-d:#E6305E; --ink:#1F1A1C; --ink2:#4E464B; --muted:#8A8085; --line:#EFE3E6; --bg:#FFF7F8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); line-height:1.75; font-size:15.5px;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Roboto,sans-serif;
+    -webkit-text-size-adjust:100%; }
+  .page { max-width:820px; margin:0 auto; padding:32px 22px 72px; background:#fff; }
+  header { border-bottom:2px solid var(--coral); padding-bottom:18px; margin-bottom:26px; }
+  .brand { display:inline-flex; align-items:center; gap:8px; font-weight:800; color:var(--coral-d); font-size:13.5px;
+    background:#FFE7EE; padding:5px 12px; border-radius:999px; }
+  h1 { font-size:27px; font-weight:800; letter-spacing:-.5px; margin:14px 0 6px; }
+  .meta { color:var(--muted); font-size:13.5px; }
+  h2 { font-size:19px; font-weight:800; letter-spacing:-.3px; margin:34px 0 10px; padding-top:6px; }
+  h3 { font-size:16px; font-weight:800; margin:20px 0 6px; color:var(--ink); }
+  p, li { color:var(--ink2); }
+  ul, ol { padding-left:20px; margin:8px 0; }
+  li { margin:4px 0; }
+  table { width:100%; border-collapse:collapse; margin:12px 0 18px; font-size:14px; }
+  th, td { border:1px solid var(--line); padding:9px 10px; text-align:left; vertical-align:top; }
+  th { background:#FFF3F6; color:var(--ink); font-weight:800; white-space:nowrap; }
+  .ph { background:#FFF1B8; color:#7A4E00; padding:1px 6px; border-radius:5px; font-weight:700; }
+  .note { background:#FFF9E8; border:1px solid #FFE08A; color:#7A5200; border-radius:12px; padding:12px 14px; font-size:13.5px; margin:16px 0; }
+  .box { background:#FFF3F6; border:1px solid #FFD6E0; border-radius:14px; padding:14px 16px; margin:14px 0; }
+  a { color:var(--coral-d); font-weight:700; }
+  footer { margin-top:44px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+  @media print { body { background:#fff; } .page { max-width:none; padding:0; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <span class="brand">모두의 채팅 · 만 19세 이상 전용</span>
+    <h1>개인정보처리방침</h1>
+    <div class="meta">시행일: 2026년 12월 24일 · 버전 1.0</div>
+  </header>
+
+
+  <p>루프웍스(Loop Works, 이하 "운영자")는 「개인정보 보호법」 등 관련 법령을 준수하며, 모두의 채팅(이하 "서비스")을 이용하는 회원의 개인정보를 아래와 같이 수집·이용·보관·파기합니다. 서비스는 <strong>만 19세 이상</strong>만 이용할 수 있습니다.</p>
+
+  <h2>1. 운영자 및 개인정보 보호책임자</h2>
+  <table>
+    <tr><th>서비스명</th><td>모두의 채팅 (Modu Chat)</td></tr>
+    <tr><th>운영자(상호)</th><td>루프웍스 (Loop Works)</td></tr>
+    <tr><th>법적 사업자</th><td>박순서</td></tr>
+    <tr><th>사업자등록번호</th><td>102-16-22392</td></tr>
+    <tr><th>사업장 주소</th><td>세종특별자치시 반곡9길 4, 30145</td></tr>
+    <tr><th>개인정보 보호책임자</th><td>박순서 / 이메일 <a href="mailto:soisdos@naver.com">soisdos@naver.com</a></td></tr>
+    <tr><th>대표 문의처</th><td>이메일 <a href="mailto:soisdos@naver.com">soisdos@naver.com</a></td></tr>
+  </table>
+
+  <h2>2. 수집하는 개인정보 항목 및 수집 방법</h2>
+  <table>
+    <thead><tr><th>구분</th><th>수집 항목</th><th>수집 시점·방법</th><th>이용 목적</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>계정·인증</td>
+        <td>휴대폰 번호(정규화 E.164), 소셜 로그인 식별자(이메일·고유 ID), 비밀번호(소셜은 미저장), 계정 ID(UUID)</td>
+        <td>회원가입, 휴대폰 OTP 인증, 소셜 로그인</td>
+        <td>본인 확인, 중복 가입·중복 이벤트 지급 방지(전화번호는 <strong>HMAC-SHA256 해시</strong>로만 저장), 문의 응대</td>
+      </tr>
+      <tr>
+        <td>프로필</td>
+        <td>닉네임, 성별, 생년월일, 지역(시·도), 동네(동), 직업, 자기소개, 키, 음주·흡연 여부, 관심사</td>
+        <td>온보딩·프로필 설정 화면 입력</td>
+        <td>이성 간 매칭·채팅 서비스 제공, <strong>만 19세 이상 연령 확인</strong>, 프로필 표시</td>
+      </tr>
+      <tr>
+        <td>프로필 사진</td>
+        <td>회원이 업로드한 이미지(최대 3장, 장당 5MB 이하, JPEG/PNG/WEBP)</td>
+        <td>프로필 사진 등록</td>
+        <td>프로필 표시·매칭</td>
+      </tr>
+      <tr>
+        <td>채팅·이용 기록</td>
+        <td>1:1 채팅 메시지 내용, 전송 시각, 읽음 시각, 접속 상태·최근 접속 시각</td>
+        <td>서비스 이용 중 자동 생성</td>
+        <td>채팅 서비스 제공, 신고·제재·분쟁 처리, 부정 이용 방지</td>
+      </tr>
+      <tr>
+        <td>신고·제재</td>
+        <td>신고 사유·상세 내용, 차단 관계, 제재 이력</td>
+        <td>신고·차단 기능 이용, 운영자 제재</td>
+        <td>신고 처리, 회원 보호, 이용약관 집행</td>
+      </tr>
+      <tr>
+        <td>결제</td>
+        <td>Google Play 인앱결제 구매 토큰, 주문번호, 상품 ID, 지급 포인트, 검증 시각</td>
+        <td>포인트 충전 시</td>
+        <td>포인트 지급·환불·부정 결제 방지. <strong>카드번호 등 결제 수단 정보는 Google이 처리하며 운영자는 수집하지 않습니다.</strong></td>
+      </tr>
+      <tr>
+        <td>광고</td>
+        <td>광고 ID(AAID), 기기 모델·OS 버전, 광고 노출·시청 완료(SSV transaction_id)</td>
+        <td>보상형 광고 이용 시 (Google AdMob SDK)</td>
+        <td>보상형 광고 제공·부정 적립 방지(일일 한도), 광고 성과 측정</td>
+      </tr>
+      <tr>
+        <td>기기·접속 정보</td>
+        <td>IP 주소(서버 로그), 앱 버전, OS 버전, 기기 모델, 접속 시각</td>
+        <td>서비스 이용 시 자동 수집</td>
+        <td>보안·장애 대응, 서비스 개선</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>운영자는 <strong>고유식별정보(주민등록번호), 여권번호, 운전면허번호, 신용카드 정보, 정밀 GPS 위치</strong>를 수집하지 않습니다.</p>
+
+  <h2>3. 위치정보에 관한 사항</h2>
+  <ul>
+    <li>운영자는 회원의 <strong>GPS 등 정밀 위치를 수집하지 않습니다.</strong></li>
+    <li>회원이 프로필에 <strong>직접 선택·입력한 시·도 및 동네</strong>만 표시·매칭 목적으로 저장합니다.</li>
+    <li>향후 위치 기반 기능을 추가할 경우 사전에 별도 동의를 받고 이 방침을 개정합니다.</li>
+  </ul>
+
+  <h2>4. 개인정보의 제3자 제공·처리위탁 및 국외 이전</h2>
+  <table>
+    <thead><tr><th>수탁/제공자</th><th>국가</th><th>항목</th><th>목적</th></tr></thead>
+    <tbody>
+      <tr><td>Supabase Inc. (데이터베이스·인증·저장소·Realtime)</td><td>대한민국(서울, ap-northeast-2)</td><td>회원·프로필·채팅·포인트·결제 검증 기록 전부</td><td>서비스 인프라 운영(호스팅)</td></tr>
+      <tr><td>Google LLC — AdMob</td><td>미국 등</td><td>광고 ID, 기기 정보, 광고 시청 이벤트(SSV)</td><td>보상형 광고 제공·성과 측정</td></tr>
+      <tr><td>Google LLC — Google Play 인앱결제</td><td>미국 등</td><td>구매 토큰, 주문번호, 상품 ID</td><td>결제 처리·검증·환불</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li>국외 이전 근거: 서비스 제공을 위한 처리위탁 및 회원의 계약 이행(이용약관 동의). 위탁 시 관련 법령에 따른 보호조치를 적용합니다.</li>
+    <li>운영자는 법령에 근거한 수사기관 요청 등 정당한 사유가 있는 경우를 제외하고 회원의 개인정보를 제3자에게 제공하지 않습니다.</li>
+    <li>회원은 국외 이전을 거부할 수 있으나, 이 경우 서비스의 핵심 기능 이용이 제한될 수 있습니다.</li>
+  </ul>
+
+  <h2>5. 보유 및 이용기간</h2>
+  <ul>
+    <li><strong>회원 계정 정보</strong>: 회원 탈퇴(계정 삭제 요청) 시까지. 삭제 요청 후 <strong>30일의 유예기간</strong> 동안 복구 가능하며, 유예기간이 지나면 지체 없이 영구 파기합니다.</li>
+    <li><strong>채팅 메시지·프로필 사진</strong>: 계정 삭제 시 위 방침에 따라 파기. 단, 신고·분쟁·수사 대응을 위해 필요한 경우 해당 기록은 6개월 분리 보관할 수 있습니다.</li>
+    <li><strong>결제·포인트 원장 기록</strong>: 전자상거래법 등 관계법령에 따라 <strong>5년</strong> 보관(계약·결제 기록).</li>
+    <li><strong>접속·광고 SSV 로그</strong>: 부정 이용 방지·감사 목적으로 1년 보관 후 파기.</li>
+  </ul>
+
+  <h2>6. 정보주체의 권리 및 행사 방법</h2>
+  <ul>
+    <li>회원은 언제든지 자신의 개인정보 열람·정정·삭제·처리정지를 요청할 수 있습니다.</li>
+    <li>앱 내 <strong>마이 > 프로필 수정 / 계정 삭제</strong> 메뉴 또는 아래 문의처 이메일로 요청할 수 있으며, 운영자는 지체 없이 조치합니다.</li>
+    <li>회원은 동의를 철회(회원 탈퇴)할 수 있으며, 철회 시 서비스 이용이 제한됩니다.</li>
+  </ul>
+
+  <h2>7. 계정 삭제(회원 탈퇴) 방법</h2>
+  <div class="box">
+    <strong>앱 내 방법</strong>: 모두의 채팅 → <strong>마이 탭</strong> → <strong>설정(톱니/메뉴)</strong> → <strong>계정 삭제</strong> → 사유 입력 후 요청<br>
+    <strong>웹 안내</strong>: <a href="./delete-account.html">계정 삭제 안내 페이지(delete-account.html)</a><br>
+    <strong>요청 처리</strong>: 요청 즉시 계정이 비활성화(대화·매칭 제한)되고, 30일 유예기간 경과 후 아래 항목이 영구 파기됩니다 — 프로필, 프로필 사진, 매칭·채팅 기록, 차단·신고 기록(처리 완료분), 계정 인증 정보.<br>
+    <strong>문의</strong>: <a href="mailto:soisdos@naver.com">soisdos@naver.com</a>
+  </div>
+
+  <h2>8. 개인정보의 안전성 확보조치</h2>
+  <ul>
+    <li>전송 구간 암호화(HTTPS/TLS), 데이터베이스 행 수준 보안(RLS)으로 본인·참여자·관리자만 데이터 접근.</li>
+    <li>휴대폰 번호는 원문 대신 서버 비밀키 기반 <strong>HMAC-SHA256 해시</strong>만 저장하여 중복 지급 방지에 사용.</li>
+    <li>포인트·인증·제재 상태는 서버(DB 트리거·RPC)에서만 변경 가능하며, 클라이언트 조작을 차단합니다.</li>
+    <li>관리자 작업은 감사 로그(admin_audit_log)에 기록하고, 최소 권한만 부여합니다.</li>
+    <li>프로필 사진은 비공개 저장소에 보관하고, 인증된 회원에게만 서명 URL/인증된 접근으로 제공합니다.</li>
+  </ul>
+
+  <h2>9. 아동 안전(CSAE) 및 연령 제한</h2>
+  <ul>
+    <li>서비스는 <strong>만 19세 이상</strong> 전용이며, 만 19세 미만의 가입을 기술적·제도적으로 차단합니다(생년월일 검증).</li>
+    <li>아동 성착취·학대(CSAE), 미성년자 유인·접촉, 불법 촬영물 등은 엄격히 금지되며, 발견 시 즉시 계정을 영구 정지하고 관계기관에 신고합니다.</li>
+    <li>아동 안전 관련 신고: <a href="mailto:soisdos@naver.com">soisdos@naver.com</a></li>
+  </ul>
+
+  <h2>10. 광고 식별자 및 쿠키 등 자동 수집 장치</h2>
+  <ul>
+    <li>보상형 광고 제공을 위해 Google AdMob SDK가 광고 ID(AAID) 및 기기 정보를 수집할 수 있습니다.</li>
+    <li>회원은 기기 설정에서 광고 ID 재설정·맞춤 광고 거부를 할 수 있으며, 이 경우 광고 보상 기능이 제한될 수 있습니다.</li>
+    <li>앱은 웹 쿠키를 사용하지 않으며, 웹 안내 페이지 호스팅 서버가 접속 로그를 기록할 수 있습니다.</li>
+  </ul>
+
+  <h2>11. 방침의 변경</h2>
+  <p>이 방침은 법령·서비스 변경에 따라 개정될 수 있으며, 변경 시 시행일 7일 전(중요한 변경은 30일 전) 앱 내 공지 또는 이 페이지를 통해 알립니다.</p>
+
+  <h2>12. 문의처</h2>
+  <ul>
+    <li>운영자: 루프웍스(Loop Works) / 법적 사업자: 박순서</li>
+    <li>이메일: <a href="mailto:soisdos@naver.com">soisdos@naver.com</a></li>
+    <li>웹사이트: <a href="https://soisdos-wq.github.io/soon/modu-chat/">https://soisdos-wq.github.io/soon/modu-chat/</a></li>
+  </ul>
+
+  <footer>
+    공고일: 2026년 12월 17일 · 시행일: 2026년 12월 24일 · 운영자: 루프웍스(Loop Works) / 법적 사업자: 박순서 · 문의: soisdos@naver.com
+  </footer>
+</div>
+</body>
+</html>
