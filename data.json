@@ -2134,7 +2134,7 @@
  "blog_retention_days": 7,
  "meta": {
   "generated_at": "2026-12-23 10:04",
-  "generated_at_iso": "2026-12-23T10:04:52+09:00",
+  "generated_at_iso": "2026-12-23T10:04:56+09:00",
   "next_update": "12-23 16:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
