@@ -38,6 +38,7 @@ const LEDGER_REASON = { purchase: "포인트 충전", phone_unlock: "연락처 �
 
 const state = {
   session: null,
+  recoveryToken: null,
   tab: "docs",
   overview: { pendingDocs: 0, pendingReports: 0, members: 0, activeListings: 0, totalListings: 0 },
   data: { docs: [], reports: [], members: [], listings: [] },
@@ -231,10 +232,69 @@ async function logout() {
 // ---------------------------------------------------------------------
 function showLogin() {
   els.appView.classList.add("hidden");
+  els.setPasswordView.classList.add("hidden");
   els.loginView.classList.remove("hidden");
   els.loginError.classList.add("hidden");
   els.loginPassword.value = "";
+  try {
+    const notice = sessionStorage.getItem("solarbridge_admin_login_notice");
+    if (notice) {
+      sessionStorage.removeItem("solarbridge_admin_login_notice");
+      showLoginNotice(notice, "success");
+    }
+    const prefill = sessionStorage.getItem("solarbridge_admin_prefill_email");
+    if (prefill) {
+      sessionStorage.removeItem("solarbridge_admin_prefill_email");
+      if (!els.loginEmail.value) els.loginEmail.value = prefill;
+    }
+  } catch { /* ignore */ }
   setTimeout(() => els.loginEmail.focus(), 30);
+}
+
+// ---------------------------------------------------------------------
+// 비밀번호 재설정 (재설정 메일 링크의 #access_token=…&type=recovery 처리 · 메일 요청)
+// ---------------------------------------------------------------------
+function readHashParams() {
+  const raw = window.location.hash.replace(/^#/, "");
+  return new URLSearchParams(raw);
+}
+function clearUrlHash() {
+  if (!window.location.hash) return;
+  try { window.history.replaceState(null, "", window.location.pathname + window.location.search); }
+  catch { window.location.hash = ""; }
+}
+function showLoginNotice(message, kind) {
+  els.loginNotice.textContent = message;
+  els.loginNotice.classList.remove("form-error", "form-success", "hidden");
+  els.loginNotice.classList.add(kind === "error" ? "form-error" : "form-success");
+}
+function showSetPasswordView() {
+  els.loginView.classList.add("hidden");
+  els.setPasswordView.classList.remove("hidden");
+  setTimeout(() => els.newPassword.focus(), 30);
+}
+async function submitNewPassword(password) {
+  const { res, data } = await rawFetch("/auth/v1/user", {
+    method: "PUT",
+    body: { password },
+    headers: { Authorization: `Bearer ${state.recoveryToken}` },
+  });
+  if (!res.ok) {
+    if (res.status === 401 || res.status === 403) {
+      throw new ApiError(res.status, "재설정 링크가 만료되었거나 이미 사용되었습니다. 로그인 화면에서 재설정 메일을 다시 요청해 주세요.", data);
+    }
+    throw new ApiError(res.status, pickError(data, res.status), data);
+  }
+  return data;
+}
+async function requestResetEmail(email) {
+  const redirectTo = window.location.origin + window.location.pathname;
+  const { res, data } = await rawFetch("/auth/v1/recover", {
+    method: "POST",
+    body: { email, redirect_to: redirectTo },
+  });
+  if (!res.ok) throw new ApiError(res.status, pickError(data, res.status), data);
+  return true;
 }
 function showApp() {
   els.loginView.classList.add("hidden");
@@ -844,7 +904,22 @@ function bindGlobal() {
   els.loginEmail = $("login-email");
   els.loginPassword = $("login-password");
   els.loginError = $("login-error");
+  els.loginNotice = $("login-notice");
   els.loginSubmit = $("login-submit");
+  els.forgotBtn = $("forgot-btn");
+  els.resetForm = $("reset-request-form");
+  els.resetEmail = $("reset-email");
+  els.resetRequestError = $("reset-request-error");
+  els.resetRequestDone = $("reset-request-done");
+  els.resetSubmit = $("reset-request-submit");
+  els.setPasswordView = $("set-password-view");
+  els.setPasswordForm = $("set-password-form");
+  els.newPassword = $("new-password");
+  els.newPasswordConfirm = $("new-password-confirm");
+  els.setPasswordError = $("set-password-error");
+  els.setPasswordSubmit = $("set-password-submit");
+  els.setPasswordDone = $("set-password-done");
+  els.setPasswordDoneLink = $("set-password-done-link");
   els.configMissing = $("config-missing");
   els.meLabel = $("me-label");
   els.logoutBtn = $("logout-btn");
@@ -888,6 +963,82 @@ function bindGlobal() {
   });
 
   els.logoutBtn.addEventListener("click", logout);
+
+  els.forgotBtn.addEventListener("click", () => {
+    els.resetForm.classList.toggle("hidden");
+    if (!els.resetForm.classList.contains("hidden")) {
+      els.resetRequestError.classList.add("hidden");
+      els.resetRequestDone.classList.add("hidden");
+      if (!els.resetEmail.value) els.resetEmail.value = els.loginEmail.value.trim();
+      setTimeout(() => els.resetEmail.focus(), 30);
+    }
+  });
+
+  els.resetForm.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    els.resetRequestError.classList.add("hidden");
+    els.resetRequestDone.classList.add("hidden");
+    const email = els.resetEmail.value.trim();
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      els.resetRequestError.textContent = "가입한 관리자 이메일을 입력해 주세요.";
+      els.resetRequestError.classList.remove("hidden");
+      return;
+    }
+    els.resetSubmit.disabled = true;
+    els.resetSubmit.textContent = "메일 보내는 중…";
+    try {
+      await requestResetEmail(email);
+      els.resetRequestDone.textContent = "비밀번호 재설정 메일을 보냈습니다. 메일함(스팸함 포함)에서 링크를 눌러 새 비밀번호를 설정하세요.";
+      els.resetRequestDone.classList.remove("hidden");
+    } catch (e) {
+      els.resetRequestError.textContent = e.message || "재설정 메일을 보내지 못했습니다.";
+      els.resetRequestError.classList.remove("hidden");
+    } finally {
+      els.resetSubmit.disabled = false;
+      els.resetSubmit.textContent = "재설정 메일 받기";
+    }
+  });
+
+  els.setPasswordForm.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    els.setPasswordError.classList.add("hidden");
+    const pw = els.newPassword.value;
+    const pw2 = els.newPasswordConfirm.value;
+    if (pw.length < 8) {
+      els.setPasswordError.textContent = "비밀번호는 8자 이상이어야 합니다.";
+      els.setPasswordError.classList.remove("hidden");
+      return;
+    }
+    if (pw !== pw2) {
+      els.setPasswordError.textContent = "두 비밀번호가 서로 다릅니다. 다시 입력해 주세요.";
+      els.setPasswordError.classList.remove("hidden");
+      return;
+    }
+    els.setPasswordSubmit.disabled = true;
+    els.setPasswordSubmit.textContent = "설정 중…";
+    try {
+      const data = await submitNewPassword(pw);
+      state.recoveryToken = null;
+      clearUrlHash();
+      els.setPasswordForm.classList.add("hidden");
+      els.newPassword.value = "";
+      els.newPasswordConfirm.value = "";
+      els.setPasswordDone.textContent = "비밀번호가 설정되었습니다. 아래 버튼을 눌러 관리자 로그인 화면에서 새 비밀번호로 로그인하세요.";
+      els.setPasswordDone.classList.remove("hidden");
+      els.setPasswordDoneLink.classList.remove("hidden");
+      try {
+        sessionStorage.setItem("solarbridge_admin_login_notice", "비밀번호가 설정되었습니다. 새 비밀번호로 로그인해 주세요.");
+        if (data && data.email) sessionStorage.setItem("solarbridge_admin_prefill_email", data.email);
+      } catch { /* ignore */ }
+    } catch (e) {
+      els.setPasswordError.textContent = e.message || "비밀번호를 설정하지 못했습니다.";
+      els.setPasswordError.classList.remove("hidden");
+    } finally {
+      els.setPasswordSubmit.disabled = false;
+      els.setPasswordSubmit.textContent = "비밀번호 설정";
+    }
+  });
+
   els.modalClose.addEventListener("click", closeModal);
   els.modal.addEventListener("click", (ev) => { if (ev.target === els.modal) closeModal(); });
   document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && !els.modal.classList.contains("hidden")) closeModal(); });
@@ -902,6 +1053,19 @@ async function boot() {
   if (!configOk()) {
     els.configMissing.classList.remove("hidden");
     els.loginSubmit.disabled = true;
+    return;
+  }
+  const hash = readHashParams();
+  if (hash.get("type") === "recovery" && hash.get("access_token")) {
+    state.recoveryToken = hash.get("access_token");
+    clearUrlHash();
+    showSetPasswordView();
+    return;
+  }
+  if (hash.get("error") || hash.get("error_code")) {
+    clearUrlHash();
+    showLogin();
+    showLoginNotice("재설정 메일 링크가 만료되었거나 이미 사용되었습니다. 아래에서 재설정 메일을 다시 요청해 주세요.", "error");
     return;
   }
   const saved = readSession();

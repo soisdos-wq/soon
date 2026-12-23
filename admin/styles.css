@@ -94,6 +94,17 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
   margin-top: 14px; padding: 12px 14px; border-radius: 12px;
   background: var(--sun-soft); color: var(--amber); font-size: 13px; line-height: 1.6;
 }
+.form-success {
+  background: var(--green-soft); color: var(--green); border-radius: 10px; padding: 9px 12px; font-size: 13px; font-weight: 600; margin-top: 8px;
+  line-height: 1.5;
+}
+.link-btn {
+  margin-top: 10px; padding: 0; border: 0; background: none;
+  color: var(--key); font-size: 13px; font-weight: 700; font-family: inherit;
+  text-decoration: underline; cursor: pointer; text-align: center;
+}
+.link-btn:hover { color: var(--key-dark); }
+a.btn-block { box-sizing: border-box; text-decoration: none; }
 
 /* ---------------- 버튼 ---------------- */
 .btn {

@@ -24,7 +24,16 @@
         <label for="login-password">비밀번호</label>
         <input id="login-password" name="password" type="password" placeholder="비밀번호" autocomplete="current-password" required />
         <div id="login-error" class="form-error hidden" role="alert"></div>
+        <div id="login-notice" class="form-success hidden" role="status"></div>
         <button id="login-submit" type="submit" class="btn btn-primary btn-block">관리자로 로그인</button>
+        <button id="forgot-btn" type="button" class="link-btn">비밀번호를 잊으셨나요? 재설정 메일 받기</button>
+      </form>
+      <form id="reset-request-form" class="login-form hidden" autocomplete="on" novalidate>
+        <label for="reset-email">가입 이메일</label>
+        <input id="reset-email" name="email" type="email" inputmode="email" placeholder="관리자 이메일" autocomplete="username" required />
+        <div id="reset-request-error" class="form-error hidden" role="alert"></div>
+        <div id="reset-request-done" class="form-success hidden" role="status"></div>
+        <button id="reset-request-submit" type="submit" class="btn btn-soft btn-block">재설정 메일 받기</button>
       </form>
       <p class="login-note">
         Supabase Auth 계정 중 <code>profiles.role = 'admin'</code> 인 계정만 로그인할 수 있습니다.<br />
@@ -35,6 +44,32 @@
         <code>admin-web/dist/config.js</code> 에 <code>SUPABASE_URL</code> · <code>SUPABASE_ANON_KEY</code> 를 넣고 다시 배포해 주세요.
         (<code>admin-web/.env.example</code> / <code>README.md</code> 참고)
       </div>
+    </div>
+  </section>
+
+  <!-- ================= 새 비밀번호 설정 화면 (재설정 메일 링크로 진입) ================= -->
+  <section id="set-password-view" class="login-view hidden">
+    <div class="login-card">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">☀️</div>
+        <div>
+          <h1>솔라브릿지 관리자</h1>
+          <p>비밀번호 재설정 · 새 비밀번호 설정</p>
+        </div>
+      </div>
+      <form id="set-password-form" class="login-form" autocomplete="off" novalidate>
+        <label for="new-password">새 비밀번호</label>
+        <input id="new-password" name="new-password" type="password" placeholder="8자 이상 입력" autocomplete="new-password" required />
+        <label for="new-password-confirm">새 비밀번호 확인</label>
+        <input id="new-password-confirm" name="new-password-confirm" type="password" placeholder="같은 비밀번호를 한 번 더 입력" autocomplete="new-password" required />
+        <div id="set-password-error" class="form-error hidden" role="alert"></div>
+        <button id="set-password-submit" type="submit" class="btn btn-primary btn-block">비밀번호 설정</button>
+      </form>
+      <div id="set-password-done" class="form-success hidden" role="status"></div>
+      <a id="set-password-done-link" class="btn btn-primary btn-block hidden" href="./">관리자 로그인 화면으로</a>
+      <p class="login-note">
+        이 화면은 비밀번호 재설정 메일의 링크를 눌렀을 때만 열립니다. 새 비밀번호를 설정한 뒤 관리자 로그인 화면에서 로그인하세요.
+      </p>
     </div>
   </section>
 
