@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="모두의 채팅(Modu Chat) 계정 삭제 및 데이터 파기 안내 — 앱 내 계정 삭제, 이메일 요청, 30일 유예·철회, 법령상 보존 항목.">
+<meta name="robots" content="index,follow">
+<title>계정 삭제 및 데이터 파기 안내 — 모두의 채팅</title>
+<style>
+  :root { --coral:#FF5A7E; --coral-d:#D92A58; --coral-l:#FFE7EE; --ink:#1F1A1C; --ink2:#4A4247; --muted:#857B80; --line:#EFE3E6; --bg:#FFF7F8; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background:var(--bg); color:var(--ink); line-height:1.78; font-size:15.5px;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",Roboto,sans-serif;
+    -webkit-text-size-adjust:100%; word-break:keep-all; overflow-wrap:anywhere; }
+  a { color:var(--coral-d); font-weight:700; text-decoration:none; }
+  a:hover, a:focus { text-decoration:underline; }
+  .topbar { position:sticky; top:0; z-index:20; background:rgba(255,255,255,.95); border-bottom:1px solid var(--line); }
+  .topbar .in { max-width:880px; margin:0 auto; padding:9px 18px; display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; }
+  .topbar .name { font-size:13px; font-weight:800; color:var(--coral-d); letter-spacing:-.2px; }
+  .topbar nav { display:flex; gap:6px; flex-wrap:wrap; }
+  .topbar nav a { font-size:12.5px; font-weight:700; padding:5px 10px; border-radius:999px; background:#FFF3F6; border:1px solid var(--line); color:var(--ink2); white-space:nowrap; }
+  .topbar nav a[aria-current="page"] { background:var(--coral); color:#fff; border-color:var(--coral); }
+  .page { max-width:880px; margin:0 auto; padding:0 20px 72px; background:#fff; }
+  header.doc { padding:28px 0 18px; border-bottom:2px solid var(--coral); margin-bottom:20px; }
+  .brand { display:inline-flex; align-items:center; gap:7px; font-weight:800; color:var(--coral-d); font-size:13px; background:var(--coral-l); padding:5px 12px; border-radius:999px; }
+  h1 { font-size:clamp(24px,5vw,31px); font-weight:800; letter-spacing:-.6px; margin:14px 0 8px; line-height:1.3; }
+  .meta { color:var(--muted); font-size:13px; display:flex; flex-wrap:wrap; gap:4px 14px; }
+  .meta b { color:var(--ink2); font-weight:700; }
+  h2 { font-size:clamp(18px,3.4vw,20px); font-weight:800; letter-spacing:-.3px; margin:34px 0 10px; padding:2px 0 2px 11px; border-left:5px solid var(--coral); scroll-margin-top:64px; line-height:1.4; }
+  h3 { font-size:16px; font-weight:800; margin:20px 0 6px; color:var(--ink); scroll-margin-top:64px; }
+  p, li { color:var(--ink2); }
+  p { margin:8px 0; }
+  ul, ol { padding-left:20px; margin:8px 0; }
+  li { margin:4px 0; }
+  .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:12px 0 18px; border:1px solid var(--line); border-radius:10px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; min-width:680px; }
+  table.narrow { min-width:0; }
+  th, td { border:1px solid var(--line); padding:9px 10px; text-align:left; vertical-align:top; }
+  th { background:#FFF3F6; color:var(--ink); font-weight:800; white-space:nowrap; }
+  thead th { border-top:0; }
+  tr > th:first-child, tr > td:first-child { border-left:0; }
+  tr > th:last-child, tr > td:last-child { border-right:0; }
+  tbody tr:last-child > td, tbody tr:last-child > th { border-bottom:0; }
+  .toc { background:#FFF7F9; border:1px solid #FFD6E0; border-radius:14px; padding:12px 16px 14px; margin:18px 0 6px; }
+  .toc h2 { border:0; padding:0; margin:0 0 6px; font-size:16px; }
+  .toc ol { columns:2; column-gap:28px; margin:0; padding-left:20px; font-size:13.5px; }
+  .toc li { margin:2px 0; break-inside:avoid; }
+  .toc a { font-weight:600; color:var(--ink2); }
+  .note { background:#FFF9E8; border:1px solid #FFE08A; color:#6E4A00; border-radius:12px; padding:12px 14px; font-size:13.5px; margin:16px 0; }
+  .note b { color:#5A3C00; }
+  .box { background:#FFF3F6; border:1px solid #FFD6E0; border-radius:14px; padding:14px 16px; margin:14px 0; font-size:14.5px; }
+  .box b { color:var(--ink); }
+  .danger { background:#FFF2F2; border:1px solid #FFC7C7; border-radius:14px; padding:14px 16px; margin:14px 0; font-size:14.5px; }
+  .danger b { color:#9E1C1C; }
+  .ph { background:#FFF1B8; color:#7A4E00; padding:1px 6px; border-radius:5px; font-weight:700; font-size:.94em; }
+  .pill { display:inline-block; font-size:11.5px; font-weight:800; padding:2px 8px; border-radius:999px; background:var(--coral-l); color:var(--coral-d); margin-right:4px; vertical-align:2px; }
+  .pill.gray { background:#F1EDEF; color:#5B5257; }
+  .pill.red { background:#FFE1E1; color:#B42318; }
+  .pill.green { background:#E3F4EA; color:#1E7B4F; }
+  .kv { display:grid; grid-template-columns:140px 1fr; gap:0; border:1px solid var(--line); border-radius:10px; overflow:hidden; margin:12px 0 18px; font-size:14px; }
+  .kv dt { background:#FFF3F6; font-weight:800; padding:9px 10px; border-bottom:1px solid var(--line); color:var(--ink); }
+  .kv dd { margin:0; padding:9px 10px; border-bottom:1px solid var(--line); color:var(--ink2); }
+  .kv dt:last-of-type, .kv dd:last-of-type { border-bottom:0; }
+  .step { display:flex; gap:12px; align-items:flex-start; background:#FFF5F7; border:1px solid #FFD6E0; border-radius:12px; padding:11px 14px; margin:8px 0; font-size:14.5px; }
+  .step .n { flex:none; width:26px; height:26px; border-radius:50%; background:var(--coral); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:13px; margin-top:1px; }
+  .step b { color:var(--ink); }
+  .memo { background:#F4F7FB; border:1px dashed #A9BBD4; color:#33475B; border-radius:12px; padding:12px 14px; font-size:13px; margin:16px 0; }
+  .memo b { color:#1F3348; }
+  footer.doc { margin-top:44px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+  footer.doc p { color:var(--muted); }
+  .footlinks { display:flex; gap:8px; flex-wrap:wrap; margin:10px 0; }
+  .footlinks a { background:#FFF3F6; border:1px solid var(--line); border-radius:999px; padding:6px 12px; font-size:13px; }
+  .backtop { display:inline-block; margin-top:10px; font-size:12.5px; color:var(--muted); font-weight:700; }
+  @media (max-width:600px) { .toc ol { columns:1; } .kv { grid-template-columns:1fr; } .kv dt { border-bottom:0; } }
+  @media (max-width:520px) { body { font-size:15px; } .page { padding:0 14px 52px; } th { white-space:normal; } header.doc { padding-top:22px; } }
+  @media print { body { background:#fff; } .topbar, .toc, .backtop { display:none; } .page { max-width:none; padding:0; } h2 { break-after:avoid; } .table-wrap { overflow:visible; } }
+</style>
+</head>
+<body>
+
+<nav class="topbar" aria-label="법무 문서 바로가기">
+  <div class="in">
+    <span class="name">모두의 채팅 · 법무 문서</span>
+    <nav>
+      <a href="./terms-of-service.html">이용약관</a>
+      <a href="./privacy-policy.html">개인정보처리방침</a>
+      <a href="./account-deletion.html" aria-current="page">계정 삭제 안내</a>
+    </nav>
+  </div>
+</nav>
+
+<div class="page" id="top">
+  <header class="doc">
+    <span class="brand">모두의 채팅 · 계정 삭제 · v2.0 상세본</span>
+    <h1>계정 삭제 및 데이터 파기 안내</h1>
+    <div class="meta">
+      <span>시행일: 2027년 1월 1일</span>
+      <span>버전: <b>2.0</b> (상세본)</span>
+      <span>이 페이지 URL: https://soisdos-wq.github.io/soon/modu-chat/account-deletion.html</span>
+    </div>
+  </header>
+
+  <div class="note">
+    <b>이 페이지는 Google Play 데이터 안전(Data Safety)의 "계정 삭제 요청" 안내 페이지입니다.</b> 계정 삭제 방법과 데이터 파기·보존 절차를 안내합니다.
+  </div>
+
+  <nav class="toc" aria-label="목차">
+    <h2>목차</h2>
+    <ol>
+      <li><a href="#d1">1. 앱 정보</a></li>
+      <li><a href="#d2">2. 계정 삭제 방법</a></li>
+      <li><a href="#d3">3. 30일 유예기간 및 철회 방법</a></li>
+      <li><a href="#d4">4. 삭제·파기·보존 항목 구분</a></li>
+      <li><a href="#d5">5. 남은 포인트 처리 유의사항</a></li>
+      <li><a href="#d6">6. 처리 일정</a></li>
+      <li><a href="#d7">7. 문의처 및 관련 문서</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="d1">1. 앱 정보</h2>
+  <dl class="kv">
+    <dt>앱</dt><dd>모두의 채팅 (Modu Chat) — 패키지 <code>com.soon.moduchat</code></dd>
+    <dt>운영사(상호)</dt><dd>루프웍스 (Loop Works)</dd>
+    <dt>대표자(법적 사업자)</dt><dd>박순서</dd>
+    <dt>사업자등록번호</dt><dd>102-16-22392</dd>
+    <dt>이용 연령</dt><dd>만 19세 이상 전용</dd>
+    <dt>계정 삭제 문의</dt><dd><strong>soisdos@naver.com</strong></dd>
+    <dt>통신판매업 신고번호</dt><dd>2027년 1월 신고 예정 (신고 완료 후 반영)</dd>
+    <dt>사업장 주소</dt><dd>세종특별자치시 반곡9길 4, 30145</dd>
+  </dl>
+
+  <h2 id="d2">2. 계정 삭제 방법</h2>
+  <h3>방법 A — 앱에서 직접 삭제 (권장)</h3>
+  <div class="step"><div class="n">1</div><div><b>모두의 채팅</b> 앱을 열고 하단의 <b>MY</b> 탭으로 이동합니다.</div></div>
+  <div class="step"><div class="n">2</div><div><b>계정 삭제</b>(또는 설정 → 계정 관리 → 계정 삭제)를 선택합니다.</div></div>
+  <div class="step"><div class="n">3</div><div>안내 사항(유예기간·삭제 항목·남은 포인트 등)을 확인하고, 삭제 사유(선택, 500자 이내)를 입력한 뒤 <b>계정 삭제 요청</b>을 누릅니다.</div></div>
+  <div class="step"><div class="n">4</div><div>요청 즉시 계정이 <b>비활성화</b>(프로필 비노출·매칭 신청 취소·채팅방 보관·이용 제한)되고, <b>30일 유예기간</b>이 시작됩니다. 30일이 지나면 계정과 데이터가 <b>영구 삭제</b>되며, 그 전까지는 <b>삭제 철회</b>로 요청을 취소할 수 있습니다.</div></div>
+
+  <h3>방법 B — 이메일로 삭제 요청 (앱에 접속할 수 없는 경우)</h3>
+  <p>앱을 삭제했거나 로그인할 수 없는 등 앱에 접속할 수 없는 경우, 아래 이메일로 계정 삭제를 요청할 수 있습니다. 회사는 본인 확인 후 앱 내 요청과 <strong>동일한 절차(즉시 비활성화 → 30일 유예 → 영구 삭제)</strong>로 처리합니다.</p>
+  <ul>
+    <li><strong>받는 사람:</strong> <strong>soisdos@naver.com</strong></li>
+    <li><strong>제목 예시:</strong> <code>[모두의 채팅] 계정 삭제 요청</code></li>
+    <li><strong>본문에 적어 주실 내용:</strong> 가입에 사용한 휴대폰 번호(또는 소셜 로그인 이메일), 닉네임(선택), 삭제 요청 사유(선택)</li>
+    <li><strong>처리:</strong> 본인 확인 후 <strong>영업일 기준 3일 이내</strong>에 접수·처리 결과를 회신합니다. 본인 확인을 위해 추가 자료를 요청할 수 있으며, 확인이 완료되면 동일한 절차로 처리합니다.</li>
+    <li><strong>법정대리인·대리인 요청:</strong> 법정대리인 또는 대리인이 요청하는 경우 위임장·관계 증명 서류 등 본인 확인에 필요한 서류를 제출하여야 합니다.</li>
+  </ul>
+
+  <h2 id="d3">3. 30일 유예기간 및 철회 방법</h2>
+  <div class="box">
+    <p><b>30일 유예기간이란?</b> 회원이 실수로 또는 잠시 감정적으로 계정을 삭제한 경우를 대비하여, 요청 즉시 계정을 비활성화하되 <b>30일 동안 복구 가능한 상태로 보관</b>하는 기간입니다. 요청 시각으로부터 30일이 지나면 자동 파기 작업이 진행되며, 파기 후에는 <b>어떠한 방법으로도 복구할 수 없습니다.</b></p>
+  </div>
+  <ol>
+    <li><strong>요청 즉시(유예 시작):</strong> 계정 이용이 제한되고, 프로필이 다른 회원에게 노출되지 않으며, 대기 중인 매칭 신청은 취소되고, 1:1 채팅방은 보관 처리됩니다. 로그인·채팅·포인트 사용이 제한됩니다.</li>
+    <li><strong>철회 방법(유예기간 내):</strong>
+      <ul>
+        <li><strong>앱 내 철회:</strong> 유예기간 내 다시 로그인하여 계정 삭제 화면에서 <strong>"삭제 철회"</strong>를 선택합니다.</li>
+        <li><strong>이메일 철회:</strong> 유예기간 내 <strong>soisdos@naver.com</strong>으로 철회 의사를 보내면, 본인 확인 후 철회 처리합니다.</li>
+      </ul>
+    </li>
+    <li><strong>철회 효과:</strong> 철회하면 삭제 요청이 취소되고 계정이 정상 상태로 복구되어 서비스를 계속 이용할 수 있습니다.</li>
+    <li><strong>유예기간 경과 후:</strong> 30일이 지나면 자동 파기 작업(매일 1회 실행)으로 데이터가 영구 삭제됩니다. 파기 작업이 시작된 이후에는 철회·복구가 불가능합니다.</li>
+  </ol>
+
+  <h2 id="d4">4. 삭제·파기·보존 항목 구분</h2>
+  <p>계정 삭제 요청 시점, 30일 유예기간 경과 후, 법령에 따라 보존되는 항목을 다음과 같이 구분합니다.</p>
+  <div class="table-wrap">
+    <table>
+      <caption>계정 삭제 시 데이터 처리 구분</caption>
+      <thead>
+        <tr>
+          <th scope="col">구분</th>
+          <th scope="col">시점</th>
+          <th scope="col">대상 항목</th>
+          <th scope="col">처리 내용</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row"><span class="pill">즉시</span> 이용 제한·비활성화</th>
+          <td>삭제 요청 즉시</td>
+          <td>계정 전체(프로필 노출, 매칭 신청, 1:1 채팅방, 로그인·채팅·포인트 사용)</td>
+          <td>프로필 비노출, 대기 중 매칭 신청 취소, 1:1 채팅방 보관(아카이브), 로그인·채팅·포인트 사용 제한. 계정은 30일 동안 복구 가능한 상태로 보관</td>
+        </tr>
+        <tr>
+          <th scope="row"><span class="pill red">유예 후 파기</span> 영구 삭제</th>
+          <td>30일 유예기간 경과 후 (매일 1회 자동 파기)</td>
+          <td><strong>계정·인증</strong>: 소셜 로그인 식별자(이메일·고유 ID), 계정 ID, 인증 상태·인증 시각, 휴대폰 번호 HMAC 해시<br><strong>프로필</strong>: 닉네임, 성별, 생년월일, 지역(시·도·동네), 직업, 자기소개, 키, 음주·흡연 여부, 관심사, 관심(하트) 내역<br><strong>프로필 사진</strong>: 업로드한 사진(최대 3장) 및 저장소(Storage) 파일<br><strong>매칭·채팅</strong>: 보낸·받은 매칭 신청, 1:1 채팅방·메시지(텍스트·사진), 읽음·접속 상태·최근 접속 시각, 차단 목록<br><strong>포인트</strong>: 보유 포인트 잔액, 적립·사용 원장(가입 이벤트·광고 보상·결제·입장료·환불 내역)<br><strong>기타</strong>: 광고 보상 이력, 신고 내역 중 본인 관련 기록, 계정 식별 정보</td>
+          <td>복구할 수 없는 방법으로 <strong>영구 삭제</strong>. 저장소 사진 삭제 → 인증 계정 및 연동 데이터 연쇄 삭제 → 완료 기록 순서로 진행되며, 파기 후 복구 불가</td>
+        </tr>
+        <tr>
+          <th scope="row"><span class="pill gray">법령상 보존</span> 분리 보관</th>
+          <td>삭제 요청 후에도 해당 기간 동안 분리 보관 → 기간 경과 후 파기</td>
+          <td><strong>결제·거래 기록</strong>(구매 토큰, 주문번호, 상품 ID, 결제 금액·통화, 지급 포인트, 구매·검증·환불 시각·상태) — 「전자상거래법 시행령」 제6조 <strong>5년</strong><br><strong>계약·청약철회 기록</strong> — 같은 법 <strong>5년</strong><br><strong>소비자 불만·분쟁처리 기록</strong>(문의·신고·이의신청·분쟁 처리) — 같은 법 <strong>3년</strong><br><strong>표시·광고 기록</strong>(이벤트·광고 고지 등) — 같은 법 <strong>6개월</strong><br><strong>로그인 기록·접속지 추적자료</strong>(접속 IP·접속 시각 등) — 「통신비밀보호법 시행령」 제41조 <strong>3개월</strong><br><strong>관리자 감사 로그</strong>(<code>admin_audit_log</code>: 관리자 열람·제재·계정 파기 기록) — 이 방침·약관에 따른 안전성 확보조치·감사 목적 <strong>영구</strong>(임의 수정·삭제 금지)</td>
+          <td>해당 목적 외로 이용하지 않으며, 보존기간이 끝나면 지체 없이 파기</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note"><b>안내.</b> 위 법령상 보존 항목은 법령 개정에 따라 달라질 수 있습니다. 「개인정보 보호법」·「전자상거래법」·「통신비밀보호법」 등 관련 법령 및 세부 기준은 <a href="./privacy-policy.html">개인정보처리방침</a> 제5조에서 확인할 수 있습니다.</div>
+
+  <h2 id="d5">5. 남은 포인트 처리 유의사항</h2>
+  <div class="danger">
+    <p><b>중요.</b> 계정을 삭제하면 <b>보유 중인 유료 포인트와 무상(무료) 포인트는 모두 소멸</b>하며, 유예기간 경과 후 복구·환불할 수 없습니다. 미사용 유료 포인트에 대한 환불을 원하는 경우에는 <b>계정 삭제를 요청하기 전에</b> 먼저 환불 절차를 진행해 주세요.</p>
+  </div>
+  <ul>
+    <li><strong>유료 포인트:</strong> 계정 삭제 요청 즉시 사용이 제한되고, 30일 유예기간 경과 후 소멸합니다. <strong>구매일로부터 7일 이내이고 사용하지 않은 유료 포인트</strong>는 <a href="./terms-of-service.html">이용약관</a> 제11조에 따라 계정 삭제 요청 전에 전액 환불을 요청할 수 있습니다. 일부 사용한 경우에는 미사용 잔여분에 대해서만 환불을 요청할 수 있습니다.</li>
+    <li><strong>무상(무료) 포인트:</strong> 신규 가입 이벤트(2,000P)·보상형 광고(+10P, 1일 최대 10회) 등으로 지급된 무료 포인트는 현금 환불 대상이 아니며, 계정 삭제 시 소멸합니다.</li>
+    <li><strong>몰수·회수된 포인트:</strong> 부정 이용 등으로 회수·몰수된 포인트는 환불되지 않습니다.</li>
+    <li><strong>재가입 제한:</strong> 계정 삭제 후 같은 휴대폰 번호(해시)로 다시 가입하더라도 신규 가입 이벤트(2,000P)는 전화번호당 1회로 제한되어 재지급되지 않습니다.</li>
+    <li><strong>환불 문의:</strong> 포인트 환불·계정 삭제 관련 문의는 <strong>soisdos@naver.com</strong>으로 연락해 주세요.</li>
+  </ul>
+
+  <h2 id="d6">6. 처리 일정</h2>
+  <div class="step"><div class="n">1</div><div><b>삭제 요청 접수:</b> 앱 내 요청 시 즉시 계정 비활성화 및 30일 유예기간 시작(이메일 요청은 본인 확인 후 영업일 기준 3일 이내 접수).</div></div>
+  <div class="step"><div class="n">2</div><div><b>유예기간(30일):</b> 삭제 철회가 가능한 기간입니다. 유예기간 중에는 계정 이용이 제한됩니다.</div></div>
+  <div class="step"><div class="n">3</div><div><b>자동 파기(유예 종료 후 매일 1회):</b> ① 프로필 사진 Storage 객체 삭제 → ② 인증 계정 및 연동 데이터 연쇄 삭제 → ③ 삭제 요청 상태를 "완료"로 기록하고 감사 로그(<code>admin_audit_log</code>의 <code>account_purge</code>)를 남깁니다.</div></div>
+  <div class="step"><div class="n">4</div><div><b>파기 완료:</b> 파기 완료 후에는 계정과 데이터를 복구할 수 없습니다. 법령상 보존 항목은 해당 기간 동안 분리 보관 후 파기합니다.</div></div>
+
+  <h2 id="d7">7. 문의처 및 관련 문서</h2>
+  <ul>
+    <li><strong>계정 삭제·개인정보 문의:</strong> <strong>soisdos@naver.com</strong> (개인정보 보호책임자: 박순서)</li>
+    <li><strong>운영사:</strong> 루프웍스 (Loop Works) / 대표자: 박순서 / 사업자등록번호: 102-16-22392</li>
+    <li><strong>사업장 주소:</strong> 세종특별자치시 반곡9길 4, 30145 / <strong>이메일:</strong> <strong>soisdos@naver.com</strong></li>
+    <li><strong>통신판매업 신고번호:</strong> 2027년 1월 신고 예정 (신고 완료 후 반영)</li>
+  </ul>
+  <div class="box">
+    <p><strong>관련 문서:</strong> <a href="./privacy-policy.html">개인정보처리방침</a> · <a href="./terms-of-service.html">이용약관</a></p>
+  </div>
+
+
+  <footer class="doc">
+    <div class="footlinks">
+      <a href="./privacy-policy.html">개인정보처리방침</a>
+      <a href="./terms-of-service.html">이용약관</a>
+    </div>
+    <p>루프웍스 (Loop Works) · 대표 박순서 · 사업자등록번호 102-16-22392 · 이메일 soisdos@naver.com</p>
+    <a class="backtop" href="#top">↑ 맨 위로</a>
+  </footer>
+</div>
+</body>
+</html>
