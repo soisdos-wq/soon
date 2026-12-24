@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 0
+  "running": 2
  },
  "routine": [
   {
@@ -1398,13 +1398,24 @@
  },
  "schedules": [
   {
+   "dir": "🌍-어스2-매일-클레임",
+   "title": "🌍 어스2 매일 클레임",
+   "emoji": "🌍",
+   "name": "어스2 매일 클레임",
+   "cycle": "매일 10:00",
+   "next_run": "2026-12-24T01:03:00Z",
+   "last_run": "2026-12-23T01:04:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
    "dir": "🌐-외부-대시보드-1일-3회-업데이트",
    "title": "🌐 외부 대시보드 1일 3회 업데이트",
    "emoji": "🌐",
    "name": "외부 대시보드 1일 3회 업데이트",
    "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-23T07:04:00Z",
-   "last_run": "2026-12-23T01:04:00Z",
+   "next_run": "2026-12-24T01:03:00Z",
+   "last_run": "2026-12-23T13:04:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1414,41 +1425,8 @@
    "emoji": "🟢",
    "name": "LINE 스티커 매일 20세트 등록 (13시 정지 10 · 17시 동작 10, 5개국어)",
    "cycle": "매일 13:00 · 매일 17:00",
-   "next_run": "2026-12-23T08:04:00Z",
-   "last_run": "2026-12-23T04:04:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "📊-부업·앱-일일-성과-보고",
-   "title": "📊 부업·앱 일일 성과 보고",
-   "emoji": "📊",
-   "name": "부업·앱 일일 성과 보고",
-   "cycle": "매일 21:00",
-   "next_run": "2026-12-23T12:04:00Z",
-   "last_run": "2026-12-22T12:04:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "✍️-네이버-블로그-매일-초안-준비",
-   "title": "✍️ 네이버 블로그 매일 초안 준비",
-   "emoji": "✍️",
-   "name": "네이버 블로그 매일 초안 준비",
-   "cycle": "매일 09:00",
-   "next_run": "2026-12-24T00:03:00Z",
-   "last_run": "2026-12-23T00:04:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🌍-어스2-매일-클레임",
-   "title": "🌍 어스2 매일 클레임",
-   "emoji": "🌍",
-   "name": "어스2 매일 클레임",
-   "cycle": "매일 10:00",
-   "next_run": "2026-12-24T01:03:00Z",
-   "last_run": "2026-12-23T01:04:00Z",
+   "next_run": "2026-12-24T04:03:00Z",
+   "last_run": "2026-12-23T08:04:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1471,6 +1449,28 @@
    "cycle": "12/23 15:00 · 12/24 15:00 · 12/31 17:30",
    "next_run": "2026-12-24T06:03:00Z",
    "last_run": "2026-12-23T06:04:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "📊-부업·앱-일일-성과-보고",
+   "title": "📊 부업·앱 일일 성과 보고",
+   "emoji": "📊",
+   "name": "부업·앱 일일 성과 보고",
+   "cycle": "매일 21:00",
+   "next_run": "2026-12-24T12:03:00Z",
+   "last_run": "2026-12-23T12:04:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "✍️-네이버-블로그-매일-초안-준비",
+   "title": "✍️ 네이버 블로그 매일 초안 준비",
+   "emoji": "✍️",
+   "name": "네이버 블로그 매일 초안 준비",
+   "cycle": "매일 09:00",
+   "next_run": "2026-12-25T00:09:00Z",
+   "last_run": "2026-12-24T00:03:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1510,53 +1510,53 @@
  ],
  "handoffs": [
   {
-   "title": "🎬 사유실험실 3번 예약 및 기존 영상 댓글 작성",
-   "dir": "🎬-사유실험실-3번-예약-및-기존-영상-댓글-작성",
-   "state": "done",
-   "created": "2026-12-23T06:35:07.009718Z",
-   "finished": "2026-12-23T06:59:25.927721Z"
+   "title": "🎬 Paper Harbor 해일 4편 업로드",
+   "dir": "🎬-paper-harbor-해일-4편-업로드",
+   "state": "running",
+   "created": "2026-12-23T23:19:36.790040Z",
+   "finished": ""
   },
   {
-   "title": "🟢 12-23 LINE 동작 스티커 4세트 선제출",
-   "dir": "🟢-12-23-line-동작-스티커-4세트-선제출",
-   "state": "done",
-   "created": "2026-12-23T06:26:04.027900Z",
-   "finished": "2026-12-23T06:44:33.767099Z"
+   "title": "✍️ 12-24 네이버 블로그 초안 준비",
+   "dir": "✍️-12-24-네이버-블로그-초안-준비",
+   "state": "running",
+   "created": "2026-12-24T00:03:56.779187Z",
+   "finished": ""
   },
   {
-   "title": "🎁 방송통계포털 퀴즈 당첨 확인",
-   "dir": "🎁-방송통계포털-퀴즈-당첨-확인",
+   "title": "✨ Thought Lab 채널 브랜딩 적용",
+   "dir": "✨-thought-lab-채널-브랜딩-적용",
    "state": "done",
-   "created": "2026-12-23T06:07:37.156288Z",
-   "finished": "2026-12-23T06:10:38.393090Z"
+   "created": "2026-12-23T22:14:53.977780Z",
+   "finished": "2026-12-23T22:39:11.508096Z"
   },
   {
-   "title": "🔄 사유실험실 채널 브랜딩 원복",
-   "dir": "🔄-사유실험실-채널-브랜딩-원복",
+   "title": "🚀 모두의 채팅 Play Console·AAB 빌드",
+   "dir": "🚀-모두의-채팅-play-console-aab-빌드",
    "state": "done",
-   "created": "2026-12-23T05:57:49.816048Z",
-   "finished": "2026-12-23T06:03:36.385485Z"
+   "created": "2026-12-23T21:39:42.856054Z",
+   "finished": "2026-12-23T22:33:28.128840Z"
   },
   {
-   "title": "🌍 12-23 Gumroad 신규 상품 2종 등록",
-   "dir": "🌍-12-23-gumroad-신규-상품-2종-등록",
+   "title": "🔒 사유실험실 1·2편 Drive 공유 닫기",
+   "dir": "🔒-사유실험실-1-2편-drive-공유-닫기",
    "state": "done",
-   "created": "2026-12-23T05:04:35.086061Z",
-   "finished": "2026-12-23T05:51:14.326355Z"
+   "created": "2026-12-23T21:49:54.802330Z",
+   "finished": "2026-12-23T21:50:19.918283Z"
   },
   {
-   "title": "📦 인스타 배송형 무료 체험단 신청",
-   "dir": "📦-인스타-배송형-무료-체험단-신청",
+   "title": "📂 사유실험실 1·2편 Drive 공유 열기",
+   "dir": "📂-사유실험실-1-2편-drive-공유-열기",
    "state": "done",
-   "created": "2026-12-23T04:39:26.999866Z",
-   "finished": "2026-12-23T05:10:28.477974Z"
+   "created": "2026-12-23T21:45:12.248458Z",
+   "finished": "2026-12-23T21:45:50.407629Z"
   },
   {
-   "title": "🟢 12-23 LINE 정지 스티커 10세트 심사 제출",
-   "dir": "🟢-12-23-line-정지-스티커-10세트-심사-제출",
+   "title": "🚀 모두의 채팅 Supabase·AdMob 실연동",
+   "dir": "🚀-모두의-채팅-supabase-admob-실연동",
    "state": "done",
-   "created": "2026-12-23T02:22:10.377309Z",
-   "finished": "2026-12-23T02:59:29.697702Z"
+   "created": "2026-12-23T12:59:54.841713Z",
+   "finished": "2026-12-23T21:39:29.325583Z"
   }
  ],
  "projects_meta": {
@@ -1610,6 +1610,65 @@
   }
  },
  "blog_posts": [
+  {
+   "id": "2026-12-24-attendance",
+   "date": "2026-12-24",
+   "order": 9,
+   "title": "엑셀 자동화 양식, 입사일 1개만 넣으면 잔여 연차와 52시간 초과까지 잡는다는데?",
+   "category": "엑셀 자동화 > 매크로·서식",
+   "tags": [
+    "#엑셀자동화양식",
+    "#근태관리",
+    "#연차관리",
+    "#52시간",
+    "#연장근로",
+    "#엑셀자동화",
+    "#총무업무"
+   ],
+   "chars": 994,
+   "status": "미발행",
+   "status_tone": "waiting",
+   "published_url": "",
+   "published_at": "",
+   "memo": "2026-12-24 초안 · 대시보드 반영 완료 (사용자 직접 발행 대기)",
+   "source": "side-hustle/ai-automation/drafts/2026-12-24-marked.txt",
+   "headings": [
+    "엑셀 자동화 양식, 왜 매번 다시 만드나",
+    "시트 6개, 입력은 출퇴근기록 한 곳이면 된다",
+    "연차는 입사일만 있으면 알아서 계산된다",
+    "주 52시간과 연장 12시간 초과까지 표시된다",
+    "키트는 크몽에 준비 중이다"
+   ],
+   "images": [
+    {
+     "file": "post9_thumb.png",
+     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-24-attendance/post9_thumb.png",
+     "preview": "blog-assets/2026-12-24-attendance/post9_thumb.png",
+     "rel": "side-hustle/ai-automation/blog-images/2026-12-24/post9_thumb.png",
+     "alt": "엑셀 자동화 양식 근태 연차 대표 이미지",
+     "role": "대표",
+     "after": "우리 회사 출퇴근 기록에 맞는 양식은 드물다.",
+     "w": 1200,
+     "h": 630,
+     "bytes": 83499
+    },
+    {
+     "file": "post9_flow.png",
+     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-24-attendance/post9_flow.png",
+     "preview": "blog-assets/2026-12-24-attendance/post9_flow.png",
+     "rel": "side-hustle/ai-automation/blog-images/2026-12-24/post9_flow.png",
+     "alt": "근태 연차 자동화 3단계와 시트 6개 구성",
+     "role": "",
+     "after": "연차와 한도는 참고용이니 취업규칙과 근로기준법 확인이 필요하다.",
+     "w": 1240,
+     "h": 880,
+     "bytes": 108310
+    }
+   ],
+   "html_title": "<h1 style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 24px; font-weight: 700; line-height: 1.45; color: #1f2328; margin: 0 0 24px;\">엑셀 자동화 양식, 입사일 1개만 넣으면 잔여 연차와 52시간 초과까지 잡는다는데?</h1>",
+   "html_body": "<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #666666; margin: 0 0 18px;\">작성자 : 인생어울림</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">엑셀 자동화 양식, 왜 매번 다시 만드나</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에서 <span style=\"background-color: #fff8b2; color: #1f2328;\">엑셀 자동화 양식</span>을 검색하면 전자책과 템플릿이 <span style=\"background-color: #fff8b2; color: #1f2328;\">677건</span> 나온다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">상위 <span style=\"background-color: #fff8b2; color: #1f2328;\">40개</span> 중 리뷰가 달린 상품은 <span style=\"background-color: #fff8b2; color: #1f2328;\">10개</span>, 가격 중앙값은 <span style=\"background-color: #fff8b2; color: #1f2328;\">12,000원</span>이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">2026년 12월 16일</span> 기준이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">우리 회사 출퇴근 기록에 맞는 양식은 드물다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-24-attendance/post9_thumb.png\" alt=\"엑셀 자동화 양식 근태 연차 대표 이미지\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">시트 6개, 입력은 출퇴근기록 한 곳이면 된다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">시트는 안내, 설정, 직원명부, 출퇴근기록, 연차집계, 연장근로집계 <span style=\"background-color: #fff8b2; color: #1f2328;\">6개</span>다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">직원명부는 최대 <span style=\"background-color: #fff8b2; color: #1f2328;\">20명</span>, 출퇴근기록에는 일자, 사번, 구분, 출근시간, 퇴근시간, 휴게만 적는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">샘플 <span style=\"background-color: #fff8b2; color: #1f2328;\">210행</span>에 수식은 <span style=\"background-color: #fff8b2; color: #1f2328;\">300행</span>까지 깔려 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">구분에 연차나 반차를 적으면 <span style=\"background-color: #fff8b2; color: #1f2328;\">1일</span>과 <span style=\"background-color: #fff8b2; color: #1f2328;\">0.5일</span>이 차감된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">연차는 입사일만 있으면 알아서 계산된다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">연차집계는 입사일과 기준일로 근속연수를 세어 발생 연차를 뽑는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">1년 미만은 매달 1일씩 최대 <span style=\"background-color: #fff8b2; color: #1f2328;\">11일</span>, 1년 이상은 <span style=\"background-color: #fff8b2; color: #1f2328;\">15일</span>에서 2년마다 1일씩 최대 <span style=\"background-color: #fff8b2; color: #1f2328;\">25일</span>이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">2026년 12월 16일</span> 기준 7년 차 E001은 <span style=\"background-color: #fff8b2; color: #1f2328;\">18일</span> 중 2.5일을 써 <span style=\"background-color: #fff8b2; color: #1f2328;\">15.5일</span>이 남았다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">9개월 차 E005는 <span style=\"background-color: #fff8b2; color: #1f2328;\">9일</span> 중 2.5일을 써서 <span style=\"background-color: #fff8b2; color: #1f2328;\">6.5일</span>이 남는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">주 52시간과 연장 12시간 초과까지 표시된다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">연장근로집계는 직원별 1월부터 12월까지 연장근로를 모은다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">C15</span>에 점검 주 시작일을 넣으면 그 주 근로시간을 한도와 비교한다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">2026-12-07</span> 주 E004는 <span style=\"background-color: #fff8b2; color: #1f2328;\">55.0시간</span>, 연장 <span style=\"background-color: #fff8b2; color: #1f2328;\">15.0시간</span>으로 두 한도를 각각 3시간 넘겨 초과로 찍혔다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">한도는 주 <span style=\"background-color: #fff8b2; color: #1f2328;\">52시간</span>, 연장 <span style=\"background-color: #fff8b2; color: #1f2328;\">12시간</span>이고 설정에서 바꿀 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">연차와 한도는 참고용이니 취업규칙과 근로기준법 확인이 필요하다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-24-attendance/post9_flow.png\" alt=\"근태 연차 자동화 3단계와 시트 6개 구성\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">키트는 크몽에 준비 중이다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이 템플릿은 경리/총무 엑셀 반복업무 삭제 키트에 들어 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">엑셀 <span style=\"background-color: #fff8b2; color: #1f2328;\">5종</span>과 <span style=\"background-color: #fff8b2; color: #1f2328;\">65쪽</span> PDF, 복붙 프롬프트 <span style=\"background-color: #fff8b2; color: #1f2328;\">60선</span>을 묶었다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">키트 전체 수식 <span style=\"background-color: #fff8b2; color: #1f2328;\">6,369개</span>를 재계산해 오류 <span style=\"background-color: #fff8b2; color: #1f2328;\">0건</span>을 확인했다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에 올려 심사 중이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">다른 상품은 크몽 전문가 페이지에서 볼 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://kmong.com/@고개든육개장6850\" style=\"color: #1a6fd4; text-decoration: underline;\">https://kmong.com/@고개든육개장6850</a></p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://blog.naver.com/soisdos/224523723679\" style=\"color: #1a6fd4; text-decoration: underline;\">https://blog.naver.com/soisdos/224523723679</a></p>",
+   "plain_body": "작성자 : 인생어울림\n\n\n엑셀 자동화 양식, 왜 매번 다시 만드나\n\n크몽에서 엑셀 자동화 양식을 검색하면 전자책과 템플릿이 677건 나온다.\n\n상위 40개 중 리뷰가 달린 상품은 10개, 가격 중앙값은 12,000원이다.\n\n2026년 12월 16일 기준이다.\n\n우리 회사 출퇴근 기록에 맞는 양식은 드물다.\n\n\n시트 6개, 입력은 출퇴근기록 한 곳이면 된다\n\n시트는 안내, 설정, 직원명부, 출퇴근기록, 연차집계, 연장근로집계 6개다.\n\n직원명부는 최대 20명, 출퇴근기록에는 일자, 사번, 구분, 출근시간, 퇴근시간, 휴게만 적는다.\n\n샘플 210행에 수식은 300행까지 깔려 있다.\n\n구분에 연차나 반차를 적으면 1일과 0.5일이 차감된다.\n\n\n연차는 입사일만 있으면 알아서 계산된다\n\n연차집계는 입사일과 기준일로 근속연수를 세어 발생 연차를 뽑는다.\n\n1년 미만은 매달 1일씩 최대 11일, 1년 이상은 15일에서 2년마다 1일씩 최대 25일이다.\n\n2026년 12월 16일 기준 7년 차 E001은 18일 중 2.5일을 써 15.5일이 남았다.\n\n9개월 차 E005는 9일 중 2.5일을 써서 6.5일이 남는다.\n\n\n주 52시간과 연장 12시간 초과까지 표시된다\n\n연장근로집계는 직원별 1월부터 12월까지 연장근로를 모은다.\n\nC15에 점검 주 시작일을 넣으면 그 주 근로시간을 한도와 비교한다.\n\n2026-12-07 주 E004는 55.0시간, 연장 15.0시간으로 두 한도를 각각 3시간 넘겨 초과로 찍혔다.\n\n한도는 주 52시간, 연장 12시간이고 설정에서 바꿀 수 있다.\n\n연차와 한도는 참고용이니 취업규칙과 근로기준법 확인이 필요하다.\n\n\n키트는 크몽에 준비 중이다\n\n이 템플릿은 경리/총무 엑셀 반복업무 삭제 키트에 들어 있다.\n\n엑셀 5종과 65쪽 PDF, 복붙 프롬프트 60선을 묶었다.\n\n키트 전체 수식 6,369개를 재계산해 오류 0건을 확인했다.\n\n크몽에 올려 심사 중이다.\n\n다른 상품은 크몽 전문가 페이지에서 볼 수 있다.\n\nhttps://kmong.com/@고개든육개장6850\n\nhttps://blog.naver.com/soisdos/224523723679"
+  },
   {
    "id": "2026-12-23-expense",
    "date": "2026-12-23",
@@ -2133,9 +2192,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-23 16:05",
-  "generated_at_iso": "2026-12-23T16:05:10+09:00",
-  "next_update": "12-23 22:00",
+  "generated_at": "2026-12-24 09:07",
+  "generated_at_iso": "2026-12-24T09:07:02+09:00",
+  "next_update": "12-24 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
