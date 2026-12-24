@@ -97,7 +97,7 @@
      "value": "블로그 원고 탭"
     }
    ],
-   "recent": "12-23 「지출결의서 양식, 결의번호 1개만 고르면 …」 원고 준비(대시보드 복사 탭) · 누적 발행 6편",
+   "recent": "12-24 「엑셀 자동화 양식, 입사일 1개만 넣으면 …」 원고 준비(대시보드 복사 탭) · 누적 발행 6편",
    "next": "매일 09:00 원고를 대시보드 「블로그 원고」 탭에 게시 → 복사해 발행 · 네이버 로그인 차단 해소 시 새 규칙 3편 재적용",
    "steps": [
     {
@@ -766,10 +766,10 @@
     },
     {
      "label": "다음",
-     "value": "12-24 10:03"
+     "value": "12-25 10:09"
     }
    ],
-   "recent": "12-23 10:04 자동 클레임(누적 7회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
+   "recent": "12-24 10:03 자동 클레임(누적 8회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -814,10 +814,10 @@
    {
     "channel": "어스2",
     "owner": "1호",
-    "note": "E-ther 클레임 7회 (12-17~12-22)",
-    "applied": 7,
+    "note": "E-ther 클레임 8회 (12-17~12-22)",
+    "applied": 8,
     "pending": 0,
-    "done": 7,
+    "done": 8,
     "rejected": 0
    },
    {
@@ -930,9 +930,9 @@
    }
   ],
   "total": {
-   "applied": 150,
+   "applied": 151,
    "pending": 78,
-   "done": 58,
+   "done": 59,
    "rejected": 14
   }
  },
@@ -1398,17 +1398,6 @@
  },
  "schedules": [
   {
-   "dir": "🌍-어스2-매일-클레임",
-   "title": "🌍 어스2 매일 클레임",
-   "emoji": "🌍",
-   "name": "어스2 매일 클레임",
-   "cycle": "매일 10:00",
-   "next_run": "2026-12-24T01:03:00Z",
-   "last_run": "2026-12-23T01:04:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
    "dir": "🌐-외부-대시보드-1일-3회-업데이트",
    "title": "🌐 외부 대시보드 1일 3회 업데이트",
    "emoji": "🌐",
@@ -1475,6 +1464,17 @@
    "paused": false
   },
   {
+   "dir": "🌍-어스2-매일-클레임",
+   "title": "🌍 어스2 매일 클레임",
+   "emoji": "🌍",
+   "name": "어스2 매일 클레임",
+   "cycle": "매일 10:00",
+   "next_run": "2026-12-25T01:09:00Z",
+   "last_run": "2026-12-24T01:03:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
    "dir": "📚-amazon-kdp-매일-신규-도서-등록",
    "title": "📚 Amazon KDP 주 2회(월·수) 신규 도서 등록",
    "emoji": "📚",
@@ -1517,11 +1517,18 @@
    "finished": ""
   },
   {
+   "title": "🌍 12-24 어스2 매일 클레임",
+   "dir": "🌍-12-24-어스2-매일-클레임",
+   "state": "running",
+   "created": "2026-12-24T01:03:25.192934Z",
+   "finished": ""
+  },
+  {
    "title": "✍️ 12-24 네이버 블로그 초안 준비",
    "dir": "✍️-12-24-네이버-블로그-초안-준비",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-24T00:03:56.779187Z",
-   "finished": ""
+   "finished": "2026-12-24T00:12:26.444150Z"
   },
   {
    "title": "✨ Thought Lab 채널 브랜딩 적용",
@@ -1550,13 +1557,6 @@
    "state": "done",
    "created": "2026-12-23T21:45:12.248458Z",
    "finished": "2026-12-23T21:45:50.407629Z"
-  },
-  {
-   "title": "🚀 모두의 채팅 Supabase·AdMob 실연동",
-   "dir": "🚀-모두의-채팅-supabase-admob-실연동",
-   "state": "done",
-   "created": "2026-12-23T12:59:54.841713Z",
-   "finished": "2026-12-23T21:39:29.325583Z"
   }
  ],
  "projects_meta": {
@@ -2192,9 +2192,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-24 09:07",
-  "generated_at_iso": "2026-12-24T09:07:02+09:00",
-  "next_update": "12-24 10:00",
+  "generated_at": "2026-12-24 10:03",
+  "generated_at_iso": "2026-12-24T10:03:40+09:00",
+  "next_update": "12-24 16:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
