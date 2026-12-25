@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 1
+  "running": 0
  },
  "routine": [
   {
@@ -97,7 +97,7 @@
      "value": "블로그 원고 탭"
     }
    ],
-   "recent": "12-24 「엑셀 자동화 양식, 입사일 1개만 넣으면 …」 원고 준비(대시보드 복사 탭) · 누적 발행 6편",
+   "recent": "12-25 「법인카드 영수증 지출결의서 엑셀 자동화, …」 원고 준비(대시보드 복사 탭) · 누적 발행 6편",
    "next": "매일 09:00 원고를 대시보드 「블로그 원고」 탭에 게시 → 복사해 발행 · 네이버 로그인 차단 해소 시 새 규칙 3편 재적용",
    "steps": [
     {
@@ -769,7 +769,7 @@
      "value": "12-25 10:09"
     }
    ],
-   "recent": "12-24 10:03 자동 클레임(누적 8회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
+   "recent": "12-24 10:03 자동 클레임(누적 9회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -814,10 +814,10 @@
    {
     "channel": "어스2",
     "owner": "1호",
-    "note": "E-ther 클레임 8회 (12-17~12-22)",
-    "applied": 8,
+    "note": "E-ther 클레임 9회 (12-17~12-22)",
+    "applied": 9,
     "pending": 0,
-    "done": 8,
+    "done": 9,
     "rejected": 0
    },
    {
@@ -930,9 +930,9 @@
    }
   ],
   "total": {
-   "applied": 153,
+   "applied": 154,
    "pending": 78,
-   "done": 61,
+   "done": 62,
    "rejected": 14
   }
  },
@@ -1398,17 +1398,6 @@
  },
  "schedules": [
   {
-   "dir": "✍️-네이버-블로그-매일-초안-준비",
-   "title": "✍️ 네이버 블로그 매일 초안 준비",
-   "emoji": "✍️",
-   "name": "네이버 블로그 매일 초안 준비",
-   "cycle": "매일 09:00",
-   "next_run": "2026-12-25T00:09:00Z",
-   "last_run": "2026-12-24T00:03:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
    "dir": "🌍-어스2-매일-클레임",
    "title": "🌍 어스2 매일 클레임",
    "emoji": "🌍",
@@ -1464,6 +1453,17 @@
    "paused": false
   },
   {
+   "dir": "✍️-네이버-블로그-매일-초안-준비",
+   "title": "✍️ 네이버 블로그 매일 초안 준비",
+   "emoji": "✍️",
+   "name": "네이버 블로그 매일 초안 준비",
+   "cycle": "매일 09:00",
+   "next_run": "2026-12-26T00:05:00Z",
+   "last_run": "2026-12-25T00:09:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
    "dir": "📚-amazon-kdp-매일-신규-도서-등록",
    "title": "📚 Amazon KDP 주 2회(월·수) 신규 도서 등록",
    "emoji": "📚",
@@ -1512,9 +1512,9 @@
   {
    "title": "✍️ 12-25 네이버 블로그 원고 대시보드 반영",
    "dir": "✍️-12-25-네이버-블로그-원고-대시보드-반영",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-24T22:31:20.977784Z",
-   "finished": ""
+   "finished": "2026-12-24T22:46:46.309657Z"
   },
   {
    "title": "📜 모두의 채팅 약관 v3 GitHub Pages 배포",
@@ -2123,9 +2123,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-25 07:44",
-  "generated_at_iso": "2026-12-25T07:44:13+09:00",
-  "next_update": "12-25 10:00",
+  "generated_at": "2026-12-25 10:09",
+  "generated_at_iso": "2026-12-25T10:09:32+09:00",
+  "next_update": "12-25 16:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
