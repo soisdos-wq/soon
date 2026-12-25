@@ -5,7 +5,9 @@
  *  - 이중 모드: DEMO/MOCK(기본, 오프라인) ↔ LIVE(Supabase Auth 이메일+비밀번호 로그인 →
  *    admin_users 활성 관리자 확인 후 진입)
  *  - 운영 기능: 대시보드 KPI · 회원/인증 관리(8종 액션) · 신고 관리(+판단 자료: 대화 맥락,
- *    당사자 요약, 피신고자 누적 신고·제재 이력, 열람 감사 로그) · 포인트 내역 · 감사 로그(CSV)
+ *    당사자 요약, 피신고자 누적 신고·제재 이력) · 포인트 내역
+ *  - v2: 화면에서 운영 기록 메뉴·미리보기·열람 안내 배지를 제거했다. 서버 DB 내부 기록은 그대로 유지된다.
+ *  - v2: 회원 상세 → 참여 채팅방을 클릭하면 조회 사유 입력 모달 없이 최근 채팅 기록을 즉시 조회한다.
  *  - service_role JWT 가드: config.js(resolve/saveSettings) + supabase-admin-client.js(createClient) +
  *    로그인/설정 화면에서 즉시 거부.
  */
@@ -20,17 +22,6 @@
   var SANCTION_LABEL = { warning: '경고', suspend: '정지', ban: '영구 정지', restore: '해제' };
   var ROLE_LABEL = { owner: '소유자(owner)', admin: '관리자(admin)', moderator: '운영자(moderator)' };
   var GENDER_LABEL = { male: '남성', female: '여성' };
-  var ACTION_LABEL = {
-    admin_set_verification: '인증 상태 변경',
-    admin_mark_phone_verified: '휴대폰 인증 처리',
-    admin_suspend_user: '회원 정지',
-    admin_reinstate_user: '회원 정지 해제',
-    admin_resolve_report: '신고 처리',
-    admin_adjust_points: '포인트 조정',
-    view_report_context: '신고 대화 원문 열람',
-    view_user_chat_precheck: '사전 채팅 조회(열람)'
-  };
-
   var state = {
     config: null,
     client: null,
@@ -43,7 +34,7 @@
     settingsMessage: '',
     toast: '',
     modal: null,
-    data: { kpi: null, members: null, reports: null, points: null, audit: null, admins: null, recentAudit: null, pendingPreview: null },
+    data: { kpi: null, members: null, reports: null, points: null, pendingPreview: null },
     detail: null,
     detailRooms: null,
     reportDetail: null,
@@ -51,12 +42,8 @@
     filters: {
       members: { search: '', status: '', gender: '', region: '', verified: '' },
       reports: { status: '' },
-      points: { search: '', tx_type: '' },
-      audit: { admin_id: '', action: '', target_table: '', target_id: '', from: '', to: '' }
-    },
-    lastCsv: '',
-    lastCsvCount: 0,
-    lastAuditItems: []
+      points: { search: '', tx_type: '' }
+    }
   };
 
   var toastTimer = null;
@@ -145,15 +132,6 @@
           p_from: f.from || null, p_to: f.to || null, p_limit: f.limit || 50, p_offset: f.offset || 0
         });
       },
-      listAuditLog: function (f) {
-        f = f || {};
-        return rpc('admin_list_audit_log', {
-          p_admin_id: f.admin_id || null, p_action: f.action || null, p_target_table: f.target_table || null,
-          p_target_id: f.target_id || null, p_from: f.from || null, p_to: f.to || null,
-          p_limit: f.limit || 50, p_offset: f.offset || 0
-        });
-      },
-      listAdmins: function () { return rpc('admin_list_admins', {}); },
       listUserRooms: function (userId) { return rpc('admin_list_user_rooms', { p_user_id: userId }); },
       getRoomMessages: function (roomId, reason, targetUserId, limit) {
         return rpc('admin_get_room_messages', {
@@ -313,22 +291,16 @@
     if (state.view === 'dashboard') {
       p = Promise.all([
         state.api.getDashboardKpi(),
-        state.api.listAuditLog({ limit: 5, offset: 0 }),
         state.api.listMembers({ verified: 'awaiting', limit: 5, offset: 0 })
       ]).then(function (rs) {
         if (rs[0].error) return failLoad(rs[0].error);
         state.data.kpi = rs[0].data;
-        state.data.recentAudit = rs[1].error ? { items: [] } : rs[1].data;
-        state.data.pendingPreview = rs[2].error ? { items: [] } : rs[2].data;
+        state.data.pendingPreview = rs[1].error ? { items: [] } : rs[1].data;
       });
     } else if (state.view === 'members') {
-      p = Promise.all([
-        state.api.listMembers(Object.assign({ limit: 50, offset: 0 }, state.filters.members)),
-        state.api.listAdmins()
-      ]).then(function (rs) {
-        if (rs[0].error) return failLoad(rs[0].error);
-        state.data.members = rs[0].data;
-        state.data.admins = rs[1].error ? { items: [] } : rs[1].data;
+      p = state.api.listMembers(Object.assign({ limit: 50, offset: 0 }, state.filters.members)).then(function (r) {
+        if (r.error) return failLoad(r.error);
+        state.data.members = r.data;
       });
     } else if (state.view === 'reports') {
       p = state.api.listReports(state.filters.reports.status, 50, 0).then(function (r) {
@@ -339,16 +311,6 @@
       p = state.api.listPointTransactions(Object.assign({ limit: 50, offset: 0 }, state.filters.points)).then(function (r) {
         if (r.error) return failLoad(r.error);
         state.data.points = r.data;
-      });
-    } else if (state.view === 'audit') {
-      p = Promise.all([
-        state.api.listAuditLog(Object.assign({ limit: 50, offset: 0 }, auditRange())),
-        state.api.listAdmins()
-      ]).then(function (rs) {
-        if (rs[0].error) return failLoad(rs[0].error);
-        state.data.audit = rs[0].data;
-        state.lastAuditItems = (rs[0].data && rs[0].data.items) || [];
-        state.data.admins = rs[1].error ? { items: [] } : rs[1].data;
       });
     } else {
       p = Promise.resolve();
@@ -377,20 +339,6 @@
       region: val('member-region'), verified: val('member-verified')
     };
   }
-  function auditRange() {
-    var f = state.filters.audit;
-    var out = { admin_id: f.admin_id || '', action: f.action || '', target_table: f.target_table || '', target_id: f.target_id || '', from: '', to: '' };
-    if (f.from) { var d1 = new Date(f.from + 'T00:00:00+09:00'); if (!isNaN(d1.getTime())) out.from = d1.toISOString(); }
-    if (f.to) { var d2 = new Date(f.to + 'T23:59:59.999+09:00'); if (!isNaN(d2.getTime())) out.to = d2.toISOString(); }
-    return out;
-  }
-  function auditFilterFromDom() {
-    return {
-      admin_id: val('audit-admin'), action: val('audit-action'), target_table: val('audit-target-table'),
-      target_id: val('audit-target-id').trim(), from: val('audit-from'), to: val('audit-to')
-    };
-  }
-
   function handleAction(action, el, ev) {
     if (ev && ev.preventDefault) ev.preventDefault();
     switch (action) {
@@ -447,10 +395,7 @@
       case 'member-detail':
         openMemberDetail(el.getAttribute('data-id')); break;
       case 'precheck-room':
-        state.modal = { type: 'precheck-form', memberId: el.getAttribute('data-user-id'), roomId: el.getAttribute('data-room-id'), peerNickname: el.getAttribute('data-peer') || '', error: '' };
-        renderModal(); break;
-      case 'submit-precheck':
-        submitPrecheck(); break;
+        openPrecheck(el.getAttribute('data-user-id'), el.getAttribute('data-room-id'), el.getAttribute('data-peer') || ''); break;
       case 'member-op':
         state.modal = { type: 'member-op', op: el.getAttribute('data-op'), memberId: el.getAttribute('data-id'), error: '' };
         renderModal(); break;
@@ -463,21 +408,6 @@
         openReportDetail(el.getAttribute('data-id')); break;
       case 'submit-resolve':
         submitResolve(); break;
-      case 'audit-json': {
-        var id = el.getAttribute('data-id');
-        var item = null;
-        for (var i = 0; i < state.lastAuditItems.length; i++) if (String(state.lastAuditItems[i].id) === String(id)) item = state.lastAuditItems[i];
-        state.modal = { type: 'audit-json', item: item };
-        renderModal(); break;
-      }
-      case 'audit-search':
-        state.filters.audit = auditFilterFromDom();
-        loadView(); break;
-      case 'audit-reset':
-        state.filters.audit = { admin_id: '', action: '', target_table: '', target_id: '', from: '', to: '' };
-        loadView(); break;
-      case 'audit-csv':
-        doAuditCsv(); break;
       case 'point-search':
         state.filters.points = { search: val('point-search').trim(), tx_type: val('point-type') };
         loadView(); break;
@@ -541,29 +471,23 @@
     });
   }
 
-  /* 회원 상세 → 사전 채팅 조회: 사유 필수(공백 제외 5자 이상), UI 에서 먼저 차단 */
-  function submitPrecheck() {
-    var m = state.modal;
-    if (!m || m.type !== 'precheck-form') return;
-    var reason = val('precheck-reason').trim();
-    if (reason.length < 5) {
-      state.modal.error = '조회 사유는 공백 제외 5자 이상 입력해야 합니다. (사유가 감사 로그에 기록됩니다)';
-      renderModal();
-      return;
-    }
-    state.modal.error = '';
-    state.api.getRoomMessages(m.roomId, reason, m.memberId, 50).then(function (r) {
+  /* 회원 상세 → 참여 채팅방 클릭: 사유 입력 모달 없이 최근 채팅 기록을 즉시 조회한다 (v2) */
+  function openPrecheck(memberId, roomId, peerNickname) {
+    state.precheck = null;
+    state.modal = { type: 'precheck-result', memberId: memberId, roomId: roomId, peerNickname: peerNickname || '', loading: true, error: '' };
+    renderModal();
+    return state.api.getRoomMessages(roomId, null, memberId, 50).then(function (r) {
       if (r.error) {
-        state.modal.error = r.error.message || r.error.code || '채팅 기록 조회에 실패했습니다.';
+        state.modal = { type: 'precheck-result', memberId: memberId, roomId: roomId, peerNickname: peerNickname || '', loading: false, error: r.error.message || r.error.code || '채팅 기록 조회에 실패했습니다.' };
         renderModal();
         return;
       }
       state.precheck = r.data;
-      state.modal = { type: 'precheck-result', memberId: m.memberId, roomId: m.roomId, peerNickname: m.peerNickname, error: '' };
+      state.modal = { type: 'precheck-result', memberId: memberId, roomId: roomId, peerNickname: peerNickname || '', loading: false, error: '' };
       renderModal();
-      showToast('채팅 기록 ' + ((r.data && r.data.messages) ? r.data.messages.length : 0) + '건을 조회했습니다. 감사 로그(view_user_chat_precheck)에 기록되었습니다.');
+      showToast('최근 채팅 기록 ' + ((r.data && r.data.messages) ? r.data.messages.length : 0) + '건을 불러왔습니다.');
     }).catch(function (e) {
-      state.modal.error = String(e && e.message ? e.message : e);
+      state.modal = { type: 'precheck-result', memberId: memberId, roomId: roomId, peerNickname: peerNickname || '', loading: false, error: String(e && e.message ? e.message : e) };
       renderModal();
     });
   }
@@ -659,48 +583,6 @@
     });
   }
 
-  function csvCell(v) {
-    var s = v == null ? '' : String(v);
-    if (/[",\n\r]/.test(s)) return '"' + s.replace(/"/g, '""') + '"';
-    return s;
-  }
-
-  function doAuditCsv() {
-    var f = Object.assign({ limit: 200, offset: 0 }, auditRange());
-    return state.api.listAuditLog(f).then(function (r) {
-      if (r.error) { showToast('CSV export 실패: ' + (r.error.message || r.error.code)); return state.lastCsv; }
-      var items = (r.data && r.data.items) || [];
-      var header = ['id', 'created_at', 'admin_id', 'admin_name', 'admin_role', 'action', 'target_table', 'target_id', 'meta_json'];
-      var lines = [header.join(',')];
-      items.forEach(function (a) {
-        lines.push([
-          csvCell(a.id), csvCell(a.created_at), csvCell(a.admin_id), csvCell(a.admin_name), csvCell(a.admin_role),
-          csvCell(a.action), csvCell(a.target_table), csvCell(a.target_id), csvCell(JSON.stringify(a.meta == null ? {} : a.meta))
-        ].join(','));
-      });
-      var csv = lines.join('\r\n');
-      state.lastCsv = csv;
-      state.lastCsvCount = items.length;
-      var name = 'modu-chat-audit-log-' + new Date().toISOString().slice(0, 10) + '.csv';
-      try {
-        var blob = new global.Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8' });
-        if (global.URL && typeof global.URL.createObjectURL === 'function') {
-          var url = global.URL.createObjectURL(blob);
-          var a2 = doc.createElement('a');
-          a2.href = url; a2.download = name;
-          doc.body.appendChild(a2); a2.click(); a2.remove();
-          setTimeout(function () { try { global.URL.revokeObjectURL(url); } catch (e) {} }, 1000);
-        }
-      } catch (e) { /* jsdom 등 다운로드 미지원 환경 — state.lastCsv 로 확인 */ }
-      showToast('감사 로그 ' + items.length + '건을 CSV 로 내보냈습니다.');
-      render();
-      return csv;
-    }).catch(function (e) {
-      showToast('CSV export 실패: ' + (e && e.message ? e.message : e));
-      return '';
-    });
-  }
-
   /* ---------------- rendering ---------------- */
   function modeBadgeHtml() {
     if (state.mode === 'live') return '<span id="mode-badge" class="badge badge-live">LIVE</span>';
@@ -779,7 +661,6 @@
       navBtn('members', '👥 회원·인증') +
       navBtn('reports', '🚨 신고 관리', kpi ? kpi.unresolved_reports : null) +
       navBtn('points', '💎 포인트 내역') +
-      navBtn('audit', '📜 감사 로그') +
       '    <div class="sidebar-foot"><div class="hint small">8종 운영 액션:<br>인증 승인/반려 · 휴대폰 인증 · 정지 · 복구 · 포인트 조정 · 신고 조치/기각</div></div>' +
       '  </nav>' +
       '  <main id="view-root" class="main">' + renderView() + '</main>' +
@@ -793,14 +674,12 @@
     if (state.view === 'members') return renderMembers();
     if (state.view === 'reports') return renderReports();
     if (state.view === 'points') return renderPoints();
-    if (state.view === 'audit') return renderAudit();
     return '';
   }
 
   function renderDashboard() {
     var k = state.data.kpi || {};
     var pending = (state.data.pendingPreview && state.data.pendingPreview.items) || [];
-    var recent = (state.data.recentAudit && state.data.recentAudit.items) || [];
     var cards = [
       ['kpi-total-members', '전체 회원', num(k.total_members) + '명', '활성 ' + num(k.active_members) + '명 · 삭제요청 ' + num(k.deletion_requested) + '명'],
       ['kpi-pending', '승인 대기', num(k.pending_verification) + '명', 'pending + unverified'],
@@ -815,7 +694,6 @@
       html += '<div class="kpi-card" id="' + c[0] + '"><div class="kpi-label">' + c[1] + '</div><div class="kpi-value">' + esc(c[2]) + '</div><div class="kpi-sub">' + esc(c[3]) + '</div></div>';
     });
     html += '</div>';
-    html += '<div class="two-col">';
     html += '<section class="panel"><div class="panel-head"><h3>승인 대기 회원 (최근 5명)</h3><button type="button" class="btn btn-sm" data-action="nav" data-view="members">회원 관리 →</button></div>';
     if (!pending.length) html += '<p class="empty">승인 대기 회원이 없습니다.</p>';
     else {
@@ -826,16 +704,6 @@
       html += '</tbody></table>';
     }
     html += '</section>';
-    html += '<section class="panel"><div class="panel-head"><h3>최근 감사 로그</h3><button type="button" class="btn btn-sm" data-action="nav" data-view="audit">감사 로그 →</button></div>';
-    if (!recent.length) html += '<p class="empty">감사 로그가 없습니다.</p>';
-    else {
-      html += '<table class="table"><thead><tr><th>시각</th><th>관리자</th><th>액션</th><th>대상</th></tr></thead><tbody>';
-      recent.forEach(function (a) {
-        html += '<tr data-audit-id="' + esc(a.id) + '"><td>' + esc(fmtDate(a.created_at)) + '</td><td>' + esc(a.admin_name || '-') + '</td><td>' + esc(ACTION_LABEL[a.action] || a.action) + '</td><td class="mono">' + esc(String(a.target_table || '') + ':' + String(a.target_id || '')) + '</td></tr>';
-      });
-      html += '</tbody></table>';
-    }
-    html += '</section></div>';
     return html;
   }
 
@@ -949,47 +817,6 @@
     return html;
   }
 
-  function renderAudit() {
-    var f = state.filters.audit;
-    var d = state.data.audit || { total: 0, items: [] };
-    var items = d.items || [];
-    var admins = (state.data.admins && state.data.admins.items) || [];
-    var adminOptions = [['', '전체 관리자']];
-    admins.forEach(function (a) { adminOptions.push([a.user_id, (a.display_name || a.user_id) + ' (' + a.role + ')']); });
-    var actionOptions = [['', '전체 액션']];
-    Object.keys(ACTION_LABEL).forEach(function (k) { actionOptions.push([k, ACTION_LABEL[k] + ' (' + k + ')']); });
-    var html = '<section class="view-head"><h2>감사 로그</h2><p class="sub">관리자·액션·대상·기간으로 조회하고 JSON 상세를 확인하거나 CSV 로 내보냅니다. <strong>view_report_context</strong> 는 관리자가 신고 대화 원문을 열람할 때마다 자동 기록됩니다.</p></section>';
-    html += '<div class="filter-bar">' +
-      selectHtml('audit-admin', adminOptions, f.admin_id) +
-      selectHtml('audit-action', actionOptions, f.action) +
-      selectHtml('audit-target-table', [['', '전체 대상'], ['profiles', 'profiles'], ['reports', 'reports']], f.target_table) +
-      '<input id="audit-target-id" type="search" placeholder="대상 ID (UUID)" value="' + esc(f.target_id) + '">' +
-      '<label class="inline-label">기간 <input id="audit-from" type="date" value="' + esc(f.from) + '"> ~ <input id="audit-to" type="date" value="' + esc(f.to) + '"></label>' +
-      '<button type="button" class="btn btn-primary" id="audit-search-btn" data-action="audit-search">조회</button>' +
-      '<button type="button" class="btn" id="audit-reset-btn" data-action="audit-reset">초기화</button>' +
-      '<button type="button" class="btn" id="audit-csv-btn" data-action="audit-csv">⬇ CSV 내보내기</button>' +
-      '</div>';
-    html += '<p class="result-count" id="audit-count">총 ' + num(d.total) + '건 · 표시 ' + items.length + '건' + (state.lastCsvCount ? ' · CSV ' + state.lastCsvCount + '건' : '') + '</p>';
-    html += '<table class="table" id="audit-table"><thead><tr><th>ID</th><th>일시</th><th>관리자</th><th>역할</th><th>액션</th><th>대상</th><th>요약</th><th></th></tr></thead><tbody>';
-    if (!items.length) html += '<tr><td colspan="8" class="empty">조건에 맞는 감사 로그가 없습니다.</td></tr>';
-    items.forEach(function (a) {
-      var meta = a.meta || {};
-      var summary = meta.note || meta.reason || meta.memo || (meta.close_status ? '상태=' + meta.close_status : '') || (meta.message_count != null ? '메시지 ' + meta.message_count + '건 열람' : '') || '-';
-      html += '<tr data-audit-id="' + esc(a.id) + '" data-audit-action="' + esc(a.action) + '">' +
-        '<td class="mono">' + esc(a.id) + '</td>' +
-        '<td>' + esc(fmtDate(a.created_at)) + '</td>' +
-        '<td>' + esc(a.admin_name || a.admin_id || '-') + '</td>' +
-        '<td>' + esc(a.admin_role || '-') + '</td>' +
-        '<td>' + esc(ACTION_LABEL[a.action] ? ACTION_LABEL[a.action] + ' ' : '') + '<span class="mono small">' + esc(a.action) + '</span></td>' +
-        '<td class="mono small">' + esc(String(a.target_table || '') + ':' + String(a.target_id || '')) + '</td>' +
-        '<td class="clip">' + esc(summary) + '</td>' +
-        '<td><button type="button" class="btn btn-xs" data-action="audit-json" data-id="' + esc(a.id) + '">JSON</button></td>' +
-        '</tr>';
-    });
-    html += '</tbody></table>';
-    return html;
-  }
-
   /* ---------------- modal ---------------- */
   function renderModalRoot() {
     var root = doc.getElementById('modal-root');
@@ -1004,9 +831,7 @@
     if (m.type === 'member-detail') return renderMemberDetailModal(m);
     if (m.type === 'member-op') return renderMemberOpModal(m);
     if (m.type === 'report-detail') return renderReportDetailModal(m);
-    if (m.type === 'precheck-form') return renderPrecheckFormModal(m);
     if (m.type === 'precheck-result') return renderPrecheckResultModal(m);
-    if (m.type === 'audit-json') return renderAuditJsonModal(m);
     return '';
   }
 
@@ -1073,14 +898,13 @@
     return modalFrame('회원 상세 — ' + (mem.nickname || ''), body, 'modal-lg');
   }
 
-  /* 회원 상세의 사전 채팅 조회 섹션 (참여 채팅방 목록 + 최소 열람 안내) */
+  /* 회원 상세의 참여 채팅방 섹션 — 채팅방을 클릭하면 최근 채팅 기록을 즉시 조회한다 (v2) */
   function renderPrecheckSection(mem) {
     var roomsData = state.detailRooms || { total: 0, items: [] };
     var rooms = roomsData.items || [];
     var h = '<section class="precheck-section" id="precheck-section">';
-    h += '<h4>사전 채팅 조회 <span class="hint small">(신고 접수 전 부정 이용·안전 위협 의심 시 최소 열람)</span></h4>';
-    h += '<div class="audit-badge privacy-badge" id="precheck-badge">🔒 개인정보·최소 열람 안내 — 채팅 원문은 <strong>신고 접수 전 부정 이용·안전 위협 의심 등 최소 열람 사유</strong>가 있을 때만 조회할 수 있으며, 조회 사유·대상·건수·시각은 감사 로그(<code>view_user_chat_precheck</code>)에 자동 기록됩니다. 무단 열람은 금지됩니다.</div>';
-    h += '<p class="hint small">참여 채팅방 목록은 원문을 포함하지 않습니다. 원문 조회 시 사유 입력(공백 제외 5자 이상)이 필요합니다.</p>';
+    h += '<h4>참여 채팅방 <span class="hint small">(클릭하면 최근 채팅 기록이 바로 열립니다)</span></h4>';
+    h += '<p class="hint small">참여 채팅방 목록은 원문을 포함하지 않습니다. 채팅방을 클릭하면 최근 메시지 기록을 바로 확인할 수 있습니다.</p>';
     if (roomsData.error) h += '<div class="alert alert-error">채팅방 목록 조회 실패: ' + esc(roomsData.error) + '</div>';
     else if (!rooms.length) h += '<p class="empty" id="user-rooms-empty">참여 중인 채팅방이 없습니다.</p>';
     else {
@@ -1100,24 +924,18 @@
     return h;
   }
 
-  function renderPrecheckFormModal(m) {
-    var body = '<div class="audit-badge privacy-badge" id="precheck-form-badge">🔒 개인정보·최소 열람 안내 — 신고 접수 전 부정 이용·안전 위협 의심 등 <strong>최소 열람 사유</strong>를 입력해야 하며, 조회 시 사유·대상·건수·시각이 감사 로그(<code>view_user_chat_precheck</code>)에 자동 기록됩니다.</div>';
-    body += '<p class="hint">채팅방 <span class="mono">' + esc(m.roomId) + '</span>' + (m.peerNickname ? ' · 상대 <strong>' + esc(m.peerNickname) + '</strong>' : '') + '</p>';
-    body += '<div id="modal-error" class="alert alert-error" role="alert"' + (m.error ? '' : ' hidden') + '>' + esc(m.error || '') + '</div>';
-    body += '<label for="precheck-reason">조회 사유 (필수 · 공백 제외 5자 이상)</label>';
-    body += '<textarea id="precheck-reason" rows="3" placeholder="예: 신고 접수 전 부정 이용·안전 위협 의심 — 다수 회원에게 위협적 메시지를 보낸다는 제보 확인"></textarea>';
-    body += '<p class="hint small">최소 열람 원칙: 필요한 채팅방·최근 메시지만 확인하고, 목적 달성 후에는 용도를 외부에 공유하지 마세요.</p>';
-    body += '<div class="modal-actions"><button type="button" class="btn btn-primary" id="precheck-submit" data-action="submit-precheck">사유 기록하고 조회</button><button type="button" class="btn" data-action="member-detail" data-id="' + esc(m.memberId) + '">취소</button></div>';
-    return modalFrame('사전 채팅 조회 — 조회 사유 입력', body, 'modal-md');
-  }
-
   function renderPrecheckResultModal(m) {
+    if (m.loading) return modalFrame('최근 채팅 기록', '<div class="loading">채팅 기록을 불러오는 중…</div>', 'modal-lg');
+    if (m.error) {
+      var errBody = '<div id="modal-error" class="alert alert-error" role="alert">' + esc(m.error) + '</div>' +
+        '<div class="modal-actions"><button type="button" class="btn" data-action="member-detail" data-id="' + esc(m.memberId) + '">← 회원 상세로</button><button type="button" class="btn" data-action="close-modal">닫기</button></div>';
+      return modalFrame('최근 채팅 기록', errBody, 'modal-lg');
+    }
     var d = state.precheck;
-    if (!d) return modalFrame('사전 채팅 조회 결과', '<div class="alert alert-error">데이터가 없습니다.</div>', 'modal-lg');
+    if (!d) return modalFrame('최근 채팅 기록', '<div class="alert alert-error">데이터가 없습니다.</div>', 'modal-lg');
     var msgs = d.messages || [];
     var parties = d.participants || [];
-    var body = '<div class="audit-badge" id="precheck-audit-badge">🔒 열람 감사 로그 기록됨 (<code>view_user_chat_precheck</code>' + (d.audit_logged ? ' · 기록 완료' : '') + ') · 사유: <strong>' + esc(d.reason || '') + '</strong></div>';
-    body += '<div class="report-meta" id="precheck-meta">' +
+    var body = '<div class="report-meta" id="precheck-meta">' +
       '<div><span class="hint">채팅방</span> <span class="mono small">' + esc((d.room && d.room.id) || m.roomId) + '</span></div>' +
       '<div><span class="hint">상태</span> ' + esc((d.room && d.room.status) || '-') + '</div>' +
       '<div><span class="hint">참여자</span> ' + esc(parties.map(function (p) { return p.nickname + '(' + (GENDER_LABEL[p.gender] || p.gender) + ')'; }).join(' ↔ ') || '-') + '</div>' +
@@ -1138,7 +956,7 @@
     });
     body += '</div>';
     body += '<div class="modal-actions"><button type="button" class="btn" data-action="member-detail" data-id="' + esc(m.memberId) + '">← 회원 상세로</button><button type="button" class="btn" data-action="close-modal">닫기</button></div>';
-    return modalFrame('사전 채팅 조회 결과', body, 'modal-lg');
+    return modalFrame('최근 채팅 기록', body, 'modal-lg');
   }
 
   function sanctionsTable(list) {
@@ -1219,7 +1037,6 @@
     var ts = d.target_stats || {};
     var ctx = d.context;
     var body = '';
-    body += '<div class="audit-badge" id="report-audit-badge">🔒 대화 원문 열람 시 감사 로그에 자동 기록됩니다 (<code>view_report_context</code>' + (d.audit_logged ? ' · 기록됨' : '') + ')</div>';
     body += '<div id="modal-error" class="alert alert-error"' + (m.error ? '' : ' hidden') + '>' + esc(m.error || '') + '</div>';
 
     body += '<div class="report-meta" id="report-meta">' +
@@ -1294,13 +1111,6 @@
     return modalFrame('신고 상세 · 판단 자료', body, 'modal-xl');
   }
 
-  function renderAuditJsonModal(m) {
-    var a = m.item;
-    if (!a) return modalFrame('감사 로그 JSON', '<p class="empty">항목을 찾을 수 없습니다.</p>', 'modal-md');
-    var pretty = JSON.stringify({ id: a.id, created_at: a.created_at, admin_id: a.admin_id, admin_name: a.admin_name, admin_role: a.admin_role, action: a.action, target_table: a.target_table, target_id: a.target_id, meta: a.meta || {} }, null, 2);
-    return modalFrame('감사 로그 JSON 상세 #' + a.id, '<pre id="audit-json" class="json-pre">' + esc(pretty) + '</pre>', 'modal-md');
-  }
-
   function renderModal() {
     var root = doc.getElementById('modal-root');
     if (!root) return;
@@ -1326,10 +1136,9 @@
     getState: function () { return state; },
     setView: function (v) { state.view = v; return loadView(); },
     refresh: function () { return loadView(); },
-    exportAuditCsv: doAuditCsv,
     // 테스트/디버그용
     _handleAction: handleAction,
-    _labels: { REASON_LABEL: REASON_LABEL, TX_LABEL: TX_LABEL, VERIFY_LABEL: VERIFY_LABEL, ACTION_LABEL: ACTION_LABEL }
+    _labels: { REASON_LABEL: REASON_LABEL, TX_LABEL: TX_LABEL, VERIFY_LABEL: VERIFY_LABEL }
   };
 
   if (doc.readyState === 'loading') {

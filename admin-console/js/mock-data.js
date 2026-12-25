@@ -462,7 +462,7 @@
           .slice().sort(function (a, b) { return a.created_at < b.created_at ? 1 : -1; });
         return ok({ ok: true, admin_role: currentAdmin().role, total: rows.length, items: clone(paginate(rows, limit, offset)) });
       },
-      /* 신고 판단 자료: 대화 맥락 + 당사자 요약 + 피신고자 누적 신고·제재 이력 (+열람 감사 로그 기록) */
+      /* 신고 판단 자료: 대화 맥락 + 당사자 요약 + 피신고자 누적 신고·제재 이력 (+열람 내부 기록) */
       getReportContext: function (reportId, before, after) {
         var r = null;
         for (var i = 0; i < store.reports.length; i++) if (store.reports[i].id === reportId) r = store.reports[i];
@@ -533,7 +533,7 @@
             if (store.messages[mm].id === r.message_id) reportOut.message_deleted_at = store.messages[mm].deleted_at;
           }
         }
-        /* ★ 열람 감사 로그 자동 기록 (DEMO) */
+        /* ★ 열람 내부 기록 자동 저장 (DEMO) */
         logAction('view_report_context', 'reports', reportId, {
           report_id: reportId,
           room_id: r.room_id || null,
@@ -608,10 +608,10 @@
           .sort(function (a, b) { return String(b.last_message_at || '') < String(a.last_message_at || '') ? -1 : 1; });
         return ok({ ok: true, admin_role: currentAdmin().role, user_id: userId, total: rows.length, items: clone(rows) });
       },
-      /* 최근 채팅 기록 조회 (사전 채팅 조회 2단계) — 조회 사유 필수(공백 제외 5자 이상) + 감사 로그 자동 기록 */
+      /* 최근 채팅 기록 조회 (v2 즉시 조회) — 사유가 비어 있으면 기본값으로 자동 치환하고 내부 기록을 남긴다 */
       getRoomMessages: function (roomId, reason, targetUserId, limit) {
-        var rsn = String(reason == null ? '' : reason).trim();
-        if (rsn.length < 5) return fail('REASON_REQUIRED', '조회 사유는 공백 제외 5자 이상 입력해야 합니다.');
+        var rawReason = String(reason == null ? '' : reason).trim();
+        var rsn = rawReason.length ? rawReason : '관리자 즉시 조회';
         var rm = null;
         for (var i = 0; i < store.rooms.length; i++) if (store.rooms[i].id === roomId) rm = store.rooms[i];
         if (!rm) return fail('ROOM_NOT_FOUND', '채팅방을 찾을 수 없습니다.');
@@ -625,9 +625,9 @@
           if (mm) parties.push({ id: mm.id, nickname: mm.nickname, gender: mm.gender });
         });
         var target = targetUserId || rm.male_user_id;
-        /* ★ 사전 채팅 열람 감사 로그 자동 기록 (DEMO) */
+        /* ★ 사전 채팅 열람 내부 기록 (DEMO) */
         logAction('view_user_chat_precheck', 'chat_rooms', roomId, {
-          room_id: roomId, reason: rsn, target_user_id: target,
+          room_id: roomId, reason: rsn, reason_defaulted: rawReason.length === 0, target_user_id: target,
           message_count: msgs.length, limit: lim,
           room_user_ids: [rm.male_user_id, rm.female_user_id], admin_role: currentAdmin().role
         });
@@ -640,6 +640,7 @@
           participants: parties,
           messages: clone(msgs),
           total_messages: all.length, limit: lim, reason: rsn,
+          reason_defaulted: rawReason.length === 0,
           audit_logged: true, generated_at: new Date().toISOString()
         });
       },

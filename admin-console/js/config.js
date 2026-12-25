@@ -18,10 +18,10 @@
 
   /* ---- 공개 설정 기본값 (운영 시 값 채우기 — 비워 두면 DEMO/MOCK) ---- */
   global.MODU_ADMIN_CONFIG = {
-    SUPABASE_URL: 'https://ezlbstggstrdrsielmyj.supabase.co',   /* 모du-chat 실서버 (ezlbstggstrdrsielmyj) */
+    SUPABASE_URL: 'https://ezlbstggstrdrsielmyj.supabase.co',   /* 모두의 채팅 실서버 (ezlbstggstrdrsielmyj) */
     SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImV6bGJzdGdnc3RyZHJzaWVsbXlqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgwMzM0NjAsImV4cCI6MjExMzYwOTQ2MH0.x4OXXMcvdUZxtbCKIE5Qxd-lGvAblo05b3F_Caoz16M',   /* Supabase anon public 키 (RLS 보호 · service_role 아님) */
-    APP_ENV: 'prod',
-    USE_EDGE_FUNCTIONS: false    /* false: 조회/쓰기 RPC 직접 호출(verify_phone 은 항상 Edge Function 경유) */
+    APP_ENV: 'prod',             /* demo | staging | prod */
+    USE_EDGE_FUNCTIONS: true     /* true: 8종 쓰기 액션을 admin-verify-user Edge Function 경유로 호출(verify_phone 은 항상 Edge) */
   };
 
   var STORAGE_KEY = 'modu_admin_console_config_v1';
