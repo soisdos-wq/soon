@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 1
+  "running": 0
  },
  "routine": [
   {
@@ -292,13 +292,13 @@
    "owner": "1호",
    "owner_role": "2호 클립아트 4팩 지원",
    "status": {
-    "label": "22종 공개 완료",
+    "label": "24종 공개 완료",
     "tone": "live"
    },
    "metrics": [
     {
      "label": "공개 완료",
-     "value": "22종"
+     "value": "24종"
     },
     {
      "label": "가격",
@@ -309,7 +309,7 @@
      "value": "매일 14:00"
     }
    ],
-   "recent": "22종 공개 완료 ($5~$9) — 12-22 신규 2종($9): LinkedIn 콘텐츠 캘린더·가정 유지관리 키트",
+   "recent": "24종 공개 완료 ($5~$9) — 12-22 신규 2종($9): LinkedIn 콘텐츠 캘린더·가정 유지관리 키트",
    "next": "매일 14:00 신규 2종 등록 · 첫 판매·정산 확인",
    "steps": [
     {
@@ -317,7 +317,7 @@
      "done": true
     },
     {
-     "label": "Gumroad 22종 공개 완료",
+     "label": "Gumroad 24종 공개 완료",
      "done": true
     },
     {
@@ -823,10 +823,10 @@
    {
     "channel": "Gumroad",
     "owner": "1호",
-    "note": "매일 14:00 · 22종 공개",
-    "applied": 22,
+    "note": "매일 14:00 · 24종 공개",
+    "applied": 24,
     "pending": 0,
-    "done": 22,
+    "done": 24,
     "rejected": 0
    },
    {
@@ -930,9 +930,9 @@
    }
   ],
   "total": {
-   "applied": 157,
+   "applied": 159,
    "pending": 78,
-   "done": 65,
+   "done": 67,
    "rejected": 14
   }
  },
@@ -1403,30 +1403,8 @@
    "emoji": "🌐",
    "name": "외부 대시보드 1일 3회 업데이트",
    "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-26T01:05:00Z",
-   "last_run": "2026-12-25T13:09:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🟢-line-스티커-매일-1건-등록",
-   "title": "🟢 LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
-   "emoji": "🟢",
-   "name": "LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
-   "cycle": "매일 13:00",
-   "next_run": "2026-12-26T04:05:00Z",
-   "last_run": "2026-12-25T04:09:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🌍-gumroad-매일-신규-상품-등록",
-   "title": "🌍 Gumroad 매일 신규 상품 등록",
-   "emoji": "🌍",
-   "name": "Gumroad 매일 신규 상품 등록",
-   "cycle": "매일 14:00",
-   "next_run": "2026-12-26T05:05:00Z",
-   "last_run": "2026-12-25T05:09:00Z",
+   "next_run": "2026-12-26T07:05:00Z",
+   "last_run": "2026-12-26T01:05:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1460,6 +1438,28 @@
    "cycle": "매일 10:00",
    "next_run": "2026-12-27T01:09:00Z",
    "last_run": "2026-12-26T01:05:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🟢-line-스티커-매일-1건-등록",
+   "title": "🟢 LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
+   "emoji": "🟢",
+   "name": "LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
+   "cycle": "매일 13:00",
+   "next_run": "2026-12-27T04:09:00Z",
+   "last_run": "2026-12-26T04:05:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌍-gumroad-매일-신규-상품-등록",
+   "title": "🌍 Gumroad 매일 신규 상품 등록",
+   "emoji": "🌍",
+   "name": "Gumroad 매일 신규 상품 등록",
+   "cycle": "매일 14:00",
+   "next_run": "2026-12-27T05:09:00Z",
+   "last_run": "2026-12-26T05:05:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1510,11 +1510,39 @@
  ],
  "handoffs": [
   {
+   "title": "🌍 Gumroad 12-26 신규 2종 검수 및 게시",
+   "dir": "🌍-gumroad-12-26-신규-2종-검수-및-게시",
+   "state": "done",
+   "created": "2026-12-26T05:48:53.457472Z",
+   "finished": "2026-12-26T06:14:47.226368Z"
+  },
+  {
+   "title": "🟢 LINE 스티커 12-26 심사 제출",
+   "dir": "🟢-line-스티커-12-26-심사-제출",
+   "state": "done",
+   "created": "2026-12-26T04:05:46.778426Z",
+   "finished": "2026-12-26T04:23:35.416258Z"
+  },
+  {
+   "title": "🔐 모두의 채팅 구글 로그인 연동 및 1.0.1 빌드",
+   "dir": "🔐-모두의-채팅-구글-로그인-연동-및-1-0-1-빌드",
+   "state": "done",
+   "created": "2026-12-26T02:16:47.561958Z",
+   "finished": "2026-12-26T02:36:22.662034Z"
+  },
+  {
+   "title": "💬 모두의 채팅 Play Console 앱 설정",
+   "dir": "💬-모두의-채팅-play-console-앱-설정",
+   "state": "done",
+   "created": "2026-12-26T01:08:13.529564Z",
+   "finished": "2026-12-26T02:06:54.432532Z"
+  },
+  {
    "title": "🌍 12-26 어스2 매일 클레임",
    "dir": "🌍-12-26-어스2-매일-클레임",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-26T01:05:55.031917Z",
-   "finished": ""
+   "finished": "2026-12-26T01:23:53.164530Z"
   },
   {
    "title": "☀️ 아침 스캔",
@@ -1529,34 +1557,6 @@
    "state": "done",
    "created": "2026-12-25T19:14:27.170019Z",
    "finished": "2026-12-25T19:15:14.201473Z"
-  },
-  {
-   "title": "☁️ 일론 머스크 7종 Drive 업로드·공유 링크 생성",
-   "dir": "☁️-일론-머스크-7종-drive-업로드-공유-링크-생성",
-   "state": "done",
-   "created": "2026-12-25T19:08:35.181375Z",
-   "finished": "2026-12-25T19:11:08.542614Z"
-  },
-  {
-   "title": "🌍 12-25 Gumroad 5호 2종 검수·게시",
-   "dir": "🌍-12-25-gumroad-5호-2종-검수-게시",
-   "state": "done",
-   "created": "2026-12-25T05:10:00.349671Z",
-   "finished": "2026-12-25T05:29:37.813568Z"
-  },
-  {
-   "title": "🟢 12-24 LINE 동작 10세트 제출",
-   "dir": "🟢-12-24-line-동작-10세트-제출",
-   "state": "done",
-   "created": "2026-12-25T04:09:40.332600Z",
-   "finished": "2026-12-25T04:41:47.077173Z"
-  },
-  {
-   "title": "🚀 모두의 채팅 관리자 콘솔 v2 실서버·웹 배포",
-   "dir": "🚀-모두의-채팅-관리자-콘솔-v2-실서버-웹-배포",
-   "state": "done",
-   "created": "2026-12-25T01:11:34.617584Z",
-   "finished": "2026-12-25T01:26:24.982498Z"
   }
  ],
  "projects_meta": {
@@ -2101,9 +2101,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-26 10:06",
-  "generated_at_iso": "2026-12-26T10:06:50+09:00",
-  "next_update": "12-26 16:00",
+  "generated_at": "2026-12-26 16:05",
+  "generated_at_iso": "2026-12-26T16:05:40+09:00",
+  "next_update": "12-26 22:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
