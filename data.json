@@ -1403,19 +1403,8 @@
    "emoji": "🌐",
    "name": "외부 대시보드 1일 3회 업데이트",
    "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-27T07:09:00Z",
-   "last_run": "2026-12-27T01:09:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "📊-부업·앱-일일-성과-보고",
-   "title": "📊 부업·앱 일일 성과 보고",
-   "emoji": "📊",
-   "name": "부업·앱 일일 성과 보고",
-   "cycle": "매일 21:00",
-   "next_run": "2026-12-27T12:09:00Z",
-   "last_run": "2026-12-26T12:05:00Z",
+   "next_run": "2026-12-27T13:09:00Z",
+   "last_run": "2026-12-27T07:09:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1460,6 +1449,17 @@
    "cycle": "매주 [\"mon\", \"wed\"] 15:00",
    "next_run": "2026-12-28T06:07:00Z",
    "last_run": "2026-12-23T06:04:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "📊-부업·앱-일일-성과-보고",
+   "title": "📊 부업·앱 일일 성과 보고",
+   "emoji": "📊",
+   "name": "부업·앱 일일 성과 보고",
+   "cycle": "매일 21:00",
+   "next_run": "2026-12-28T12:07:00Z",
+   "last_run": "2026-12-27T12:09:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1510,6 +1510,13 @@
  ],
  "handoffs": [
   {
+   "title": "🎬 만약에 연구소 · What If Studio 1화 고화질 업로드",
+   "dir": "🎬-만약에-연구소-what-if-studio-1화-고화질-업로드",
+   "state": "done",
+   "created": "2026-12-27T11:45:20.119523Z",
+   "finished": "2026-12-27T12:56:14.673959Z"
+  },
+  {
    "title": "🌍 Gumroad 12-27 신규 2종 검수 및 게시",
    "dir": "🌍-gumroad-12-27-신규-2종-검수-및-게시",
    "state": "done",
@@ -1550,13 +1557,6 @@
    "state": "done",
    "created": "2026-12-26T04:05:46.778426Z",
    "finished": "2026-12-26T04:23:35.416258Z"
-  },
-  {
-   "title": "🔐 모두의 채팅 구글 로그인 연동 및 1.0.1 빌드",
-   "dir": "🔐-모두의-채팅-구글-로그인-연동-및-1-0-1-빌드",
-   "state": "done",
-   "created": "2026-12-26T02:16:47.561958Z",
-   "finished": "2026-12-26T02:36:22.662034Z"
   }
  ],
  "projects_meta": {
@@ -2030,9 +2030,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-27 16:09",
-  "generated_at_iso": "2026-12-27T16:09:44+09:00",
-  "next_update": "12-27 22:00",
+  "generated_at": "2026-12-27 22:09",
+  "generated_at_iso": "2026-12-27T22:09:13+09:00",
+  "next_update": "12-28 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
