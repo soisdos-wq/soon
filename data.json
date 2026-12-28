@@ -1,8 +1,8 @@
 {
  "readable": true,
  "direction": {
-  "tracks": "디지털 상품 + 수익형 블로그 2트랙",
-  "niche": "AI 업무자동화·오피스 실무",
+  "tracks": "디지털 상품 2트랙",
+  "niche": "",
   "capital": "300만원"
  },
  "kpis": {
@@ -769,7 +769,7 @@
      "value": "12-28 10:07"
     }
    ],
-   "recent": "12-27 10:09 자동 클레임(누적 11회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
+   "recent": "12-27 10:09 자동 클레임(누적 12회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -814,10 +814,10 @@
    {
     "channel": "어스2",
     "owner": "1호",
-    "note": "E-ther 클레임 11회 (12-17~12-22)",
-    "applied": 11,
+    "note": "E-ther 클레임 12회 (12-17~12-22)",
+    "applied": 12,
     "pending": 0,
-    "done": 11,
+    "done": 12,
     "rejected": 0
    },
    {
@@ -930,9 +930,9 @@
    }
   ],
   "total": {
-   "applied": 162,
+   "applied": 163,
    "pending": 78,
-   "done": 70,
+   "done": 71,
    "rejected": 14
   }
  },
@@ -1398,17 +1398,6 @@
  },
  "schedules": [
   {
-   "dir": "🌐-외부-대시보드-1일-3회-업데이트",
-   "title": "🌐 외부 대시보드 1일 3회 업데이트",
-   "emoji": "🌐",
-   "name": "외부 대시보드 1일 3회 업데이트",
-   "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-27T13:09:00Z",
-   "last_run": "2026-12-27T07:09:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
    "dir": "🌍-어스2-매일-클레임",
    "title": "🌍 어스2 매일 클레임",
    "emoji": "🌍",
@@ -1416,6 +1405,17 @@
    "cycle": "매일 10:00",
    "next_run": "2026-12-28T01:07:00Z",
    "last_run": "2026-12-27T01:09:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌐-외부-대시보드-1일-3회-업데이트",
+   "title": "🌐 외부 대시보드 1일 3회 업데이트",
+   "emoji": "🌐",
+   "name": "외부 대시보드 1일 3회 업데이트",
+   "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
+   "next_run": "2026-12-28T01:07:00Z",
+   "last_run": "2026-12-27T13:09:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1510,6 +1510,20 @@
  ],
  "handoffs": [
   {
+   "title": "☀️ 아침 스캔",
+   "dir": "☀️-아침-스캔-12",
+   "state": "done",
+   "created": "2026-12-27T21:28:42.701298Z",
+   "finished": "2026-12-27T21:33:22.458100Z"
+  },
+  {
+   "title": "💬 만약에 연구소 · What If Studio 1화 채널주인 설명 댓글 수정",
+   "dir": "💬-만약에-연구소-what-if-studio-1화-채널주인-설명-댓글-수",
+   "state": "done",
+   "created": "2026-12-27T13:26:03.480244Z",
+   "finished": "2026-12-27T13:31:35.153127Z"
+  },
+  {
    "title": "🎬 만약에 연구소 · What If Studio 1화 고화질 업로드",
    "dir": "🎬-만약에-연구소-what-if-studio-1화-고화질-업로드",
    "state": "done",
@@ -1543,20 +1557,6 @@
    "state": "done",
    "created": "2026-12-26T21:28:28.454772Z",
    "finished": "2026-12-26T21:34:14.856013Z"
-  },
-  {
-   "title": "🌍 Gumroad 12-26 신규 2종 검수 및 게시",
-   "dir": "🌍-gumroad-12-26-신규-2종-검수-및-게시",
-   "state": "done",
-   "created": "2026-12-26T05:48:53.457472Z",
-   "finished": "2026-12-26T06:14:47.226368Z"
-  },
-  {
-   "title": "🟢 LINE 스티커 12-26 심사 제출",
-   "dir": "🟢-line-스티커-12-26-심사-제출",
-   "state": "done",
-   "created": "2026-12-26T04:05:46.778426Z",
-   "finished": "2026-12-26T04:23:35.416258Z"
   }
  ],
  "projects_meta": {
@@ -1967,72 +1967,13 @@
    "html_title": "<h1 style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 24px; font-weight: 700; line-height: 1.45; color: #1f2328; margin: 0 0 24px;\">견적서 자동화, 입력 1줄로 거래명세서와 미수금까지 3분에 끝난다는데?</h1>",
    "html_body": "<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #666666; margin: 0 0 18px;\">작성자 : 인생어울림</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">견적서 자동화, 왜 매번 다시 만드나</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에서 <span style=\"background-color: #fff8b2; color: #1f2328;\">견적서 자동화</span>를 검색하면 전자책과 템플릿이 <span style=\"background-color: #fff8b2; color: #1f2328;\">85건</span> 나온다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">상위 <span style=\"background-color: #fff8b2; color: #1f2328;\">40개</span> 중 리뷰가 달린 상품은 <span style=\"background-color: #fff8b2; color: #1f2328;\">2개</span>, 가격 중앙값은 <span style=\"background-color: #fff8b2; color: #1f2328;\">1만 5,000원</span>이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">2026년 12월 16일</span>에 직접 조회한 숫자다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">작은 시장이라 경쟁은 얕지만, 검색하는 사람은 당장 쓸 양식을 찾고 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">네이버 관련 검색어에는 거래명세서, 견적서 양식, 견적서 엑셀, 발주서가 붙어 있다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-21-quote/post6_thumb.png\" alt=\"견적서 자동화 대표 이미지\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">시트 9개, 입력은 한 곳이면 된다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">견적서를 매번 새로 만들면 품목과 수량, 단가를 세 번쯤 적게 된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">한 번 적은 값이 견적서와 거래명세서에 저절로 들어가게 만들면 끝난다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">템플릿은 <span style=\"background-color: #fff8b2; color: #1f2328;\">시트 9개</span>로 나뉜다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">견적입력</span> 한 곳에 견적번호, 거래처코드, 품목코드, 수량을 적는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">노란색 칸만 채우면 나머지 칸은 수식이 계산한다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">견적서와 거래명세서를 함께 뽑는 법</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">견적서 시트의 <span style=\"background-color: #fff8b2; color: #1f2328;\">B5</span> 칸에서 견적번호를 고르면 된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">품목, 금액, 합계, 거래처 정보가 자동으로 채워진다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">인쇄는 <span style=\"background-color: #fff8b2; color: #1f2328;\">A4 세로 1장</span>으로 맞춰져 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">같은 견적번호를 여러 줄 반복하면 한 장의 견적서로 묶인다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">거래명세서도 같은 견적번호를 고르면 세액과 합계까지 나온다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">미수금까지 잡는 3가지 장치</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">입금이 들어오면 수금입력 시트에 날짜, 거래처코드, 입금액만 적는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">미수금현황은 거래처별 청구액, 입금액, 미수금, 수금률을 자동으로 계산한다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">미수금이 남은 거래처는 <span style=\"background-color: #fff8b2; color: #1f2328;\">빨간색</span>으로 표시된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">상태가 <span style=\"background-color: #fff8b2; color: #1f2328;\">수주</span>나 <span style=\"background-color: #fff8b2; color: #1f2328;\">발송</span>인 견적만 청구 대상에 들어간다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">작성중이거나 실패한 견적은 빠지니 숫자가 부풀지 않는다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-21-quote/post6_flow.png\" alt=\"견적서 자동화 3단계와 시트 9개 구성\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">키트는 크몽에 준비 중이다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이 템플릿은 경리/총무 엑셀 반복업무 삭제 키트에 들어 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">엑셀 <span style=\"background-color: #fff8b2; color: #1f2328;\">5종</span>과 <span style=\"background-color: #fff8b2; color: #1f2328;\">65쪽</span> PDF, 복붙 프롬프트 <span style=\"background-color: #fff8b2; color: #1f2328;\">60선</span>을 묶었다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">키트 전체 수식 <span style=\"background-color: #fff8b2; color: #1f2328;\">6,369개</span>를 재계산해 오류 <span style=\"background-color: #fff8b2; color: #1f2328;\">0건</span>을 확인했다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에 올려 심사를 기다리고 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽 전문가 페이지에서 다른 상품도 볼 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://kmong.com/@고개든육개장6850\" style=\"color: #1a6fd4; text-decoration: underline;\">https://kmong.com/@고개든육개장6850</a></p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://blog.naver.com/soisdos/224523723679\" style=\"color: #1a6fd4; text-decoration: underline;\">https://blog.naver.com/soisdos/224523723679</a></p>",
    "plain_body": "작성자 : 인생어울림\n\n\n견적서 자동화, 왜 매번 다시 만드나\n\n크몽에서 견적서 자동화를 검색하면 전자책과 템플릿이 85건 나온다.\n\n상위 40개 중 리뷰가 달린 상품은 2개, 가격 중앙값은 1만 5,000원이다.\n\n2026년 12월 16일에 직접 조회한 숫자다.\n\n작은 시장이라 경쟁은 얕지만, 검색하는 사람은 당장 쓸 양식을 찾고 있다.\n\n네이버 관련 검색어에는 거래명세서, 견적서 양식, 견적서 엑셀, 발주서가 붙어 있다.\n\n\n시트 9개, 입력은 한 곳이면 된다\n\n견적서를 매번 새로 만들면 품목과 수량, 단가를 세 번쯤 적게 된다.\n\n한 번 적은 값이 견적서와 거래명세서에 저절로 들어가게 만들면 끝난다.\n\n템플릿은 시트 9개로 나뉜다.\n\n견적입력 한 곳에 견적번호, 거래처코드, 품목코드, 수량을 적는다.\n\n노란색 칸만 채우면 나머지 칸은 수식이 계산한다.\n\n\n견적서와 거래명세서를 함께 뽑는 법\n\n견적서 시트의 B5 칸에서 견적번호를 고르면 된다.\n\n품목, 금액, 합계, 거래처 정보가 자동으로 채워진다.\n\n인쇄는 A4 세로 1장으로 맞춰져 있다.\n\n같은 견적번호를 여러 줄 반복하면 한 장의 견적서로 묶인다.\n\n거래명세서도 같은 견적번호를 고르면 세액과 합계까지 나온다.\n\n\n미수금까지 잡는 3가지 장치\n\n입금이 들어오면 수금입력 시트에 날짜, 거래처코드, 입금액만 적는다.\n\n미수금현황은 거래처별 청구액, 입금액, 미수금, 수금률을 자동으로 계산한다.\n\n미수금이 남은 거래처는 빨간색으로 표시된다.\n\n상태가 수주나 발송인 견적만 청구 대상에 들어간다.\n\n작성중이거나 실패한 견적은 빠지니 숫자가 부풀지 않는다.\n\n\n키트는 크몽에 준비 중이다\n\n이 템플릿은 경리/총무 엑셀 반복업무 삭제 키트에 들어 있다.\n\n엑셀 5종과 65쪽 PDF, 복붙 프롬프트 60선을 묶었다.\n\n키트 전체 수식 6,369개를 재계산해 오류 0건을 확인했다.\n\n크몽에 올려 심사를 기다리고 있다.\n\n크몽 전문가 페이지에서 다른 상품도 볼 수 있다.\n\nhttps://kmong.com/@고개든육개장6850\n\nhttps://blog.naver.com/soisdos/224523723679"
-  },
-  {
-   "id": "2026-12-20-meeting",
-   "date": "2026-12-20",
-   "order": 5,
-   "title": "회의록 자동 정리, 3단계면 20분이 5분으로 줄어든다는데?",
-   "category": "오피스 실무 > 보고서·회의록",
-   "tags": [
-    "#회의록자동정리",
-    "#회의록정리",
-    "#회의록양식",
-    "#AI업무자동화",
-    "#챗GPT활용법",
-    "#회의록작성법",
-    "#업무자동화"
-   ],
-   "chars": 969,
-   "status": "발행 완료",
-   "status_tone": "done",
-   "published_url": "https://blog.naver.com/soisdos/224523723679",
-   "published_at": "2026-12-20",
-   "memo": "2026-12-20 초안 · 공개 블로그 발행 확인 (2026-12-20 11:54)",
-   "source": "side-hustle/ai-automation/drafts/2026-12-20-marked.txt",
-   "headings": [
-    "회의록 자동 정리, 왜 20분이 걸리나",
-    "회의록에 남길 건 3가지뿐이다",
-    "프롬프트 하나로 초안 만드는 법",
-    "AI가 지어낸 내용 걸러내는 3가지",
-    "회의록 키트는 크몽에 준비 중이다"
-   ],
-   "images": [
-    {
-     "file": "post5_thumb.png",
-     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-20-meeting/post5_thumb.png",
-     "preview": "blog-assets/2026-12-20-meeting/post5_thumb.png",
-     "rel": "side-hustle/ai-automation/blog-images/2026-12-20/post5_thumb.png",
-     "alt": "회의록 자동 정리 3단계 대표 이미지",
-     "role": "대표",
-     "after": "네이버 관련 검색어에는 회의록 양식과 AI 프롬프트가 붙어 있다.",
-     "w": 1200,
-     "h": 630,
-     "bytes": 75369
-    },
-    {
-     "file": "post5_steps.png",
-     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-20-meeting/post5_steps.png",
-     "preview": "blog-assets/2026-12-20-meeting/post5_steps.png",
-     "rel": "side-hustle/ai-automation/blog-images/2026-12-20/post5_steps.png",
-     "alt": "회의록 자동 정리 3단계와 검수 3가지",
-     "role": "",
-     "after": "이 세 가지만 확인하면 그럴듯한 거짓은 대부분 걸러진다.",
-     "w": 1240,
-     "h": 880,
-     "bytes": 107426
-    }
-   ],
-   "html_title": "<h1 style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 24px; font-weight: 700; line-height: 1.45; color: #1f2328; margin: 0 0 24px;\">회의록 자동 정리, 3단계면 20분이 5분으로 줄어든다는데?</h1>",
-   "html_body": "<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #666666; margin: 0 0 18px;\">작성자 : 인생어울림</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">회의록 자동 정리, 왜 20분이 걸리나</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에서 <span style=\"background-color: #fff8b2; color: #1f2328;\">회의록 자동 정리</span>를 검색하면 전자책과 템플릿이 <span style=\"background-color: #fff8b2; color: #1f2328;\">103건</span> 나온다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">상위 <span style=\"background-color: #fff8b2; color: #1f2328;\">40개</span> 중 리뷰가 달린 상품은 <span style=\"background-color: #fff8b2; color: #1f2328;\">1개</span>, 가격 중앙값은 <span style=\"background-color: #fff8b2; color: #1f2328;\">1만 1,000원</span>이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">2026년 12월 16일</span>에 직접 조회한 숫자다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">잘 팔린 템플릿이 없어 초보도 들어갈 자리가 남아 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">네이버 관련 검색어에는 회의록 양식과 AI 프롬프트가 붙어 있다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-20-meeting/post5_thumb.png\" alt=\"회의록 자동 정리 3단계 대표 이미지\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">회의록에 남길 건 3가지뿐이다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">회의가 끝나면 메모는 노트와 메신저에 흩어져 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">다 적으려다 손이 멈춰 결국 기억으로 쓴다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">남길 건 <span style=\"background-color: #fff8b2; color: #1f2328;\">결정사항</span>, <span style=\"background-color: #fff8b2; color: #1f2328;\">할 일</span>, <span style=\"background-color: #fff8b2; color: #1f2328;\">담당자와 마감일</span> 세 가지다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">회의록 <span style=\"background-color: #fff8b2; color: #1f2328;\">1행</span>에는 결정과 보류만 적고, 할 일은 따로 한 줄씩 적는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">마감이 지난 일은 색으로 표시하면 회의 첫 <span style=\"background-color: #fff8b2; color: #1f2328;\">5분</span>에 바로 읽힌다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">프롬프트 하나로 초안 만드는 법</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">메모를 붙여넣고 챗GPT에 회의록 정리를 맡긴다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">프롬프트에 역할, 자료, 형식, 제약을 적는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">형식은 <span style=\"background-color: #fff8b2; color: #1f2328;\">결정사항 3개</span>, <span style=\"background-color: #fff8b2; color: #1f2328;\">할 일 3개</span>, <span style=\"background-color: #fff8b2; color: #1f2328;\">다음 회의 안건 1개</span>로 못 박는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">제약에는 <span style=\"background-color: #fff8b2; color: #1f2328;\">자료에 없는 말은 쓰지 말기</span>와 <span style=\"background-color: #fff8b2; color: #1f2328;\">모르면 확인 필요 표시</span>를 넣는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">참석자 이름과 거래처는 <span style=\"background-color: #fff8b2; color: #1f2328;\">A팀장</span>, <span style=\"background-color: #fff8b2; color: #1f2328;\">B사</span>처럼 가려서 넣는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">초안을 조금만 고치면 20분 일이 <span style=\"background-color: #fff8b2; color: #1f2328;\">5분</span>으로 줄어든다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">AI가 지어낸 내용 걸러내는 3가지</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">AI 회의록은 매끄럽지만 숫자가 틀릴 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">첫째, <span style=\"background-color: #fff8b2; color: #1f2328;\">날짜와 금액</span>이 원래 메모와 같은지 대조한다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">둘째, <span style=\"background-color: #fff8b2; color: #1f2328;\">담당자</span>가 실제로 그 일을 맡았는지 확인한다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">셋째, <span style=\"background-color: #fff8b2; color: #1f2328;\">안건과 무관한 문장</span>이 끼어들지 않았는지 본다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이 세 가지만 확인하면 그럴듯한 거짓은 대부분 걸러진다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-20-meeting/post5_steps.png\" alt=\"회의록 자동 정리 3단계와 검수 3가지\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">회의록 키트는 크몽에 준비 중이다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">주간보고/회의록 5분 자동화 키트를 크몽에 올려 심사를 기다리고 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">회의록 <span style=\"background-color: #fff8b2; color: #1f2328;\">1행</span>과 할 일 <span style=\"background-color: #fff8b2; color: #1f2328;\">1행</span>만 넣으면 <span style=\"background-color: #fff8b2; color: #1f2328;\">지연 여부</span>가 자동으로 표시된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">심사가 끝나면 이 글에 링크를 달아 두겠다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽 전문가 페이지에서 다른 상품도 볼 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://kmong.com/@고개든육개장6850\" style=\"color: #1a6fd4; text-decoration: underline;\">https://kmong.com/@고개든육개장6850</a></p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://blog.naver.com/soisdos/224521265875\" style=\"color: #1a6fd4; text-decoration: underline;\">https://blog.naver.com/soisdos/224521265875</a></p>",
-   "plain_body": "작성자 : 인생어울림\n\n\n회의록 자동 정리, 왜 20분이 걸리나\n\n크몽에서 회의록 자동 정리를 검색하면 전자책과 템플릿이 103건 나온다.\n\n상위 40개 중 리뷰가 달린 상품은 1개, 가격 중앙값은 1만 1,000원이다.\n\n2026년 12월 16일에 직접 조회한 숫자다.\n\n잘 팔린 템플릿이 없어 초보도 들어갈 자리가 남아 있다.\n\n네이버 관련 검색어에는 회의록 양식과 AI 프롬프트가 붙어 있다.\n\n\n회의록에 남길 건 3가지뿐이다\n\n회의가 끝나면 메모는 노트와 메신저에 흩어져 있다.\n\n다 적으려다 손이 멈춰 결국 기억으로 쓴다.\n\n남길 건 결정사항, 할 일, 담당자와 마감일 세 가지다.\n\n회의록 1행에는 결정과 보류만 적고, 할 일은 따로 한 줄씩 적는다.\n\n마감이 지난 일은 색으로 표시하면 회의 첫 5분에 바로 읽힌다.\n\n\n프롬프트 하나로 초안 만드는 법\n\n메모를 붙여넣고 챗GPT에 회의록 정리를 맡긴다.\n\n프롬프트에 역할, 자료, 형식, 제약을 적는다.\n\n형식은 결정사항 3개, 할 일 3개, 다음 회의 안건 1개로 못 박는다.\n\n제약에는 자료에 없는 말은 쓰지 말기와 모르면 확인 필요 표시를 넣는다.\n\n참석자 이름과 거래처는 A팀장, B사처럼 가려서 넣는다.\n\n초안을 조금만 고치면 20분 일이 5분으로 줄어든다.\n\n\nAI가 지어낸 내용 걸러내는 3가지\n\nAI 회의록은 매끄럽지만 숫자가 틀릴 수 있다.\n\n첫째, 날짜와 금액이 원래 메모와 같은지 대조한다.\n\n둘째, 담당자가 실제로 그 일을 맡았는지 확인한다.\n\n셋째, 안건과 무관한 문장이 끼어들지 않았는지 본다.\n\n이 세 가지만 확인하면 그럴듯한 거짓은 대부분 걸러진다.\n\n\n회의록 키트는 크몽에 준비 중이다\n\n주간보고/회의록 5분 자동화 키트를 크몽에 올려 심사를 기다리고 있다.\n\n회의록 1행과 할 일 1행만 넣으면 지연 여부가 자동으로 표시된다.\n\n심사가 끝나면 이 글에 링크를 달아 두겠다.\n\n크몽 전문가 페이지에서 다른 상품도 볼 수 있다.\n\nhttps://kmong.com/@고개든육개장6850\n\nhttps://blog.naver.com/soisdos/224521265875"
   }
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-27 22:09",
-  "generated_at_iso": "2026-12-27T22:09:13+09:00",
-  "next_update": "12-28 10:00",
+  "generated_at": "2026-12-28 10:08",
+  "generated_at_iso": "2026-12-28T10:08:00+09:00",
+  "next_update": "12-28 16:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
