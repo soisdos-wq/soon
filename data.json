@@ -367,7 +367,7 @@
      "done": true
     },
     {
-     "label": "Amazon KDP 1~8호 제출 — 8권",
+     "label": "Amazon KDP 1~10호 제출 — 8권",
      "done": true
     },
     {
@@ -766,10 +766,10 @@
     },
     {
      "label": "다음",
-     "value": "12-28 10:07"
+     "value": "12-29 10:03"
     }
    ],
-   "recent": "12-27 10:09 자동 클레임(누적 12회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
+   "recent": "12-28 10:07 자동 클레임(누적 12회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -833,7 +833,7 @@
     "channel": "Amazon KDP",
     "owner": "1호",
     "note": "Live 5권 · 심사 중 3권 · 9·10호 대기",
-    "applied": 8,
+    "applied": 10,
     "pending": 3,
     "done": 5,
     "rejected": 0
@@ -930,7 +930,7 @@
    }
   ],
   "total": {
-   "applied": 163,
+   "applied": 165,
    "pending": 78,
    "done": 71,
    "rejected": 14
@@ -1398,57 +1398,13 @@
  },
  "schedules": [
   {
-   "dir": "🌍-어스2-매일-클레임",
-   "title": "🌍 어스2 매일 클레임",
-   "emoji": "🌍",
-   "name": "어스2 매일 클레임",
-   "cycle": "매일 10:00",
-   "next_run": "2026-12-28T01:07:00Z",
-   "last_run": "2026-12-27T01:09:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
    "dir": "🌐-외부-대시보드-1일-3회-업데이트",
    "title": "🌐 외부 대시보드 1일 3회 업데이트",
    "emoji": "🌐",
    "name": "외부 대시보드 1일 3회 업데이트",
    "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-28T01:07:00Z",
-   "last_run": "2026-12-27T13:09:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🟢-line-스티커-매일-1건-등록",
-   "title": "🟢 LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
-   "emoji": "🟢",
-   "name": "LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
-   "cycle": "매일 13:00",
-   "next_run": "2026-12-28T04:07:00Z",
-   "last_run": "2026-12-27T04:09:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🌍-gumroad-매일-신규-상품-등록",
-   "title": "🌍 Gumroad 매일 신규 상품 등록",
-   "emoji": "🌍",
-   "name": "Gumroad 매일 신규 상품 등록",
-   "cycle": "매일 14:00",
-   "next_run": "2026-12-28T05:07:00Z",
-   "last_run": "2026-12-27T05:09:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "📚-amazon-kdp-매일-신규-도서-등록",
-   "title": "📚 Amazon KDP 주 2회(월·수) 신규 도서 등록",
-   "emoji": "📚",
-   "name": "Amazon KDP 주 2회(월·수) 신규 도서 등록",
-   "cycle": "매주 [\"mon\", \"wed\"] 15:00",
-   "next_run": "2026-12-28T06:07:00Z",
-   "last_run": "2026-12-23T06:04:00Z",
+   "next_run": "2026-12-28T07:07:00Z",
+   "last_run": "2026-12-28T01:07:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1460,6 +1416,50 @@
    "cycle": "매일 21:00",
    "next_run": "2026-12-28T12:07:00Z",
    "last_run": "2026-12-27T12:09:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌍-어스2-매일-클레임",
+   "title": "🌍 어스2 매일 클레임",
+   "emoji": "🌍",
+   "name": "어스2 매일 클레임",
+   "cycle": "매일 10:00",
+   "next_run": "2026-12-29T01:03:00Z",
+   "last_run": "2026-12-28T01:07:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🟢-line-스티커-매일-1건-등록",
+   "title": "🟢 LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
+   "emoji": "🟢",
+   "name": "LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
+   "cycle": "매일 13:00",
+   "next_run": "2026-12-29T04:03:00Z",
+   "last_run": "2026-12-28T04:07:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌍-gumroad-매일-신규-상품-등록",
+   "title": "🌍 Gumroad 매일 신규 상품 등록",
+   "emoji": "🌍",
+   "name": "Gumroad 매일 신규 상품 등록",
+   "cycle": "매일 14:00",
+   "next_run": "2026-12-29T05:03:00Z",
+   "last_run": "2026-12-28T05:07:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "📚-amazon-kdp-매일-신규-도서-등록",
+   "title": "📚 Amazon KDP 주 2회(월·수) 신규 도서 등록",
+   "emoji": "📚",
+   "name": "Amazon KDP 주 2회(월·수) 신규 도서 등록",
+   "cycle": "매주 [\"mon\", \"wed\"] 15:00",
+   "next_run": "2026-12-30T06:02:00Z",
+   "last_run": "2026-12-28T06:07:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1510,6 +1510,34 @@
  ],
  "handoffs": [
   {
+   "title": "📚 Amazon KDP 9·10호 등록 및 Bookshelf 점검",
+   "dir": "📚-amazon-kdp-9-10호-등록-및-bookshelf-점검",
+   "state": "done",
+   "created": "2026-12-28T06:08:57.920515Z",
+   "finished": "2026-12-28T06:44:02.862488Z"
+  },
+  {
+   "title": "🟢 LINE 스티커 12-28 심사 제출 (3세트)",
+   "dir": "🟢-line-스티커-12-28-심사-제출-3세트",
+   "state": "done",
+   "created": "2026-12-28T04:07:25.840387Z",
+   "finished": "2026-12-28T04:27:30.200876Z"
+  },
+  {
+   "title": "🗑️ Google Drive 화이트아웃 구버전 폴더 정리",
+   "dir": "🗑️-google-drive-화이트아웃-구버전-폴더-정리",
+   "state": "done",
+   "created": "2026-12-28T04:02:20.447587Z",
+   "finished": "2026-12-28T04:03:47.158293Z"
+  },
+  {
+   "title": "🌍 어스2 12-28 클레임",
+   "dir": "🌍-어스2-12-28-클레임",
+   "state": "done",
+   "created": "2026-12-28T01:08:32.170526Z",
+   "finished": "2026-12-28T01:26:57.512040Z"
+  },
+  {
    "title": "☀️ 아침 스캔",
    "dir": "☀️-아침-스캔-12",
    "state": "done",
@@ -1529,34 +1557,6 @@
    "state": "done",
    "created": "2026-12-27T11:45:20.119523Z",
    "finished": "2026-12-27T12:56:14.673959Z"
-  },
-  {
-   "title": "🌍 Gumroad 12-27 신규 2종 검수 및 게시",
-   "dir": "🌍-gumroad-12-27-신규-2종-검수-및-게시",
-   "state": "done",
-   "created": "2026-12-27T05:28:30.129500Z",
-   "finished": "2026-12-27T06:00:55.832143Z"
-  },
-  {
-   "title": "🟢 LINE 스티커 12-27 심사 제출",
-   "dir": "🟢-line-스티커-12-27-심사-제출",
-   "state": "done",
-   "created": "2026-12-27T04:09:35.892436Z",
-   "finished": "2026-12-27T04:26:01.914742Z"
-  },
-  {
-   "title": "🌍 12-27 어스2 매일 클레임",
-   "dir": "🌍-12-27-어스2-매일-클레임",
-   "state": "done",
-   "created": "2026-12-27T01:10:04.594206Z",
-   "finished": "2026-12-27T01:15:52.655160Z"
-  },
-  {
-   "title": "☀️ 아침 스캔",
-   "dir": "☀️-아침-스캔-11",
-   "state": "done",
-   "created": "2026-12-26T21:28:28.454772Z",
-   "finished": "2026-12-26T21:34:14.856013Z"
   }
  ],
  "projects_meta": {
@@ -1971,9 +1971,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-28 10:08",
-  "generated_at_iso": "2026-12-28T10:08:11+09:00",
-  "next_update": "12-28 16:00",
+  "generated_at": "2026-12-28 16:07",
+  "generated_at_iso": "2026-12-28T16:07:52+09:00",
+  "next_update": "12-28 22:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
