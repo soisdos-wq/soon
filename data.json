@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 0
+  "running": 1
  },
  "routine": [
   {
@@ -1403,19 +1403,8 @@
    "emoji": "🌐",
    "name": "외부 대시보드 1일 3회 업데이트",
    "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-29T07:03:00Z",
-   "last_run": "2026-12-29T01:03:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "📊-부업·앱-일일-성과-보고",
-   "title": "📊 부업·앱 일일 성과 보고",
-   "emoji": "📊",
-   "name": "부업·앱 일일 성과 보고",
-   "cycle": "매일 21:00",
-   "next_run": "2026-12-29T12:03:00Z",
-   "last_run": "2026-12-28T12:07:00Z",
+   "next_run": "2026-12-29T13:03:00Z",
+   "last_run": "2026-12-29T07:03:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1460,6 +1449,17 @@
    "cycle": "매주 [\"mon\", \"wed\"] 15:00",
    "next_run": "2026-12-30T06:02:00Z",
    "last_run": "2026-12-28T06:07:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "📊-부업·앱-일일-성과-보고",
+   "title": "📊 부업·앱 일일 성과 보고",
+   "emoji": "📊",
+   "name": "부업·앱 일일 성과 보고",
+   "cycle": "매일 21:00",
+   "next_run": "2026-12-30T12:02:00Z",
+   "last_run": "2026-12-29T12:03:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1510,6 +1510,20 @@
  ],
  "handoffs": [
   {
+   "title": "📱 모두의 채팅 v1.0.2 Alpha 업데이트",
+   "dir": "📱-모두의-채팅-v1-0-2-alpha-업데이트",
+   "state": "running",
+   "created": "2026-12-29T12:59:49.587902Z",
+   "finished": ""
+  },
+  {
+   "title": "🎁 디너의여왕 12-29 체험단 선정 확인",
+   "dir": "🎁-디너의여왕-12-29-체험단-선정-확인",
+   "state": "done",
+   "created": "2026-12-29T09:04:19.808245Z",
+   "finished": "2026-12-29T09:10:35.040164Z"
+  },
+  {
    "title": "🌍 Gumroad 12-29 신규 2종 검수·게시 ($9·$7)",
    "dir": "🌍-gumroad-12-29-신규-2종-검수-게시-9-7",
    "state": "done",
@@ -1543,20 +1557,6 @@
    "state": "done",
    "created": "2026-12-28T09:03:23.987875Z",
    "finished": "2026-12-28T09:09:23.923101Z"
-  },
-  {
-   "title": "📚 Amazon KDP 9·10호 등록 및 Bookshelf 점검",
-   "dir": "📚-amazon-kdp-9-10호-등록-및-bookshelf-점검",
-   "state": "done",
-   "created": "2026-12-28T06:08:57.920515Z",
-   "finished": "2026-12-28T06:44:02.862488Z"
-  },
-  {
-   "title": "🟢 LINE 스티커 12-28 심사 제출 (3세트)",
-   "dir": "🟢-line-스티커-12-28-심사-제출-3세트",
-   "state": "done",
-   "created": "2026-12-28T04:07:25.840387Z",
-   "finished": "2026-12-28T04:27:30.200876Z"
   }
  ],
  "projects_meta": {
@@ -1912,9 +1912,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-29 16:04",
-  "generated_at_iso": "2026-12-29T16:04:20+09:00",
-  "next_update": "12-29 22:00",
+  "generated_at": "2026-12-29 22:03",
+  "generated_at_iso": "2026-12-29T22:03:58+09:00",
+  "next_update": "12-30 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
