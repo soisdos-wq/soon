@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 1
+  "running": 0
  },
  "routine": [
   {
@@ -769,7 +769,7 @@
      "value": "12-30 10:02"
     }
    ],
-   "recent": "12-29 10:03 자동 클레임(누적 13회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
+   "recent": "12-29 10:03 자동 클레임(누적 14회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -814,10 +814,10 @@
    {
     "channel": "어스2",
     "owner": "1호",
-    "note": "E-ther 클레임 13회 (12-17~12-22)",
-    "applied": 13,
+    "note": "E-ther 클레임 14회 (12-17~12-22)",
+    "applied": 14,
     "pending": 0,
-    "done": 13,
+    "done": 14,
     "rejected": 0
    },
    {
@@ -930,9 +930,9 @@
    }
   ],
   "total": {
-   "applied": 168,
+   "applied": 169,
    "pending": 78,
-   "done": 74,
+   "done": 75,
    "rejected": 14
   }
  },
@@ -1398,17 +1398,6 @@
  },
  "schedules": [
   {
-   "dir": "🌐-외부-대시보드-1일-3회-업데이트",
-   "title": "🌐 외부 대시보드 1일 3회 업데이트",
-   "emoji": "🌐",
-   "name": "외부 대시보드 1일 3회 업데이트",
-   "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-29T13:03:00Z",
-   "last_run": "2026-12-29T07:03:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
    "dir": "🌍-어스2-매일-클레임",
    "title": "🌍 어스2 매일 클레임",
    "emoji": "🌍",
@@ -1416,6 +1405,17 @@
    "cycle": "매일 10:00",
    "next_run": "2026-12-30T01:02:00Z",
    "last_run": "2026-12-29T01:03:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌐-외부-대시보드-1일-3회-업데이트",
+   "title": "🌐 외부 대시보드 1일 3회 업데이트",
+   "emoji": "🌐",
+   "name": "외부 대시보드 1일 3회 업데이트",
+   "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
+   "next_run": "2026-12-30T01:02:00Z",
+   "last_run": "2026-12-29T13:03:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1510,11 +1510,18 @@
  ],
  "handoffs": [
   {
+   "title": "☀️ 아침 스캔",
+   "dir": "☀️-아침-스캔-14",
+   "state": "done",
+   "created": "2026-12-29T21:28:56.044251Z",
+   "finished": "2026-12-29T21:33:47.522300Z"
+  },
+  {
    "title": "📱 모두의 채팅 v1.0.2 Alpha 업데이트",
    "dir": "📱-모두의-채팅-v1-0-2-alpha-업데이트",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-29T12:59:49.587902Z",
-   "finished": ""
+   "finished": "2026-12-29T13:09:52.123969Z"
   },
   {
    "title": "🎁 디너의여왕 12-29 체험단 선정 확인",
@@ -1550,13 +1557,6 @@
    "state": "done",
    "created": "2026-12-28T21:28:56.897676Z",
    "finished": "2026-12-28T21:32:56.124348Z"
-  },
-  {
-   "title": "🎁 디너의여왕 12-28 체험단 선정 확인",
-   "dir": "🎁-디너의여왕-12-28-체험단-선정-확인",
-   "state": "done",
-   "created": "2026-12-28T09:03:23.987875Z",
-   "finished": "2026-12-28T09:09:23.923101Z"
   }
  ],
  "projects_meta": {
@@ -1849,72 +1849,13 @@
    "html_title": "<h1 style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 24px; font-weight: 700; line-height: 1.45; color: #1f2328; margin: 0 0 24px;\">지출결의서 양식, 결의번호 1개만 고르면 법인카드 정산까지 끝난다는데?</h1>",
    "html_body": "<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #666666; margin: 0 0 18px;\">작성자 : 인생어울림</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">지출결의서 양식, 왜 매번 다시 만드나</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에서 <span style=\"background-color: #fff8b2; color: #1f2328;\">지출결의서 양식</span>을 검색하면 전자책과 템플릿이 <span style=\"background-color: #fff8b2; color: #1f2328;\">35건</span> 나온다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">상위 <span style=\"background-color: #fff8b2; color: #1f2328;\">40개</span> 중 리뷰가 달린 상품은 <span style=\"background-color: #fff8b2; color: #1f2328;\">1개</span>, 가격 중앙값은 <span style=\"background-color: #fff8b2; color: #1f2328;\">9,000원</span>이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">2026년 12월 16일</span> 기준이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">관련 검색어는 경비정산, 법인카드정산, 총무 서식이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">상품이 워낙 적어서 마음에 드는 서식을 찾기 어렵다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-23-expense/post8_thumb.png\" alt=\"지출결의서 양식 대표 이미지\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">시트 7개, 입력은 지출입력 한 곳이면 된다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">시트는 안내, 설정, 계정과목, 지출입력, 지출결의서, 법인카드정산, 월별집계 <span style=\"background-color: #fff8b2; color: #1f2328;\">7개</span>다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">계정과목은 <span style=\"background-color: #fff8b2; color: #1f2328;\">35개</span>까지이고, 과목마다 세액공제를 공제나 불공제로 고른다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">노란 칸에 결의번호와 지출일, 내용, 금액, 증빙만 넣으면 공급가액과 부가세를 자동으로 나눈다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">지출결의서는 B5 한 칸이면 끝난다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">지출결의서 시트의 <span style=\"background-color: #fff8b2; color: #1f2328;\">B5</span>에서 결의번호를 고르면 A4 세로 <span style=\"background-color: #fff8b2; color: #1f2328;\">1장</span>이 통째로 채워진다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">같은 결의번호를 여러 줄에 넣으면 한 장에 합산되고, 최대 <span style=\"background-color: #fff8b2; color: #1f2328;\">8줄</span>이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">샘플 결의번호 <span style=\"background-color: #fff8b2; color: #1f2328;\">2026-12-001</span>은 두 줄이 합쳐져 총액 <span style=\"background-color: #fff8b2; color: #1f2328;\">302,400원</span>, 공급가액 <span style=\"background-color: #fff8b2; color: #1f2328;\">274,909원</span>, 부가세 <span style=\"background-color: #fff8b2; color: #1f2328;\">27,491원</span>이 됐다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">법인카드 정산과 월별 집계까지 자동으로</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">법인카드정산 시트 <span style=\"background-color: #fff8b2; color: #1f2328;\">C4</span>에 조회월을 넣으면 그 달 법인카드 내역만 모은다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">2026-12월은 <span style=\"background-color: #fff8b2; color: #1f2328;\">10건</span> <span style=\"background-color: #fff8b2; color: #1f2328;\">1,523,000원</span>으로 공급가액 <span style=\"background-color: #fff8b2; color: #1f2328;\">1,384,546원</span>, 부가세 <span style=\"background-color: #fff8b2; color: #1f2328;\">138,454원</span>이었다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">공제 매입세액은 <span style=\"background-color: #fff8b2; color: #1f2328;\">100,782원</span>, 불공제는 <span style=\"background-color: #fff8b2; color: #1f2328;\">37,672원</span>이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">월별집계는 12개월을 합산하고 차트 1개를 그린다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">세액공제 구분은 예시라서 세무 전문가 확인을 거치는 게 안전하다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-23-expense/post8_flow.png\" alt=\"지출결의서 자동화 3단계와 시트 7개 구성\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">키트는 크몽에 준비 중이다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이 템플릿은 경리/총무 엑셀 반복업무 삭제 키트에 들어 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">엑셀 <span style=\"background-color: #fff8b2; color: #1f2328;\">5종</span>과 <span style=\"background-color: #fff8b2; color: #1f2328;\">65쪽</span> PDF, 복붙 프롬프트 <span style=\"background-color: #fff8b2; color: #1f2328;\">60선</span>을 묶었다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">키트 전체 수식 <span style=\"background-color: #fff8b2; color: #1f2328;\">6,369개</span>를 재계산해 오류 <span style=\"background-color: #fff8b2; color: #1f2328;\">0건</span>을 확인했다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에 올려 심사를 기다리고 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽 전문가 페이지에서 다른 상품도 볼 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://kmong.com/@고개든육개장6850\" style=\"color: #1a6fd4; text-decoration: underline;\">https://kmong.com/@고개든육개장6850</a></p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://blog.naver.com/soisdos/224523723679\" style=\"color: #1a6fd4; text-decoration: underline;\">https://blog.naver.com/soisdos/224523723679</a></p>",
    "plain_body": "작성자 : 인생어울림\n\n\n지출결의서 양식, 왜 매번 다시 만드나\n\n크몽에서 지출결의서 양식을 검색하면 전자책과 템플릿이 35건 나온다.\n\n상위 40개 중 리뷰가 달린 상품은 1개, 가격 중앙값은 9,000원이다.\n\n2026년 12월 16일 기준이다.\n\n관련 검색어는 경비정산, 법인카드정산, 총무 서식이다.\n\n상품이 워낙 적어서 마음에 드는 서식을 찾기 어렵다.\n\n\n시트 7개, 입력은 지출입력 한 곳이면 된다\n\n시트는 안내, 설정, 계정과목, 지출입력, 지출결의서, 법인카드정산, 월별집계 7개다.\n\n계정과목은 35개까지이고, 과목마다 세액공제를 공제나 불공제로 고른다.\n\n노란 칸에 결의번호와 지출일, 내용, 금액, 증빙만 넣으면 공급가액과 부가세를 자동으로 나눈다.\n\n\n지출결의서는 B5 한 칸이면 끝난다\n\n지출결의서 시트의 B5에서 결의번호를 고르면 A4 세로 1장이 통째로 채워진다.\n\n같은 결의번호를 여러 줄에 넣으면 한 장에 합산되고, 최대 8줄이다.\n\n샘플 결의번호 2026-12-001은 두 줄이 합쳐져 총액 302,400원, 공급가액 274,909원, 부가세 27,491원이 됐다.\n\n\n법인카드 정산과 월별 집계까지 자동으로\n\n법인카드정산 시트 C4에 조회월을 넣으면 그 달 법인카드 내역만 모은다.\n\n2026-12월은 10건 1,523,000원으로 공급가액 1,384,546원, 부가세 138,454원이었다.\n\n공제 매입세액은 100,782원, 불공제는 37,672원이다.\n\n월별집계는 12개월을 합산하고 차트 1개를 그린다.\n\n세액공제 구분은 예시라서 세무 전문가 확인을 거치는 게 안전하다.\n\n\n키트는 크몽에 준비 중이다\n\n이 템플릿은 경리/총무 엑셀 반복업무 삭제 키트에 들어 있다.\n\n엑셀 5종과 65쪽 PDF, 복붙 프롬프트 60선을 묶었다.\n\n키트 전체 수식 6,369개를 재계산해 오류 0건을 확인했다.\n\n크몽에 올려 심사를 기다리고 있다.\n\n크몽 전문가 페이지에서 다른 상품도 볼 수 있다.\n\nhttps://kmong.com/@고개든육개장6850\n\nhttps://blog.naver.com/soisdos/224523723679"
-  },
-  {
-   "id": "2026-12-22-payroll",
-   "date": "2026-12-22",
-   "order": 7,
-   "title": "급여명세서 양식, 2칸만 고르면 실수령액까지 1분에 나온다는데?",
-   "category": "엑셀 자동화 > 매크로·서식",
-   "tags": [
-    "#급여명세서양식",
-    "#급여대장",
-    "#급여명세서",
-    "#4대보험",
-    "#실수령액",
-    "#엑셀자동화",
-    "#경리업무"
-   ],
-   "chars": 977,
-   "status": "미발행",
-   "status_tone": "waiting",
-   "published_url": "",
-   "published_at": "",
-   "memo": "2026-12-22 초안 · 대시보드 반영 완료 (사용자 직접 발행 대기)",
-   "source": "side-hustle/ai-automation/drafts/2026-12-22-marked.txt",
-   "headings": [
-    "급여명세서 양식, 왜 매번 다시 만드나",
-    "시트 6개, 입력은 한 곳이면 된다",
-    "급여명세서는 두 칸이면 뽑힌다",
-    "급여대장과 회사부담까지 자동으로",
-    "키트는 크몽에 준비 중이다"
-   ],
-   "images": [
-    {
-     "file": "post7_thumb.png",
-     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-22-payroll/post7_thumb.png",
-     "preview": "blog-assets/2026-12-22-payroll/post7_thumb.png",
-     "rel": "side-hustle/ai-automation/blog-images/2026-12-22/post7_thumb.png",
-     "alt": "급여명세서 양식 대표 이미지",
-     "role": "대표",
-     "after": "요약만 보고 끝내면 매달 같은 양식을 다시 만든다.",
-     "w": 1200,
-     "h": 630,
-     "bytes": 78133
-    },
-    {
-     "file": "post7_flow.png",
-     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-22-payroll/post7_flow.png",
-     "preview": "blog-assets/2026-12-22-payroll/post7_flow.png",
-     "rel": "side-hustle/ai-automation/blog-images/2026-12-22/post7_flow.png",
-     "alt": "급여명세서 자동화 3단계와 시트 6개 구성",
-     "role": "",
-     "after": "요율을 바꾸면 금액이 다시 계산되지만, 실제 세액은 세무 전문가 확인을 거치는 게 안전하다.",
-     "w": 1240,
-     "h": 880,
-     "bytes": 109543
-    }
-   ],
-   "html_title": "<h1 style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 24px; font-weight: 700; line-height: 1.45; color: #1f2328; margin: 0 0 24px;\">급여명세서 양식, 2칸만 고르면 실수령액까지 1분에 나온다는데?</h1>",
-   "html_body": "<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #666666; margin: 0 0 18px;\">작성자 : 인생어울림</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">급여명세서 양식, 왜 매번 다시 만드나</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에서 <span style=\"background-color: #fff8b2; color: #1f2328;\">급여명세서 양식</span>을 검색하면 전자책과 템플릿이 <span style=\"background-color: #fff8b2; color: #1f2328;\">159건</span> 나온다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">상위 <span style=\"background-color: #fff8b2; color: #1f2328;\">40개</span> 중 리뷰가 달린 상품은 <span style=\"background-color: #fff8b2; color: #1f2328;\">1개</span>, 가격 중앙값은 <span style=\"background-color: #fff8b2; color: #1f2328;\">1만 4,000원</span>이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\"><span style=\"background-color: #fff8b2; color: #1f2328;\">2026년 12월 16일</span> 기준이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">관련 검색어는 급여대장, 주휴수당, 4대보험, 임금명세서다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">요약만 보고 끝내면 매달 같은 양식을 다시 만든다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-22-payroll/post7_thumb.png\" alt=\"급여명세서 양식 대표 이미지\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">시트 6개, 입력은 한 곳이면 된다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">시트는 안내, 설정, 직원명부, 급여입력, 급여대장, 급여명세서 <span style=\"background-color: #fff8b2; color: #1f2328;\">6개</span>다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">설정의 요율은 예시값이라 공단과 국세청 고시로 바꿔 넣는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">직원명부는 <span style=\"background-color: #fff8b2; color: #1f2328;\">최대 20명</span>, 급여입력은 <span style=\"background-color: #fff8b2; color: #1f2328;\">60행</span>까지다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">노란 칸 <span style=\"background-color: #fff8b2; color: #1f2328;\">7개</span>만 채운다. 귀속월, 사번, 기본급, 식대, 기타수당, 상여금, 소득세다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">소득세는 간이세액표에서 확인해 적고, 나머지는 수식이 계산한다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">급여명세서는 두 칸이면 뽑힌다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">급여명세서 시트의 <span style=\"background-color: #fff8b2; color: #1f2328;\">B5</span>에서 귀속월을, <span style=\"background-color: #fff8b2; color: #1f2328;\">E5</span>에서 사번을 고르면 된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">성명과 부서, 지급과 공제 내역이 자동으로 채워진다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">식대는 비과세로 따로 잡고, 기본급과 기타수당, 상여금은 과세급여다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">인쇄는 <span style=\"background-color: #fff8b2; color: #1f2328;\">A4 세로 1장</span>으로 맞춰져 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">2026년 11월 E001은 실수령액 <span style=\"background-color: #fff8b2; color: #1f2328;\">2,798,094원</span>으로 계산됐다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">급여대장과 회사부담까지 자동으로</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">급여대장 <span style=\"background-color: #fff8b2; color: #1f2328;\">C4</span>에 귀속월을 넣으면 직원별 지급과 공제가 한 표로 모인다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">SUMIFS 함수가 해당 월과 사번을 찾아 합계를 낸다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">회사부담은 사업주가 내는 4대보험 참고용 금액이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">요율을 바꾸면 금액이 다시 계산되지만, 실제 세액은 세무 전문가 확인을 거치는 게 안전하다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-22-payroll/post7_flow.png\" alt=\"급여명세서 자동화 3단계와 시트 6개 구성\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">키트는 크몽에 준비 중이다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이 템플릿은 경리/총무 엑셀 반복업무 삭제 키트에 들어 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">엑셀 <span style=\"background-color: #fff8b2; color: #1f2328;\">5종</span>과 <span style=\"background-color: #fff8b2; color: #1f2328;\">65쪽</span> PDF, 복붙 프롬프트 <span style=\"background-color: #fff8b2; color: #1f2328;\">60선</span>을 묶었다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">키트 전체 수식 <span style=\"background-color: #fff8b2; color: #1f2328;\">6,369개</span>를 재계산해 오류 <span style=\"background-color: #fff8b2; color: #1f2328;\">0건</span>을 확인했다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽에 올려 심사를 기다리고 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">크몽 전문가 페이지에서 다른 상품도 볼 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://kmong.com/@고개든육개장6850\" style=\"color: #1a6fd4; text-decoration: underline;\">https://kmong.com/@고개든육개장6850</a></p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://blog.naver.com/soisdos/224523723679\" style=\"color: #1a6fd4; text-decoration: underline;\">https://blog.naver.com/soisdos/224523723679</a></p>",
-   "plain_body": "작성자 : 인생어울림\n\n\n급여명세서 양식, 왜 매번 다시 만드나\n\n크몽에서 급여명세서 양식을 검색하면 전자책과 템플릿이 159건 나온다.\n\n상위 40개 중 리뷰가 달린 상품은 1개, 가격 중앙값은 1만 4,000원이다.\n\n2026년 12월 16일 기준이다.\n\n관련 검색어는 급여대장, 주휴수당, 4대보험, 임금명세서다.\n\n요약만 보고 끝내면 매달 같은 양식을 다시 만든다.\n\n\n시트 6개, 입력은 한 곳이면 된다\n\n시트는 안내, 설정, 직원명부, 급여입력, 급여대장, 급여명세서 6개다.\n\n설정의 요율은 예시값이라 공단과 국세청 고시로 바꿔 넣는다.\n\n직원명부는 최대 20명, 급여입력은 60행까지다.\n\n노란 칸 7개만 채운다. 귀속월, 사번, 기본급, 식대, 기타수당, 상여금, 소득세다.\n\n소득세는 간이세액표에서 확인해 적고, 나머지는 수식이 계산한다.\n\n\n급여명세서는 두 칸이면 뽑힌다\n\n급여명세서 시트의 B5에서 귀속월을, E5에서 사번을 고르면 된다.\n\n성명과 부서, 지급과 공제 내역이 자동으로 채워진다.\n\n식대는 비과세로 따로 잡고, 기본급과 기타수당, 상여금은 과세급여다.\n\n인쇄는 A4 세로 1장으로 맞춰져 있다.\n\n2026년 11월 E001은 실수령액 2,798,094원으로 계산됐다.\n\n\n급여대장과 회사부담까지 자동으로\n\n급여대장 C4에 귀속월을 넣으면 직원별 지급과 공제가 한 표로 모인다.\n\nSUMIFS 함수가 해당 월과 사번을 찾아 합계를 낸다.\n\n회사부담은 사업주가 내는 4대보험 참고용 금액이다.\n\n요율을 바꾸면 금액이 다시 계산되지만, 실제 세액은 세무 전문가 확인을 거치는 게 안전하다.\n\n\n키트는 크몽에 준비 중이다\n\n이 템플릿은 경리/총무 엑셀 반복업무 삭제 키트에 들어 있다.\n\n엑셀 5종과 65쪽 PDF, 복붙 프롬프트 60선을 묶었다.\n\n키트 전체 수식 6,369개를 재계산해 오류 0건을 확인했다.\n\n크몽에 올려 심사를 기다리고 있다.\n\n크몽 전문가 페이지에서 다른 상품도 볼 수 있다.\n\nhttps://kmong.com/@고개든육개장6850\n\nhttps://blog.naver.com/soisdos/224523723679"
   }
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-29 22:03",
-  "generated_at_iso": "2026-12-29T22:03:58+09:00",
-  "next_update": "12-30 10:00",
+  "generated_at": "2026-12-30 10:03",
+  "generated_at_iso": "2026-12-30T10:03:16+09:00",
+  "next_update": "12-30 16:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
