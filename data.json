@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 1
+  "running": 0
  },
  "routine": [
   {
@@ -1402,17 +1402,6 @@
  },
  "schedules": [
   {
-   "dir": "📊-부업·앱-일일-성과-보고",
-   "title": "📊 부업·앱 일일 성과 보고",
-   "emoji": "📊",
-   "name": "부업·앱 일일 성과 보고",
-   "cycle": "매일 21:00",
-   "next_run": "2026-12-30T12:02:00Z",
-   "last_run": "2026-12-29T12:03:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
    "dir": "🌐-외부-대시보드-1일-3회-업데이트",
    "title": "🌐 외부 대시보드 1일 3회 업데이트",
    "emoji": "🌐",
@@ -1468,6 +1457,17 @@
    "paused": false
   },
   {
+   "dir": "📊-부업·앱-일일-성과-보고",
+   "title": "📊 부업·앱 일일 성과 보고",
+   "emoji": "📊",
+   "name": "부업·앱 일일 성과 보고",
+   "cycle": "매일 21:00",
+   "next_run": "2026-12-31T12:06:00Z",
+   "last_run": "2026-12-30T12:02:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
    "dir": "📚-amazon-kdp-매일-신규-도서-등록",
    "title": "📚 Amazon KDP 주 2회(월·수) 신규 도서 등록",
    "emoji": "📚",
@@ -1516,9 +1516,9 @@
   {
    "title": "📚 Amazon KDP 11·12호 등록 및 9·10호 확인",
    "dir": "📚-amazon-kdp-11-12호-등록-및-9-10호-확인",
-   "state": "running",
+   "state": "done",
    "created": "2026-12-30T06:47:51.566524Z",
-   "finished": ""
+   "finished": "2026-12-30T07:16:40.728473Z"
   },
   {
    "title": "🌍 Gumroad 12-30 신규 2종 검수·게시 ($9·$7)",
@@ -1857,9 +1857,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-30 16:15",
-  "generated_at_iso": "2026-12-30T16:15:43+09:00",
-  "next_update": "12-30 22:00",
+  "generated_at": "2026-12-30 22:02",
+  "generated_at_iso": "2026-12-30T22:02:42+09:00",
+  "next_update": "12-31 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
