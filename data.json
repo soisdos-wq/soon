@@ -342,36 +342,36 @@
    "owner": "1호",
    "owner_role": "저가 정책 $6.99(Paperback) / $2.99(Kindle)",
    "status": {
-    "label": "등록 완료 5 · 심사 중 3",
+    "label": "등록 완료 10 · 심사 중 2",
     "tone": "waiting"
    },
    "metrics": [
     {
      "label": "등록 완료(Live)",
-     "value": "5권"
+     "value": "10권"
     },
     {
      "label": "심사 중",
-     "value": "3권"
+     "value": "2권"
     },
     {
      "label": "등록 대기",
-     "value": "9·10호"
+     "value": "0권"
     }
    ],
-   "recent": "12-22 15:07 확인 · 총 8권 — Live 5권(1·3·4·7·8호) · 심사 중 3권(2·5·6호) · Live 4권(3·4·7·8호) 저가 인하 제출($6.99/$2.99) · 9·10호 등록 대기",
-   "next": "매일 15:00 신규 2권 등록 · 9·10호(Cozy Ocean & Coral Reef, The Freelance Client & Pricing Playbook) 등록 대기(브라우저 크레딧 복구 후) · 심사 중 3권(2·5·6호) Live 전환 시 저가 인하",
+   "recent": "12-30 16:10 확인 · 총 12권 — Live 10권(1~10호) · 심사 중 2권(11·12호) · 9호(Cozy Ocean & Coral Reef)·10호(The Freelance Client & Pricing Playbook) Live 전환($6.99/$2.99 유지) · 11호 Cozy Japan(Paperback $6.99)·12호 The Sleep, Energy & Anti-Burnout Reset Playbook(Kindle $2.99) 제출",
+   "next": "2027-01-04(월) 15:00 다음 등록(주간 한도 01-03 09:00 KST 리셋) · 11·12호 Live 전환 확인 · Live 도서 $9.99 항목 없음($6.99/$2.99 유지)",
    "steps": [
     {
      "label": "Amazon KDP 계정·정산·세금(W-8BEN) 등록",
      "done": true
     },
     {
-     "label": "Amazon KDP 1~10호 제출 — 8권",
+     "label": "Amazon KDP 1~12호 제출 — 12권",
      "done": true
     },
     {
-     "label": "Live 5권(1·3·4·7·8호) · 심사 중 3권(2·5·6호)",
+     "label": "Live 10권 · 심사 중 2권",
      "done": true
     },
     {
@@ -379,15 +379,19 @@
      "done": true
     },
     {
-     "label": "9·10호 제작·검증 완료 → 등록 대기",
-     "done": false
+     "label": "9·10호 Live 전환 확인",
+     "done": true
+    },
+    {
+     "label": "11·12호 등록·제출 (Cozy Japan $6.99 · Sleep, Energy & Anti-Burnout Reset $2.99)",
+     "done": true
     },
     {
      "label": "매일 15:00 신규 2권 자동 등록",
      "done": true
     },
     {
-     "label": "심사 중 3권 Live 전환 · 판매 개시",
+     "label": "심사 중 2권(11·12호) Live 전환 · 판매 개시",
      "done": false
     }
    ],
@@ -832,10 +836,10 @@
    {
     "channel": "Amazon KDP",
     "owner": "1호",
-    "note": "Live 5권 · 심사 중 3권 · 9·10호 대기",
-    "applied": 10,
-    "pending": 3,
-    "done": 5,
+    "note": "Live 10권 · 심사 중 2권",
+    "applied": 12,
+    "pending": 2,
+    "done": 10,
     "rejected": 0
    },
    {
@@ -930,9 +934,9 @@
    }
   ],
   "total": {
-   "applied": 171,
-   "pending": 78,
-   "done": 77,
+   "applied": 173,
+   "pending": 77,
+   "done": 82,
    "rejected": 14
   }
  },
@@ -1398,17 +1402,6 @@
  },
  "schedules": [
   {
-   "dir": "🌐-외부-대시보드-1일-3회-업데이트",
-   "title": "🌐 외부 대시보드 1일 3회 업데이트",
-   "emoji": "🌐",
-   "name": "외부 대시보드 1일 3회 업데이트",
-   "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-30T07:02:00Z",
-   "last_run": "2026-12-30T01:02:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
    "dir": "📊-부업·앱-일일-성과-보고",
    "title": "📊 부업·앱 일일 성과 보고",
    "emoji": "📊",
@@ -1416,6 +1409,17 @@
    "cycle": "매일 21:00",
    "next_run": "2026-12-30T12:02:00Z",
    "last_run": "2026-12-29T12:03:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌐-외부-대시보드-1일-3회-업데이트",
+   "title": "🌐 외부 대시보드 1일 3회 업데이트",
+   "emoji": "🌐",
+   "name": "외부 대시보드 1일 3회 업데이트",
+   "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
+   "next_run": "2026-12-30T13:02:00Z",
+   "last_run": "2026-12-30T07:02:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1853,8 +1857,8 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-30 16:02",
-  "generated_at_iso": "2026-12-30T16:02:33+09:00",
+  "generated_at": "2026-12-30 16:15",
+  "generated_at_iso": "2026-12-30T16:15:37+09:00",
   "next_update": "12-30 22:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
