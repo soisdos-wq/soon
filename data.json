@@ -292,13 +292,13 @@
    "owner": "1호",
    "owner_role": "2호 클립아트 4팩 지원",
    "status": {
-    "label": "30종 공개 완료",
+    "label": "32종 공개 완료",
     "tone": "live"
    },
    "metrics": [
     {
      "label": "공개 완료",
-     "value": "30종"
+     "value": "32종"
     },
     {
      "label": "가격",
@@ -309,7 +309,7 @@
      "value": "매일 14:00"
     }
    ],
-   "recent": "30종 공개 완료 ($5~$9) — 12-30 신규 2종: Pet Care Client Ops Kit($9)·Salon & Nail Studio Ops Kit($7)",
+   "recent": "32종 공개 완료 ($5~$9) — 12-31 신규 2종: Cleaning Service Ops Kit($9)·Handyman Job Ops Kit($7)",
    "next": "매일 14:00 신규 2종 등록 · 첫 판매·정산 확인",
    "steps": [
     {
@@ -317,7 +317,7 @@
      "done": true
     },
     {
-     "label": "Gumroad 30종 공개 완료",
+     "label": "Gumroad 32종 공개 완료",
      "done": true
     },
     {
@@ -770,10 +770,10 @@
     },
     {
      "label": "다음",
-     "value": "12-31 10:06"
+     "value": "01-01 10:10"
     }
    ],
-   "recent": "12-30 10:02 자동 클레임(누적 15회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
+   "recent": "12-31 10:06 자동 클레임(누적 15회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -827,10 +827,10 @@
    {
     "channel": "Gumroad",
     "owner": "1호",
-    "note": "매일 14:00 · 30종 공개",
-    "applied": 30,
+    "note": "매일 14:00 · 32종 공개",
+    "applied": 32,
     "pending": 0,
-    "done": 30,
+    "done": 32,
     "rejected": 0
    },
    {
@@ -934,9 +934,9 @@
    }
   ],
   "total": {
-   "applied": 174,
+   "applied": 176,
    "pending": 77,
-   "done": 83,
+   "done": 85,
    "rejected": 14
   }
  },
@@ -1402,46 +1402,13 @@
  },
  "schedules": [
   {
-   "dir": "🌍-어스2-매일-클레임",
-   "title": "🌍 어스2 매일 클레임",
-   "emoji": "🌍",
-   "name": "어스2 매일 클레임",
-   "cycle": "매일 10:00",
-   "next_run": "2026-12-31T01:06:00Z",
-   "last_run": "2026-12-30T01:02:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
    "dir": "🌐-외부-대시보드-1일-3회-업데이트",
    "title": "🌐 외부 대시보드 1일 3회 업데이트",
    "emoji": "🌐",
    "name": "외부 대시보드 1일 3회 업데이트",
    "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2026-12-31T01:06:00Z",
-   "last_run": "2026-12-30T13:02:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🟢-line-스티커-매일-1건-등록",
-   "title": "🟢 LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
-   "emoji": "🟢",
-   "name": "LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
-   "cycle": "매일 13:00",
-   "next_run": "2026-12-31T04:06:00Z",
-   "last_run": "2026-12-30T04:02:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🌍-gumroad-매일-신규-상품-등록",
-   "title": "🌍 Gumroad 매일 신규 상품 등록",
-   "emoji": "🌍",
-   "name": "Gumroad 매일 신규 상품 등록",
-   "cycle": "매일 14:00",
-   "next_run": "2026-12-31T05:06:00Z",
-   "last_run": "2026-12-30T05:02:00Z",
+   "next_run": "2026-12-31T07:06:00Z",
+   "last_run": "2026-12-31T01:06:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1464,6 +1431,39 @@
    "cycle": "매일 21:00",
    "next_run": "2026-12-31T12:06:00Z",
    "last_run": "2026-12-30T12:02:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌍-어스2-매일-클레임",
+   "title": "🌍 어스2 매일 클레임",
+   "emoji": "🌍",
+   "name": "어스2 매일 클레임",
+   "cycle": "매일 10:00",
+   "next_run": "2027-01-01T01:10:00Z",
+   "last_run": "2026-12-31T01:06:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🟢-line-스티커-매일-1건-등록",
+   "title": "🟢 LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
+   "emoji": "🟢",
+   "name": "LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
+   "cycle": "매일 13:00",
+   "next_run": "2027-01-01T04:10:00Z",
+   "last_run": "2026-12-31T04:06:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌍-gumroad-매일-신규-상품-등록",
+   "title": "🌍 Gumroad 매일 신규 상품 등록",
+   "emoji": "🌍",
+   "name": "Gumroad 매일 신규 상품 등록",
+   "cycle": "매일 14:00",
+   "next_run": "2027-01-01T05:10:00Z",
+   "last_run": "2026-12-31T05:06:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1514,6 +1514,41 @@
  ],
  "handoffs": [
   {
+   "title": "🌍 12-31 Gumroad 2종 등록",
+   "dir": "🌍-12-31-gumroad-2종-등록",
+   "state": "done",
+   "created": "2026-12-31T05:52:10.918101Z",
+   "finished": "2026-12-31T06:08:57.369277Z"
+  },
+  {
+   "title": "🏪 도매꾹·도매매 사업자 인증 승인 확인",
+   "dir": "🏪-도매꾹-도매매-사업자-인증-승인-확인",
+   "state": "done",
+   "created": "2026-12-31T05:08:05.825890Z",
+   "finished": "2026-12-31T05:13:24.980164Z"
+  },
+  {
+   "title": "🟢 12-31 LINE 스티커 3세트 심사 제출",
+   "dir": "🟢-12-31-line-스티커-3세트-심사-제출",
+   "state": "done",
+   "created": "2026-12-31T04:06:41.618224Z",
+   "finished": "2026-12-31T04:17:59.512461Z"
+  },
+  {
+   "title": "☀️ 솔라브릿지 Supabase 복구(Unpause)",
+   "dir": "☀️-솔라브릿지-supabase-복구-unpause",
+   "state": "done",
+   "created": "2026-12-31T01:32:28.250900Z",
+   "finished": "2026-12-31T01:44:19.361524Z"
+  },
+  {
+   "title": "🌍 어스2 12-31 매일 클레임·Transform",
+   "dir": "🌍-어스2-12-31-매일-클레임-transform",
+   "state": "done",
+   "created": "2026-12-31T01:08:59.206099Z",
+   "finished": "2026-12-31T01:24:23.405884Z"
+  },
+  {
    "title": "🌅 아침 스캔",
    "dir": "🌅-아침-스캔",
    "state": "done",
@@ -1526,41 +1561,6 @@
    "state": "done",
    "created": "2026-12-30T06:47:51.566524Z",
    "finished": "2026-12-30T07:16:40.728473Z"
-  },
-  {
-   "title": "🌍 Gumroad 12-30 신규 2종 검수·게시 ($9·$7)",
-   "dir": "🌍-gumroad-12-30-신규-2종-검수-게시-9-7",
-   "state": "done",
-   "created": "2026-12-30T05:28:11.657378Z",
-   "finished": "2026-12-30T05:57:39.387468Z"
-  },
-  {
-   "title": "🟢 LINE 스티커 12-30 심사 제출",
-   "dir": "🟢-line-스티커-12-30-심사-제출",
-   "state": "done",
-   "created": "2026-12-30T04:02:24.368105Z",
-   "finished": "2026-12-30T04:07:15.071465Z"
-  },
-  {
-   "title": "🌍 어스2 12-30 매일 클레임",
-   "dir": "🌍-어스2-12-30-매일-클레임",
-   "state": "done",
-   "created": "2026-12-30T01:03:31.638509Z",
-   "finished": "2026-12-30T01:12:04.027650Z"
-  },
-  {
-   "title": "☀️ 아침 스캔",
-   "dir": "☀️-아침-스캔-14",
-   "state": "done",
-   "created": "2026-12-29T21:28:56.044251Z",
-   "finished": "2026-12-29T21:33:47.522300Z"
-  },
-  {
-   "title": "📱 모두의 채팅 v1.0.2 Alpha 업데이트",
-   "dir": "📱-모두의-채팅-v1-0-2-alpha-업데이트",
-   "state": "done",
-   "created": "2026-12-29T12:59:49.587902Z",
-   "finished": "2026-12-29T13:09:52.123969Z"
   }
  ],
  "projects_meta": {
@@ -1798,9 +1798,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2026-12-31 10:07",
-  "generated_at_iso": "2026-12-31T10:07:49+09:00",
-  "next_update": "12-31 16:00",
+  "generated_at": "2026-12-31 16:06",
+  "generated_at_iso": "2026-12-31T16:06:59+09:00",
+  "next_update": "12-31 22:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
