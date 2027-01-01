@@ -1407,19 +1407,8 @@
    "emoji": "🌐",
    "name": "외부 대시보드 1일 3회 업데이트",
    "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2027-01-01T07:10:00Z",
-   "last_run": "2027-01-01T01:10:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "📊-부업·앱-일일-성과-보고",
-   "title": "📊 부업·앱 일일 성과 보고",
-   "emoji": "📊",
-   "name": "부업·앱 일일 성과 보고",
-   "cycle": "매일 21:00",
-   "next_run": "2027-01-01T12:10:00Z",
-   "last_run": "2026-12-31T12:06:00Z",
+   "next_run": "2027-01-01T13:10:00Z",
+   "last_run": "2027-01-01T07:10:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1453,6 +1442,17 @@
    "cycle": "매일 14:00",
    "next_run": "2027-01-02T05:04:00Z",
    "last_run": "2027-01-01T05:10:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "📊-부업·앱-일일-성과-보고",
+   "title": "📊 부업·앱 일일 성과 보고",
+   "emoji": "📊",
+   "name": "부업·앱 일일 성과 보고",
+   "cycle": "매일 21:00",
+   "next_run": "2027-01-02T12:04:00Z",
+   "last_run": "2027-01-01T12:10:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1739,9 +1739,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2027-01-01 16:11",
-  "generated_at_iso": "2027-01-01T16:11:41+09:00",
-  "next_update": "01-01 22:00",
+  "generated_at": "2027-01-01 22:10",
+  "generated_at_iso": "2027-01-01T22:10:50+09:00",
+  "next_update": "01-02 10:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
