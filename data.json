@@ -14,7 +14,7 @@
   "projects": 7,
   "projects_active": 6,
   "schedules": 10,
-  "running": 1
+  "running": 0
  },
  "routine": [
   {
@@ -292,13 +292,13 @@
    "owner": "1호",
    "owner_role": "2호 클립아트 4팩 지원",
    "status": {
-    "label": "32종 공개 완료",
+    "label": "34종 공개 완료",
     "tone": "live"
    },
    "metrics": [
     {
      "label": "공개 완료",
-     "value": "32종"
+     "value": "34종"
     },
     {
      "label": "가격",
@@ -309,7 +309,7 @@
      "value": "매일 14:00"
     }
    ],
-   "recent": "32종 공개 완료 ($5~$9) — 12-31 신규 2종: Cleaning Service Ops Kit($9)·Handyman Job Ops Kit($7)",
+   "recent": "34종 공개 완료 ($5~$9) — 01-01 신규 2종: Lawn Care Ops Kit($9)·Photographer Ops Kit($7)",
    "next": "매일 14:00 신규 2종 등록 · 첫 판매·정산 확인",
    "steps": [
     {
@@ -317,7 +317,7 @@
      "done": true
     },
     {
-     "label": "Gumroad 32종 공개 완료",
+     "label": "Gumroad 34종 공개 완료",
      "done": true
     },
     {
@@ -827,10 +827,10 @@
    {
     "channel": "Gumroad",
     "owner": "1호",
-    "note": "매일 14:00 · 32종 공개",
-    "applied": 32,
+    "note": "매일 14:00 · 34종 공개",
+    "applied": 34,
     "pending": 0,
-    "done": 32,
+    "done": 34,
     "rejected": 0
    },
    {
@@ -934,9 +934,9 @@
    }
   ],
   "total": {
-   "applied": 177,
+   "applied": 179,
    "pending": 77,
-   "done": 86,
+   "done": 88,
    "rejected": 14
   }
  },
@@ -1407,30 +1407,8 @@
    "emoji": "🌐",
    "name": "외부 대시보드 1일 3회 업데이트",
    "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2027-01-01T01:10:00Z",
-   "last_run": "2026-12-31T13:06:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🟢-line-스티커-매일-1건-등록",
-   "title": "🟢 LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
-   "emoji": "🟢",
-   "name": "LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
-   "cycle": "매일 13:00",
-   "next_run": "2027-01-01T04:10:00Z",
-   "last_run": "2026-12-31T04:06:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
-   "dir": "🌍-gumroad-매일-신규-상품-등록",
-   "title": "🌍 Gumroad 매일 신규 상품 등록",
-   "emoji": "🌍",
-   "name": "Gumroad 매일 신규 상품 등록",
-   "cycle": "매일 14:00",
-   "next_run": "2027-01-01T05:10:00Z",
-   "last_run": "2026-12-31T05:06:00Z",
+   "next_run": "2027-01-01T07:10:00Z",
+   "last_run": "2027-01-01T01:10:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1453,6 +1431,28 @@
    "cycle": "매일 10:00",
    "next_run": "2027-01-02T01:04:00Z",
    "last_run": "2027-01-01T01:10:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🟢-line-스티커-매일-1건-등록",
+   "title": "🟢 LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
+   "emoji": "🟢",
+   "name": "LINE 스티커 매일 심사 제출 (일일 한도 3건 · 5개국어)",
+   "cycle": "매일 13:00",
+   "next_run": "2027-01-02T04:04:00Z",
+   "last_run": "2027-01-01T04:10:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌍-gumroad-매일-신규-상품-등록",
+   "title": "🌍 Gumroad 매일 신규 상품 등록",
+   "emoji": "🌍",
+   "name": "Gumroad 매일 신규 상품 등록",
+   "cycle": "매일 14:00",
+   "next_run": "2027-01-02T05:04:00Z",
+   "last_run": "2027-01-01T05:10:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1514,11 +1514,39 @@
  ],
  "handoffs": [
   {
+   "title": "🌍 01-01 Gumroad 2종 등록",
+   "dir": "🌍-01-01-gumroad-2종-등록",
+   "state": "done",
+   "created": "2027-01-01T05:46:00.681180Z",
+   "finished": "2027-01-01T06:04:33.717951Z"
+  },
+  {
+   "title": "🏪 스마트스토어 가입 완료 및 에스크로 확인증",
+   "dir": "🏪-스마트스토어-가입-완료-및-에스크로-확인증",
+   "state": "done",
+   "created": "2027-01-01T04:38:31.306508Z",
+   "finished": "2027-01-01T05:13:56.977890Z"
+  },
+  {
+   "title": "🏪 스마트스토어 사업자 가입 및 에스크로 확인증",
+   "dir": "🏪-스마트스토어-사업자-가입-및-에스크로-확인증",
+   "state": "done",
+   "created": "2027-01-01T03:53:31.953368Z",
+   "finished": "2027-01-01T04:31:05.948418Z"
+  },
+  {
+   "title": "🟢 01-01 LINE 스티커 3세트 심사 제출",
+   "dir": "🟢-01-01-line-스티커-3세트-심사-제출",
+   "state": "done",
+   "created": "2027-01-01T04:11:12.494585Z",
+   "finished": "2027-01-01T04:24:09.160685Z"
+  },
+  {
    "title": "🌍 어스2 01-01 매일 클레임·Transform",
    "dir": "🌍-어스2-01-01-매일-클레임-transform",
-   "state": "running",
+   "state": "done",
    "created": "2027-01-01T01:15:23.735055Z",
-   "finished": ""
+   "finished": "2027-01-01T01:33:34.538907Z"
   },
   {
    "title": "🌅 아침 스캔",
@@ -1533,34 +1561,6 @@
    "state": "done",
    "created": "2026-12-31T18:06:44.769564Z",
    "finished": "2026-12-31T18:28:24.634040Z"
-  },
-  {
-   "title": "🎁 공공기관 퀴즈 당첨 확인 (국민연금·행안부)",
-   "dir": "🎁-공공기관-퀴즈-당첨-확인-국민연금-행안부",
-   "state": "done",
-   "created": "2026-12-31T08:36:40.787501Z",
-   "finished": "2026-12-31T08:51:45.318082Z"
-  },
-  {
-   "title": "🌍 12-31 Gumroad 2종 등록",
-   "dir": "🌍-12-31-gumroad-2종-등록",
-   "state": "done",
-   "created": "2026-12-31T05:52:10.918101Z",
-   "finished": "2026-12-31T06:08:57.369277Z"
-  },
-  {
-   "title": "🏪 도매꾹·도매매 사업자 인증 승인 확인",
-   "dir": "🏪-도매꾹-도매매-사업자-인증-승인-확인",
-   "state": "done",
-   "created": "2026-12-31T05:08:05.825890Z",
-   "finished": "2026-12-31T05:13:24.980164Z"
-  },
-  {
-   "title": "🟢 12-31 LINE 스티커 3세트 심사 제출",
-   "dir": "🟢-12-31-line-스티커-3세트-심사-제출",
-   "state": "done",
-   "created": "2026-12-31T04:06:41.618224Z",
-   "finished": "2026-12-31T04:17:59.512461Z"
   }
  ],
  "projects_meta": {
@@ -1739,9 +1739,9 @@
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2027-01-01 10:17",
-  "generated_at_iso": "2027-01-01T10:17:35+09:00",
-  "next_update": "01-01 16:00",
+  "generated_at": "2027-01-01 16:11",
+  "generated_at_iso": "2027-01-01T16:11:41+09:00",
+  "next_update": "01-01 22:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
