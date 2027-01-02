@@ -773,7 +773,7 @@
      "value": "01-02 10:04"
     }
    ],
-   "recent": "01-01 10:10 자동 클레임(누적 16회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
+   "recent": "01-01 10:10 자동 클레임(누적 17회) · Mentar 613.75 + 스테이킹 1,105.96 E-ther 수령 · 잔액 6,149.28 E-ther",
    "next": "매일 10:00 자동 클레임 · 리소스 제외 · Transform 보류",
    "steps": [
     {
@@ -818,10 +818,10 @@
    {
     "channel": "어스2",
     "owner": "1호",
-    "note": "E-ther 클레임 16회 (12-17~12-22)",
-    "applied": 16,
+    "note": "E-ther 클레임 17회 (12-17~12-22)",
+    "applied": 17,
     "pending": 0,
-    "done": 16,
+    "done": 17,
     "rejected": 0
    },
    {
@@ -934,9 +934,9 @@
    }
   ],
   "total": {
-   "applied": 179,
+   "applied": 180,
    "pending": 77,
-   "done": 88,
+   "done": 89,
    "rejected": 14
   }
  },
@@ -1402,17 +1402,6 @@
  },
  "schedules": [
   {
-   "dir": "🌐-외부-대시보드-1일-3회-업데이트",
-   "title": "🌐 외부 대시보드 1일 3회 업데이트",
-   "emoji": "🌐",
-   "name": "외부 대시보드 1일 3회 업데이트",
-   "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
-   "next_run": "2027-01-01T13:10:00Z",
-   "last_run": "2027-01-01T07:10:00Z",
-   "state": "실행됨",
-   "paused": false
-  },
-  {
    "dir": "🌍-어스2-매일-클레임",
    "title": "🌍 어스2 매일 클레임",
    "emoji": "🌍",
@@ -1420,6 +1409,17 @@
    "cycle": "매일 10:00",
    "next_run": "2027-01-02T01:04:00Z",
    "last_run": "2027-01-01T01:10:00Z",
+   "state": "실행됨",
+   "paused": false
+  },
+  {
+   "dir": "🌐-외부-대시보드-1일-3회-업데이트",
+   "title": "🌐 외부 대시보드 1일 3회 업데이트",
+   "emoji": "🌐",
+   "name": "외부 대시보드 1일 3회 업데이트",
+   "cycle": "매일 10:00 · 매일 16:00 · 매일 22:00",
+   "next_run": "2027-01-02T01:04:00Z",
+   "last_run": "2027-01-01T13:10:00Z",
    "state": "실행됨",
    "paused": false
   },
@@ -1514,6 +1514,13 @@
  ],
  "handoffs": [
   {
+   "title": "☀️ 아침 브리핑 스캔",
+   "dir": "☀️-아침-브리핑-스캔",
+   "state": "done",
+   "created": "2027-01-01T21:29:08.551773Z",
+   "finished": "2027-01-01T21:33:40.163783Z"
+  },
+  {
    "title": "🌍 01-01 Gumroad 2종 등록",
    "dir": "🌍-01-01-gumroad-2종-등록",
    "state": "done",
@@ -1554,13 +1561,6 @@
    "state": "done",
    "created": "2026-12-31T21:29:13.229820Z",
    "finished": "2026-12-31T21:33:54.226836Z"
-  },
-  {
-   "title": "📱 쇼핑 대시보드 4탭 APK 제작",
-   "dir": "📱-쇼핑-대시보드-4탭-apk-제작",
-   "state": "done",
-   "created": "2026-12-31T18:06:44.769564Z",
-   "finished": "2026-12-31T18:28:24.634040Z"
   }
  ],
  "projects_meta": {
@@ -1674,74 +1674,13 @@
    "html_title": "<h1 style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 24px; font-weight: 700; line-height: 1.45; color: #1f2328; margin: 0 0 24px;\">재고관리 엑셀 자동화, 품목 150개 부족 알림 3분이면 끝나는데 아직 눈으로 세나?</h1>",
    "html_body": "<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #666666; margin: 0 0 18px;\">작성자 : 인생어울림</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">재고 150개 품목, 아직 엑셀 눈으로 세나?</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">철물점이든 작은 창고든 품목이 <span style=\"background-color: #fff8b2; color: #1f2328;\">150개</span>만 넘어도 재고표는 금세 엉킨다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">아침에 들어온 물건 넣고 나간 물건 빼다 보면 하루 입출고만 <span style=\"background-color: #fff8b2; color: #1f2328;\">40줄</span>이 넘는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">손으로 더하고 빼면 재고 확인에만 <span style=\"background-color: #fff8b2; color: #1f2328;\">2시간</span>이 날아간다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">문제는 시간만이 아니다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">숫자가 하나 틀리면 있지도 않은 재고를 믿고 손님한테 없다고 말하게 된다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-26-inventory/post11_thumb.png\" alt=\"재고관리 엑셀 자동화 대표 이미지\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">입출고는 한 줄씩 적고 재고는 수식이 알아서 센다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">재고표는 품목 코드, 품명, 현재고, 입고, 출고, 안전재고 여섯 칸이면 충분하다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">입출고가 생길 때마다 입고 칸이나 출고 칸에 숫자만 한 줄씩 적는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">현재고 칸에는 어제 현재고에 입고를 더하고 출고를 뺀 수식을 걸면 끝이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">품목 코드가 같은 줄끼리 더하는 함수를 쓰면 순서가 섞여도 재고가 맞는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이렇게 해 두면 마감 때 계산기 두드릴 일이 사라진다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-26-inventory/post11_flow.png\" alt=\"재고관리 엑셀 자동화 4단계 흐름과 전후 비교\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">안전재고 밑으로 떨어지면 셀 색이 먼저 알려준다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">현재고가 안전재고보다 작아지면 칸 색이 빨갛게 바뀌도록 조건부 서식을 건다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">품목이 150개라도 부족한 품목 <span style=\"background-color: #fff8b2; color: #1f2328;\">5개</span>만 눈에 띄니 확인은 1분이면 된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">발주가 필요한 품목은 필터로 걸러 오늘의 발주 목록 <span style=\"background-color: #fff8b2; color: #1f2328;\">10줄</span>을 자동으로 뽑는다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">숫자를 잘못 건드리지 않게 시트 보호도 걸어 둔다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">파이썬까지 붙이면 발주서와 거래처 정산도 한 번에 끝난다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">한 걸음 더 나가면 파이썬으로 재고표를 읽어 발주서와 거래처별 집계를 자동으로 만든다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">거래처 이름과 수량이 맞지 않는 줄은 따로 표시해 주니 월말 대조도 <span style=\"background-color: #fff8b2; color: #1f2328;\">10분</span>이면 끝난다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이 장부 양식은 크몽에 정리해 올려 뒀다. https://kmong.com/@고개든육개장6850</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">어제 정리한 영수증 자동화 글도 함께 읽어 보면 좋다. https://blog.naver.com/soisdos/224523723679</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">오늘 저녁 40줄만 이 방식으로 넣어 보면 내일 아침 재고 확인은 <span style=\"background-color: #fff8b2; color: #1f2328;\">1분</span>이면 끝난다.</p>",
    "plain_body": "작성자 : 인생어울림\n\n재고 150개 품목, 아직 엑셀 눈으로 세나?\n\n철물점이든 작은 창고든 품목이 150개만 넘어도 재고표는 금세 엉킨다.\n\n아침에 들어온 물건 넣고 나간 물건 빼다 보면 하루 입출고만 40줄이 넘는다.\n\n손으로 더하고 빼면 재고 확인에만 2시간이 날아간다.\n\n문제는 시간만이 아니다.\n\n숫자가 하나 틀리면 있지도 않은 재고를 믿고 손님한테 없다고 말하게 된다.\n\n\n입출고는 한 줄씩 적고 재고는 수식이 알아서 센다\n\n재고표는 품목 코드, 품명, 현재고, 입고, 출고, 안전재고 여섯 칸이면 충분하다.\n\n입출고가 생길 때마다 입고 칸이나 출고 칸에 숫자만 한 줄씩 적는다.\n\n현재고 칸에는 어제 현재고에 입고를 더하고 출고를 뺀 수식을 걸면 끝이다.\n\n품목 코드가 같은 줄끼리 더하는 함수를 쓰면 순서가 섞여도 재고가 맞는다.\n\n이렇게 해 두면 마감 때 계산기 두드릴 일이 사라진다.\n\n\n안전재고 밑으로 떨어지면 셀 색이 먼저 알려준다\n\n현재고가 안전재고보다 작아지면 칸 색이 빨갛게 바뀌도록 조건부 서식을 건다.\n\n품목이 150개라도 부족한 품목 5개만 눈에 띄니 확인은 1분이면 된다.\n\n발주가 필요한 품목은 필터로 걸러 오늘의 발주 목록 10줄을 자동으로 뽑는다.\n\n숫자를 잘못 건드리지 않게 시트 보호도 걸어 둔다.\n\n\n파이썬까지 붙이면 발주서와 거래처 정산도 한 번에 끝난다\n\n한 걸음 더 나가면 파이썬으로 재고표를 읽어 발주서와 거래처별 집계를 자동으로 만든다.\n\n거래처 이름과 수량이 맞지 않는 줄은 따로 표시해 주니 월말 대조도 10분이면 끝난다.\n\n이 장부 양식은 크몽에 정리해 올려 뒀다. https://kmong.com/@고개든육개장6850\n\n어제 정리한 영수증 자동화 글도 함께 읽어 보면 좋다. https://blog.naver.com/soisdos/224523723679\n\n오늘 저녁 40줄만 이 방식으로 넣어 보면 내일 아침 재고 확인은 1분이면 끝난다."
-  },
-  {
-   "id": "2026-12-25-receipt",
-   "date": "2026-12-25",
-   "order": 10,
-   "title": "법인카드 영수증 지출결의서 엑셀 자동화, 30건 5분이면 끝나는데 아직 밤새우나?",
-   "category": "엑셀 자동화 > 매크로·서식",
-   "tags": [
-    "#법인카드영수증",
-    "#지출결의서",
-    "#엑셀자동화",
-    "#영수증정리",
-    "#부가세계산",
-    "#승인번호중복",
-    "#파이썬엑셀",
-    "#월말정산",
-    "#경비정산",
-    "#업무자동화"
-   ],
-   "chars": 997,
-   "status": "미발행",
-   "status_tone": "waiting",
-   "published_url": "",
-   "published_at": "",
-   "memo": "2026-12-25 5호 제작 원고 · 1호 검수·대시보드 반영 완료 (사용자 직접 발행 대기)",
-   "source": "side-hustle/ai-automation/drafts/2026-12-25-marked.txt",
-   "headings": [
-    "월말마다 영수증 뭉치에 지출결의서까지 손으로 쓰나?",
-    "영수증은 버리지 말고 이름부터 바꿔서 모은다",
-    "엑셀 장부 한 장이면 지출결의서는 자동으로 찍힌다",
-    "파이썬까지 붙이면 월말 정산이 5분 만에 끝난다"
-   ],
-   "images": [
-    {
-     "file": "post10_thumb.png",
-     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-25-receipt/post10_thumb.png",
-     "preview": "blog-assets/2026-12-25-receipt/post10_thumb.png",
-     "rel": "side-hustle/ai-automation/blog-images/2026-12-25/post10_thumb.png",
-     "alt": "법인카드 영수증 지출결의서 엑셀 자동화 대표 이미지",
-     "role": "대표",
-     "after": "금액을 한 자리 잘못 옮기면 다음 달 카드값과 맞지 않아 다시 처음부터 찾아야 한다.",
-     "w": 1280,
-     "h": 720,
-     "bytes": 119678
-    },
-    {
-     "file": "post10_flow.png",
-     "url": "https://soisdos-wq.github.io/soon/blog-assets/2026-12-25-receipt/post10_flow.png",
-     "preview": "blog-assets/2026-12-25-receipt/post10_flow.png",
-     "rel": "side-hustle/ai-automation/blog-images/2026-12-25/post10_flow.png",
-     "alt": "영수증 정리부터 지출결의서까지 4단계 자동화",
-     "role": "",
-     "after": "이렇게 만든 장부에서 지출결의서 서식으로 금액과 거래처를 불러오면 결의서 10장도 5분이면 다 채워진다.",
-     "w": 1280,
-     "h": 720,
-     "bytes": 134989
-    }
-   ],
-   "html_title": "<h1 style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 24px; font-weight: 700; line-height: 1.45; color: #1f2328; margin: 0 0 24px;\">법인카드 영수증 지출결의서 엑셀 자동화, 30건 5분이면 끝나는데 아직 밤새우나?</h1>",
-   "html_body": "<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #666666; margin: 0 0 18px;\">작성자 : 인생어울림</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">월말마다 영수증 뭉치에 지출결의서까지 손으로 쓰나?</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">소규모 회사나 가게를 하면 월말마다 책상 위에 영수증이 산처럼 쌓인다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">법인카드 전표에 거래처 영수증까지 합치면 보통 <span style=\"background-color: #fff8b2; color: #1f2328;\">30건</span>은 넘어간다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이걸 엑셀에 옮기고 지출결의서까지 손으로 쓰면 꼬박 <span style=\"background-color: #fff8b2; color: #1f2328;\">2시간</span>이 사라진다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">문제는 시간만이 아니다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">금액을 한 자리 잘못 옮기면 다음 달 카드값과 맞지 않아 다시 처음부터 찾아야 한다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-25-receipt/post10_thumb.png\" alt=\"법인카드 영수증 지출결의서 엑셀 자동화 대표 이미지\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">영수증은 버리지 말고 이름부터 바꿔서 모은다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">가장 먼저 할 일은 영수증을 한곳에 모으는 것이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">카카오톡 나에게 보내기로 찍어 보내든 휴대폰 폴더에 넣든 방법은 상관없다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">대신 파일 이름을 날짜와 금액, 거래처 순서로 바꿔 둔다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">예를 들어 1225-48000-한빛문구처럼 적으면 나중에 엑셀에서 한눈에 읽힌다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">거래처 이름은 줄여 쓰지 말고 실제 상호 그대로 적어야 세금계산서와 맞추기 쉽다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이 습관 하나만 들여도 월말에 영수증을 뒤지는 시간이 절반으로 줄어든다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">엑셀 장부 한 장이면 지출결의서는 자동으로 찍힌다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">엑셀에는 날짜, 거래처, 금액, 부가세, 용도, 승인번호 여섯 칸만 만들면 된다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">부가세는 합계 금액을 <span style=\"background-color: #fff8b2; color: #1f2328;\">11</span>로 나누면 되고 수식 하나로 끝난다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">승인번호 칸에는 같은 번호가 두 번 들어오지 않았는지 세는 함수를 걸어 둔다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">이렇게 만든 장부에서 지출결의서 서식으로 금액과 거래처를 불러오면 결의서 <span style=\"background-color: #fff8b2; color: #1f2328;\">10장</span>도 <span style=\"background-color: #fff8b2; color: #1f2328;\">5분</span>이면 다 채워진다.</p>\n<img src=\"https://soisdos-wq.github.io/soon/blog-assets/2026-12-25-receipt/post10_flow.png\" alt=\"영수증 정리부터 지출결의서까지 4단계 자동화\" style=\"max-width:100%; height:auto; display:block; margin:16px 0;\" />\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 2px;\">&nbsp;</p>\n<blockquote style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 17px; font-weight: 700; line-height: 1.6; color: #1f2328; margin: 8px 0 20px; padding: 10px 16px; border-left: 4px solid #0A8E7E; background-color: #EEF5F3; border-radius: 0 8px 8px 0;\">파이썬까지 붙이면 월말 정산이 5분 만에 끝난다</blockquote>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">여기서 한 단계 더 나가면 파이썬으로 엑셀을 읽어 지출결의서 파일을 한 번에 만들 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">거래처별 합계와 월 총액도 자동으로 더해지니 계산기 두드릴 일이 없다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">서식은 한 번만 만들어 두면 매달 그대로 쓴다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">다만 처음 장부 칸 이름을 제대로 정해 두는 것이 핵심이다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">오늘 저녁 <span style=\"background-color: #fff8b2; color: #1f2328;\">30건</span>만 이 방식으로 정리해 보면 다음 달 월말에는 퇴근이 <span style=\"background-color: #fff8b2; color: #1f2328;\">2시간</span> 빨라진다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px;\">다른 상품은 크몽 전문가 페이지에서 볼 수 있다.</p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://kmong.com/@고개든육개장6850\" style=\"color: #1a6fd4; text-decoration: underline;\">https://kmong.com/@고개든육개장6850</a></p>\n<p style=\"font-family: 'MaruBuri', '마루부리', serif; font-size: 15px; line-height: 1.9; color: #1f2328; margin: 0 0 18px; word-break: break-all;\"><a href=\"https://blog.naver.com/soisdos/224523723679\" style=\"color: #1a6fd4; text-decoration: underline;\">https://blog.naver.com/soisdos/224523723679</a></p>",
-   "plain_body": "작성자 : 인생어울림\n\n\n월말마다 영수증 뭉치에 지출결의서까지 손으로 쓰나?\n\n소규모 회사나 가게를 하면 월말마다 책상 위에 영수증이 산처럼 쌓인다.\n\n법인카드 전표에 거래처 영수증까지 합치면 보통 30건은 넘어간다.\n\n이걸 엑셀에 옮기고 지출결의서까지 손으로 쓰면 꼬박 2시간이 사라진다.\n\n문제는 시간만이 아니다.\n\n금액을 한 자리 잘못 옮기면 다음 달 카드값과 맞지 않아 다시 처음부터 찾아야 한다.\n\n\n영수증은 버리지 말고 이름부터 바꿔서 모은다\n\n가장 먼저 할 일은 영수증을 한곳에 모으는 것이다.\n\n카카오톡 나에게 보내기로 찍어 보내든 휴대폰 폴더에 넣든 방법은 상관없다.\n\n대신 파일 이름을 날짜와 금액, 거래처 순서로 바꿔 둔다.\n\n예를 들어 1225-48000-한빛문구처럼 적으면 나중에 엑셀에서 한눈에 읽힌다.\n\n거래처 이름은 줄여 쓰지 말고 실제 상호 그대로 적어야 세금계산서와 맞추기 쉽다.\n\n이 습관 하나만 들여도 월말에 영수증을 뒤지는 시간이 절반으로 줄어든다.\n\n\n엑셀 장부 한 장이면 지출결의서는 자동으로 찍힌다\n\n엑셀에는 날짜, 거래처, 금액, 부가세, 용도, 승인번호 여섯 칸만 만들면 된다.\n\n부가세는 합계 금액을 11로 나누면 되고 수식 하나로 끝난다.\n\n승인번호 칸에는 같은 번호가 두 번 들어오지 않았는지 세는 함수를 걸어 둔다.\n\n이렇게 만든 장부에서 지출결의서 서식으로 금액과 거래처를 불러오면 결의서 10장도 5분이면 다 채워진다.\n\n\n파이썬까지 붙이면 월말 정산이 5분 만에 끝난다\n\n여기서 한 단계 더 나가면 파이썬으로 엑셀을 읽어 지출결의서 파일을 한 번에 만들 수 있다.\n\n거래처별 합계와 월 총액도 자동으로 더해지니 계산기 두드릴 일이 없다.\n\n서식은 한 번만 만들어 두면 매달 그대로 쓴다.\n\n다만 처음 장부 칸 이름을 제대로 정해 두는 것이 핵심이다.\n\n오늘 저녁 30건만 이 방식으로 정리해 보면 다음 달 월말에는 퇴근이 2시간 빨라진다.\n\n다른 상품은 크몽 전문가 페이지에서 볼 수 있다.\n\nhttps://kmong.com/@고개든육개장6850\n\nhttps://blog.naver.com/soisdos/224523723679"
   }
  ],
  "blog_retention_days": 7,
  "meta": {
-  "generated_at": "2027-01-01 22:10",
-  "generated_at_iso": "2027-01-01T22:10:57+09:00",
-  "next_update": "01-02 10:00",
+  "generated_at": "2027-01-02 10:05",
+  "generated_at_iso": "2027-01-02T10:05:49+09:00",
+  "next_update": "01-02 16:00",
   "slots": "10:00 / 16:00 / 22:00",
   "generator": "mini-apps/work-dashboard/export_static.py"
  }
